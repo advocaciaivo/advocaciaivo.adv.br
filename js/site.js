@@ -103,8 +103,12 @@
   });
 
   // Links fixos de WhatsApp: acrescenta a origem e registra o clique.
+  var tituloArtigo = location.pathname.indexOf('/artigos/') === 0 && document.querySelector('.artigo-capa h1');
   document.querySelectorAll('a[data-wa]').forEach(function (a) {
     var ref = window.ivoOrigem();
+    if (tituloArtigo) {
+      try { var w = new URL(a.href), m = w.searchParams.get('text') || ''; w.searchParams.set('text', m.replace(/Vim pelo site \([^)]*\)/, 'Vim pelo artigo "' + tituloArtigo.textContent.trim() + '"')); a.href = w.toString(); } catch (e) {}
+    }
     if (ref) {
       try { var u = new URL(a.href); u.searchParams.set('text', (u.searchParams.get('text') || '') + '\n\n' + ref); a.href = u.toString(); } catch (e) {}
     }

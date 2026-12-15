@@ -895,3 +895,20 @@ body:has(.resultado:not([hidden])) .wa-flutuante { display: none; }
   .resultado__nota, .campo__ajuda, .autor p { font-size: .9375rem; }
   .n-pilha h2.rotulo, .diag-escolhas--areas button small { font-size: .8125rem; }
 }
+
+/* Modelo do artigo (15/12/2026): texto mais cedo na página, tabela e exemplo destacados. */
+.artigo-foto img { aspect-ratio: 32/9; }
+@media (max-width: 600px) { .artigo-foto img { aspect-ratio: 2/1; } .artigo-foto { margin-top: 1.75rem; } }
+.artigo-corpo .prosa > h2:first-child { margin-top: 0; }
+.prosa .tabela { margin: 1.75rem 0; overflow-x: auto; background: var(--cartao); border: 1px solid var(--linha-clara); }
+.prosa .tabela table { width: 100%; min-width: 34rem; border-collapse: collapse; font-size: .98rem; line-height: 1.5; }
+.prosa .tabela th { background: var(--verde); color: var(--papel); font-weight: 500; text-align: left; padding: .8rem 1rem !important; border: 0 !important; }
+.prosa .tabela td { color: #46403B; padding: .8rem 1rem !important; border-bottom: 1px solid var(--linha-clara) !important; vertical-align: top; }
+.prosa .tabela tr:last-child td { border-bottom: 0 !important; }
+.prosa .tabela td:first-child { font-weight: 500; color: var(--cafe); }
+@media (max-width: 600px) {
+  .prosa .tabela table:not(:has(th:nth-child(4))) { min-width: 0; font-size: .86rem; line-height: 1.42; hyphens: auto; overflow-wrap: anywhere; }
+  .prosa .tabela table:not(:has(th:nth-child(4))) :is(th, td) { padding: .6rem .55rem !important; }
+}
+.prosa .exemplo { padding: 1.5rem 1.75rem; background: var(--cartao); border-left: 2px solid var(--verde); }
+.prosa .exemplo p + p { margin-top: 1rem; }
