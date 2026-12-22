@@ -25,14 +25,17 @@
   // memória desta página, em IVO_BUSCA, para js/ferramentas.js abrir na etapa certa.
   // Os outros parâmetros (gclid, fbclid, utm_campaign...) ficam exatamente como vieram.
   try {
-    window.IVO_BUSCA = location.search;
+    // Ao recarregar ou voltar, o endereço já vem limpo: vale o que ficou no histórico desta aba (não sai do aparelho).
+    var chegada = ((performance.getEntriesByType && performance.getEntriesByType('navigation')[0]) || {}).type;
+    var guardada = history.state && history.state.ivoBusca;
+    window.IVO_BUSCA = (/^(reload|back_forward)$/.test(chegada) && guardada) || location.search;
     var pares = location.search.slice(1).split('&');
     var ficam = pares.filter(function (p) {
       var n = p.split('=')[0];
       try { n = decodeURIComponent(n.replace(/\+/g, ' ')); } catch (e) {}
       return !/^(utm_term|area|caso)$/i.test(n.trim());
     });
-    if (ficam.length !== pares.length) history.replaceState(history.state, '', location.origin + location.pathname + (ficam.length ? '?' + ficam.join('&') : '') + location.hash);
+    if (guardada || ficam.length !== pares.length) history.replaceState({ ivoBusca: window.IVO_BUSCA }, '', location.origin + location.pathname + (ficam.length ? '?' + ficam.join('&') : '') + location.hash);
   } catch (e) {}
   // Só a visita paga esconde o menu nas páginas de ferramenta. O link do Perfil da Empresa no Google
   // (utm_medium=organic) e o da bio do Instagram trazem UTM, mas não são anúncio (09/12/2026).
