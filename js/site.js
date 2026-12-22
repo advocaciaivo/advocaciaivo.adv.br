@@ -11,16 +11,40 @@
   // A origem vale para a visita inteira e entra no fim da mensagem do WhatsApp.
   var CHAVE = 'ivo-origem';
   var q = new URLSearchParams(location.search);
-  function limpo(v) { return (v || '').replace(/[^\w\-. ]/g, '').slice(0, 60); }
+  // Tira o acento antes de filtrar ("brasília" vira "brasilia", e não "braslia") e corta logo, para texto enorme não pesar.
+  function limpo(v) { return (v || '').slice(0, 300).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^\w\-. ]/g, '').slice(0, 60); }
   var camp = limpo(q.get('utm_campaign') || q.get('c'));
   var fonte = limpo(q.get('utm_source')) || (q.get('gclid') ? 'google' : q.get('fbclid') ? 'meta' : '');
   var anuncio = limpo(q.get('utm_content'));
+  // Palavra-chave do Google (utm_term={keyword} no link do anúncio, 22/12/2026): vai só para a mensagem do WhatsApp, nunca para
+  // os eventos de medição. Se o Google não trocar o {keyword}, ela fica de fora.
+  var palavra = q.get('utm_term') || '';
+  var termo = /^\s*\{/.test(palavra) ? '' : limpo(palavra).trim();
+  // Sai do endereço assim que é lida, antes de qualquer etiqueta: a visita que a Meta registra leva o endereço inteiro da página.
+  // Saem também "area" e "caso", do Organize seu caso: dizem o assunto da pessoa (22/12/2026). O endereço completo fica só na
+  // memória desta página, em IVO_BUSCA, para js/ferramentas.js abrir na etapa certa.
+  // Os outros parâmetros (gclid, fbclid, utm_campaign...) ficam exatamente como vieram.
+  try {
+    window.IVO_BUSCA = location.search;
+    var pares = location.search.slice(1).split('&');
+    var ficam = pares.filter(function (p) {
+      var n = p.split('=')[0];
+      try { n = decodeURIComponent(n.replace(/\+/g, ' ')); } catch (e) {}
+      return !/^(utm_term|area|caso)$/i.test(n.trim());
+    });
+    if (ficam.length !== pares.length) history.replaceState(history.state, '', location.origin + location.pathname + (ficam.length ? '?' + ficam.join('&') : '') + location.hash);
+  } catch (e) {}
   // Só a visita paga esconde o menu nas páginas de ferramenta. O link do Perfil da Empresa no Google
   // (utm_medium=organic) e o da bio do Instagram trazem UTM, mas não são anúncio (09/12/2026).
   var meio = limpo(q.get('utm_medium'));
   var pago = /paid|cpc|ppc/i.test(meio) || !!q.get('gclid') || (!meio && /^(meta|fb|ig|facebook|instagram)$/i.test(fonte));
   try {
-    if (camp || fonte) sessionStorage.setItem(CHAVE, JSON.stringify({ c: camp || '', f: fonte || '', a: anuncio || '', m: meio || '', pago: pago, p: location.pathname }));
+    if (camp || fonte) {
+      // Ao recarregar ou voltar, o endereço já não traz a palavra: vale a que foi guardada na chegada, se o anúncio é o mesmo.
+      var antes = lerOrigem();
+      if (!termo && antes && antes.c === camp && antes.f === fonte) termo = antes.t || '';
+      sessionStorage.setItem(CHAVE, JSON.stringify({ c: camp || '', f: fonte || '', a: anuncio || '', t: termo || '', m: meio || '', pago: pago, p: location.pathname }));
+    }
   } catch (e) {}
   function lerOrigem() { try { return JSON.parse(sessionStorage.getItem(CHAVE) || 'null'); } catch (e) { return null; } }
   // Nomes das campanhas (preenchido pelo gerador a partir de fonte/campanhas.mjs).
@@ -32,7 +56,7 @@
     var o = lerOrigem();
     if (!o) return '';
     var nome = CAMPANHAS[o.c] ? CAMPANHAS[o.c] + ' [' + o.c + ']' : o.c;
-    return 'Ref.: ' + [nome, o.f, o.a].filter(Boolean).join(' / ');
+    return 'Ref.: ' + [nome, o.f, o.a, o.t].filter(Boolean).join(' / ');
   };
   var origem = lerOrigem();
   if (origem && origem.pago) document.body.classList.add('veio-de-anuncio');
@@ -44,14 +68,23 @@
   // O que a pessoa respondeu (área, situação, urgência, valores) nunca sai do navegador por aqui.
   window.dataLayer = window.dataLayer || [];
   var PODE_SAIR = ['ferramenta', 'origem'];
+  // O que a pessoa faz com o aviso de cookies ainda na tela fica guardado aqui, só na memória desta página (22/12/2026).
+  // Sai se ela tocar em "Aceitar"; se recusar ou sair da página, é descartado.
+  var ESPERA = null;
   window.ivoEvento = function (nome, dados) {
     var d = {}; PODE_SAIR.forEach(function (k) { if (dados && dados[k] != null) d[k] = dados[k]; });
     if (d.ferramenta) d.ferramenta = FERR[d.ferramenta] || 'outra';
     if (origem) { d.campanha = CODIGOS[origem.c] || (origem.c ? 'outra' : ''); d.fonte = origem.f; if (origem.a) d.anuncio = origem.a; }
     window.dataLayer.push(Object.assign({ event: nome }, d));
-    if (window.gtag) window.gtag('event', nome, d);
+    if (window.gtag || window.fbq) enviar(nome, d); else if (ESPERA && ESPERA.length < 40) ESPERA.push([nome, d]);
+  };
+  function enviar(nome, d) {
+    // Os eventos com nome próprio só servem ao Analytics (G-). Para o Google Ads (AW-) vai só a conversão, logo abaixo.
+    if (window.gtag && M && /^G-/.test(M.googleTagId || '')) window.gtag('event', nome, d);
     if (window.fbq) window.fbq('trackCustom', nome, d);
     if (nome === 'whatsapp_clique' && window.fbq) window.fbq('track', 'Contact');
+    // Conversão do Google Ads "Contato pelo WhatsApp": só existe depois do aceite, quando o gtag foi carregado.
+    if (nome === 'whatsapp_clique' && window.gtag && M && M.googleConversao) window.gtag('event', 'conversion', { send_to: M.googleConversao, value: 1.0, currency: 'BRL' });
     // Evento padrão da Meta para a campanha de Leads (09/12/2026): "fez a conta" em qualquer ferramenta vira um Lead.
     // Não precisa de conversão personalizada nem da análise de eventos personalizados, e não leva tema nenhum.
     // Um Lead por visita (09/12/2026): quem refaz a conta ou usa outra ferramenta na mesma visita não conta de novo.
@@ -59,13 +92,16 @@
       var ja = null; try { ja = sessionStorage.getItem('ivo-lead'); } catch (e) {}
       if (!ja) { window.fbq('track', 'Lead'); try { sessionStorage.setItem('ivo-lead', '1'); } catch (e) {} }
     }
-  };
+  }
   var M = window.IVO_MEDICAO;
   function carregarMedicao() {
     if (M.googleTagId) {
       var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + M.googleTagId; document.head.appendChild(s);
       window.gtag = function () { window.dataLayer.push(arguments); };
-      window.gtag('js', new Date()); window.gtag('config', M.googleTagId);
+      window.gtag('js', new Date());
+      // Sem anúncio personalizado nem lista de remarketing. O Google recebe a visita e, no toque do WhatsApp, a conversão.
+      // Fonte: https://developers.google.com/tag-platform/security/guides/privacy ("Desativar a personalização de publicidade").
+      window.gtag('config', M.googleTagId, { allow_ad_personalization_signals: false });
     }
     if (M.metaPixelId) {
       /* eslint-disable */
@@ -78,17 +114,21 @@
     }
   }
   if (M && (M.googleTagId || M.metaPixelId)) {
+    // "sim-2" (22/12/2026): o aceite de agora vale para a Meta e o Google. Quem tinha aceitado antes, só com a Meta ("sim"),
+    // vê o aviso de novo; quem recusou continua sem aviso.
     var aceite = null; try { aceite = localStorage.getItem('ivo-cookies'); } catch (e) {}
-    if (aceite === 'sim') carregarMedicao();
+    if (aceite === 'sim-2') carregarMedicao();
     else if (aceite !== 'nao') {
       var barra = document.createElement('div');
       barra.className = 'cookies'; barra.setAttribute('data-tema', 'claro'); barra.setAttribute('role', 'region'); barra.setAttribute('aria-label', 'Cookies');
-      barra.innerHTML = '<p>Usamos cookies de medição para saber quais anúncios e páginas são úteis. <a href="/privacidade/">Privacidade</a></p><div class="acoes"><button class="botao" type="button" data-c="sim">Aceitar</button><button class="botao" type="button" data-c="nao">Recusar</button></div>';
+      barra.innerHTML = '<p>Usamos cookies para medir quais anúncios e páginas são úteis. <a href="/privacidade/">Privacidade</a></p><div class="acoes"><button class="botao" type="button" data-c="sim">Aceitar</button><button class="botao" type="button" data-c="nao">Recusar</button></div>';
       document.body.appendChild(barra);
+      ESPERA = [];
       barra.addEventListener('click', function (e) {
         var b = e.target.closest('[data-c]'); if (!b) return;
-        try { localStorage.setItem('ivo-cookies', b.getAttribute('data-c')); } catch (x) {}
-        if (b.getAttribute('data-c') === 'sim') carregarMedicao();
+        try { localStorage.setItem('ivo-cookies', b.getAttribute('data-c') === 'sim' ? 'sim-2' : 'nao'); } catch (x) {}
+        var guardados = ESPERA || []; ESPERA = null;
+        if (b.getAttribute('data-c') === 'sim') { carregarMedicao(); guardados.forEach(function (x) { enviar(x[0], x[1]); }); }
         barra.remove();
       });
     }
@@ -97,21 +137,38 @@
   // Rodapé: "Preferências de cookies" apaga a escolha e mostra o aviso de novo.
   document.addEventListener('click', function (e) {
     if (!e.target.closest('[data-cookies-prefs]')) return;
-    try { localStorage.removeItem('ivo-cookies'); } catch (x) {}
-    document.cookie = '_fbp=; Max-Age=0; path=/; domain=.' + location.hostname.replace(/^www\./, '');
+    // Além da escolha, sai o que as etiquetas do Google e da Meta gravam no navegador (22/12/2026).
+    try { ['ivo-cookies', '_gcl_ls', 'multiFbc', 'lastExternalReferrer', 'lastExternalReferrerTime'].forEach(function (k) { localStorage.removeItem(k); }); } catch (x) {}
+    // Cookies da Meta (_fbp, _fbc) e do Google Ads (_gcl_...).
+    document.cookie.split(';').forEach(function (c) {
+      var n = c.split('=')[0].trim();
+      if (n === '_fbp' || n === '_fbc' || n.indexOf('_gcl_') === 0) document.cookie = n + '=; Max-Age=0; path=/; domain=.' + location.hostname.replace(/^www\./, '');
+    });
     location.reload();
   });
 
   // Links fixos de WhatsApp: acrescenta a origem e registra o clique.
   var tituloArtigo = location.pathname.indexOf('/artigos/') === 0 && document.querySelector('.artigo-capa h1');
+  // Página com mensagem própria (ferramenta ou área, no cartão da lateral): os botões do topo, do menu e o flutuante levam essa
+  // mensagem, e não a geral (22/12/2026). O nome do botão na medição não muda.
+  var propria = document.querySelector('aside a[data-wa^="ferramenta-"], aside a[data-wa^="area-"]'), textoProprio = '';
+  try { if (propria) textoProprio = new URL(propria.href).searchParams.get('text') || ''; } catch (e) {}
+  // O navegador troca espaço por "+" ao remontar o endereço; com %20, a mensagem chega igual em qualquer celular (22/12/2026).
+  function semMais(u) { return u.toString().replace(/\+/g, '%20'); }
   document.querySelectorAll('a[data-wa]').forEach(function (a) {
     var ref = window.ivoOrigem();
+    if (textoProprio && /^(topo|menu|flutuante)$/.test(a.getAttribute('data-wa'))) {
+      try { var p = new URL(a.href); p.searchParams.set('text', textoProprio); a.href = semMais(p); } catch (e) {}
+    }
     if (tituloArtigo) {
-      try { var w = new URL(a.href), m = w.searchParams.get('text') || ''; w.searchParams.set('text', m.replace(/Vim pelo site \([^)]*\)/, 'Vim pelo artigo "' + tituloArtigo.textContent.trim() + '"')); a.href = w.toString(); } catch (e) {}
+      try { var w = new URL(a.href), m = w.searchParams.get('text') || ''; w.searchParams.set('text', m.replace(/Vim pelo site \([^)]*\)/, 'Vim pelo artigo "' + tituloArtigo.textContent.trim() + '"')); a.href = semMais(w); } catch (e) {}
     }
     if (ref) {
-      try { var u = new URL(a.href); u.searchParams.set('text', (u.searchParams.get('text') || '') + '\n\n' + ref); a.href = u.toString(); } catch (e) {}
+      try { var u = new URL(a.href); u.searchParams.set('text', (u.searchParams.get('text') || '') + '\n\n' + ref); a.href = semMais(u); } catch (e) {}
     }
+    // Página medida: o WhatsApp abre em outra aba (22/12/2026). Na mesma aba, com internet lenta, a página fechava antes de o toque
+    // ser registrado. Os botões do resultado das ferramentas já abriam assim.
+    if (M) a.target = '_blank';
     a.addEventListener('click', function () { window.ivoEvento('whatsapp_clique', { origem: a.getAttribute('data-wa') }); });
   });
 

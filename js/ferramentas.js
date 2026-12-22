@@ -47,6 +47,9 @@
     var o = window.ivoOrigem ? window.ivoOrigem() : '';
     return 'https://wa.me/' + (IVO.whatsapp || '') + '?text=' + encodeURIComponent(msg + (o ? '\n\n' + o : ''));
   }
+  // Guarda a mensagem da própria página, para o botão voltar a ela quando o resultado sai da tela (22/12/2026).
+  function guardar(a) { if (!a.hasAttribute('data-inicial')) a.setAttribute('data-inicial', a.href); }
+  function voltarMensagem() { document.querySelectorAll('[data-inicial]').forEach(function (a) { a.href = a.getAttribute('data-inicial'); }); }
   function prepararEnvio(form, msg) {
     Array.prototype.forEach.call(form.querySelectorAll('[data-enviar]'), function (a) {
       a.href = wa(msg); a.target = '_blank';
@@ -54,11 +57,17 @@
     });
     // Depois do resultado, o botão flutuante da página também leva o resumo (e não a mensagem genérica).
     var flut = document.querySelector('.wa-flutuante');
-    if (flut) { flut.href = wa(msg); flut.target = '_blank'; }
+    if (flut) { guardar(flut); flut.href = wa(msg); flut.target = '_blank'; }
+    // O do topo também: no celular, com o resultado na tela, o flutuante some e o do topo é o que fica sempre à vista (22/12/2026).
+    var topoWa = document.querySelector('.botao--topo');
+    if (topoWa) { guardar(topoWa); topoWa.href = wa(msg); topoWa.target = '_blank'; }
     var c = form.querySelector('[data-copiar]');
     if (c) c.onclick = function () {
-      var ok = function () { c.textContent = 'Resumo copiado'; setTimeout(function () { c.textContent = 'Copiar resumo'; }, 1800); };
-      if (navigator.clipboard) navigator.clipboard.writeText(msg).then(ok, function () {}); else ok();
+      // Copia com a mesma linha "Ref." do botão do WhatsApp e só diz que copiou quando copiou de verdade (22/12/2026).
+      var o = window.ivoOrigem ? window.ivoOrigem() : '';
+      var diz = function (t) { c.textContent = t; setTimeout(function () { c.textContent = 'Copiar resumo'; }, 1800); };
+      var falhou = function () { diz('Não foi possível copiar'); };
+      if (navigator.clipboard) navigator.clipboard.writeText(msg + (o ? '\n\n' + o : '')).then(function () { diz('Resumo copiado'); }, falhou); else falhou();
     };
   }
   // Mostra o resultado. o = { rotulo, numero, linhas, selo, nota, msg }
@@ -67,11 +76,17 @@
     if (o.rotulo) sai(form, 'rotulo').textContent = o.rotulo;
     sai(form, 'numero').textContent = o.numero;
     sai(form, 'linhas').innerHTML = o.linhas || '';
-    sai(form, 'selo').innerHTML = o.selo || '';
+    // O selo é a resposta curta e fica antes do botão do WhatsApp; as notas longas vêm logo depois dele, no mesmo cartão (22/12/2026).
+    var extra = o.selo || '', notas = sai(form, 'notas'), corte = notas ? extra.indexOf('<p class="resultado__nota">') : -1;
+    if (corte < 0) corte = extra.length;
+    sai(form, 'selo').innerHTML = extra.slice(0, corte);
+    if (notas) notas.innerHTML = extra.slice(corte);
     if (o.nota != null) { var n = sai(form, 'nota'); n.textContent = o.nota; n.hidden = !o.nota; }
     res.hidden = false;
-    var r = res.getBoundingClientRect();
-    if (r.top > window.innerHeight * 0.75 || r.top < 0) res.scrollIntoView({ block: 'start' });
+    // A tela vai até o resultado quando ele abre fora dela ou atrás do aviso de cookies (22/12/2026).
+    // No computador o aviso fica no canto, ao lado do resultado: só conta quando cobre a mesma faixa da tela.
+    var r = res.getBoundingClientRect(), av = document.querySelector('.cookies'), c = av && av.getBoundingClientRect();
+    if (r.top < 0 || r.top > window.innerHeight * 0.75 || (c && c.right > r.left && r.top + 160 > c.top)) res.scrollIntoView({ block: 'start' });
     evento('ferramenta_resultado', { ferramenta: form.getAttribute('data-ferramenta') });
     prepararEnvio(form, o.msg);
   }
@@ -104,7 +119,7 @@
     return ok;
   }
   // Com dado inválido, o resultado da conta anterior sai da tela (ele não vale para os dados novos).
-  function esconderResultado(form) { var res = form.querySelector('.resultado'); if (res) res.hidden = true; }
+  function esconderResultado(form) { var res = form.querySelector('.resultado'); if (res) res.hidden = true; voltarMensagem(); }
   // Campos que só aparecem conforme uma resposta: acerta ao abrir a página e quando o navegador
   // a devolve com as respostas anteriores (botão "voltar"), para a resposta e o campo não se desencontrarem.
   function aoAbrir(fn) { fn(); window.addEventListener('pageshow', fn); }
@@ -581,12 +596,12 @@
       if (!validar(form, [['data', !!d], ['toldias', t >= 0 && t <= TOLERANCIA_MAX && Math.floor(t) === t, 'Informe um número de dias de 0 a 180.']])) return;
       if (d < ENTREGA_MIN) { erro(form, 'data', false, 'Para entregas previstas antes de 2019, a conta é outra. Fale com o escritório.'); esconderResultado(form); return; }
       var lim = maisDias(d, t), h = hojeUTC(), atraso = dias(lim, h);
-      var html = linha('Data prevista no contrato', dataCurta(d)) + linha('Tolerância considerada', t ? plural(t, 'dia corrido', 'dias corridos') : 'nenhuma');
+      var html = linha('Data de entrega informada', dataCurta(d)) + linha('Tolerância considerada', t ? plural(t, 'dia corrido', 'dias corridos') : 'nenhuma');
       var s;
       if (atraso > 0) {
-        html += linha('Dias de atraso após o limite', String(atraso));
-        if (pago > 0) html += linha('Referência do <span style="white-space:nowrap">art. 43-A</span>, § 2º: 1% do valor pago à incorporadora por mês de atraso, proporcional aos dias', moeda.format(pago * 0.01 * atraso / 30));
-        s = selo('atencao', 'Prazo de entrega ultrapassado') + nota('Quem não deu causa ao atraso e prefere desfazer o contrato tem direito, pela lei, a receber de volta tudo o que pagou, mais a multa prevista no contrato, em até 60 dias. Veja a ferramenta <a href="/ferramentas/distrato-do-imovel/">Distrato do imóvel na planta</a>.');
+        html += linha('Dias de atraso até hoje', String(atraso));
+        if (pago > 0) html += linha('Referência da lei para quem mantém o contrato e está em dia: 1% do valor pago à incorporadora por mês de atraso, até hoje', moeda.format(pago * 0.01 * atraso / 30));
+        s = selo('atencao', 'Prazo de entrega ultrapassado') + nota('Se as chaves já foram entregues, o atraso conta só até a entrega, e não até hoje.') + nota('Quem não deu causa ao atraso e prefere desfazer o contrato tem direito, pela lei, a receber de volta tudo o que pagou, mais a multa prevista no contrato, em até 60 dias. Veja a ferramenta <a href="/ferramentas/distrato-do-imovel/">Distrato do imóvel na planta</a>.');
       } else {
         html += linha('Dias até o limite', String(-atraso));
         s = selo('ok', 'Ainda dentro do prazo');
@@ -594,7 +609,7 @@
       if (tol === 'ns') s += nota('Como a tolerância não foi informada, a conta considera os 180 dias, que é o cenário menos favorável ao comprador. Sem previsão clara no contrato, não há tolerância e o atraso conta desde a data prevista.');
       publicar(form, {
         numero: dataLonga(lim), linhas: html, selo: s,
-        msg: 'Olá, equipe IVO. Usei a ferramenta de prazo de entrega do imóvel no site.\n\nEntrega prevista: ' + dataCurta(d) + '. Tolerância no contrato: ' + (tol === 'ns' ? 'não sei (conta feita com 180 dias)' : t ? plural(t, 'dia', 'dias') : 'não prevista') + '. Data limite: ' + dataCurta(lim) + '.' + (atraso > 0 ? ' Atraso de ' + plural(atraso, 'dia', 'dias') + ' até hoje.' : '') + (pago > 0 ? ' Já paguei ' + moeda.format(pago) + '.' : '') + '\n\nGostaria de conversar sobre o contrato.',
+        msg: 'Olá, equipe IVO. Usei a ferramenta de prazo de entrega do imóvel no site.\n\nData de entrega que informei: ' + dataCurta(d) + '. Tolerância no contrato: ' + (tol === 'ns' ? 'não sei (conta feita com 180 dias)' : t ? plural(t, 'dia', 'dias') : 'não prevista') + '. Data limite: ' + dataCurta(lim) + '.' + (atraso > 0 ? ' Atraso de ' + plural(atraso, 'dia', 'dias') + ' até hoje.' : '') + (pago > 0 ? ' Já paguei ' + moeda.format(pago) + '.' : '') + '\n\nGostaria de conversar sobre o contrato.',
       });
     });
   }
@@ -848,7 +863,7 @@
       if (ev.target.closest('[data-seguir-multi]')) return responder(atual.i, Array.prototype.map.call(form.querySelectorAll('[name="multi"]:checked'), function (c) { return c.value; }));
       if (ev.target.closest('[data-seguir]')) { guardarDocs(); return mostrar({ t: 'contato' }); }
       if (ev.target.closest('[data-voltar]')) { if (atual.t === 'docs') guardarDocs(); var ant = pilha.pop(); if (ant) mostrar(ant, true); return; }
-      if (ev.target.closest('[data-recomecar]')) { e = { area: null, sit: null, resp: {}, docs: [] }; pilha = []; atual = null; form.reset(); form.aceite.closest('.check').style.color = ''; mostrar({ t: 'area' }); return; }
+      if (ev.target.closest('[data-recomecar]')) { e = { area: null, sit: null, resp: {}, docs: [] }; pilha = []; atual = null; form.reset(); form.aceite.closest('.check').style.color = ''; voltarMensagem(); mostrar({ t: 'area' }); return; }
       if (ev.target.closest('[data-finalizar]')) finalizar();
     });
     form.addEventListener('submit', function (ev) { ev.preventDefault(); });
@@ -856,7 +871,7 @@
 
     // Página de área ou anúncio pode abrir com a área, ou a área e a situação, já escolhidas:
     // ?area=direito-a-saude   ou   ?area=direito-a-saude&caso=negativa
-    var qs = new URLSearchParams(location.search), preArea = qs.get('area'), preCaso = qs.get('caso');
+    var qs = new URLSearchParams(window.IVO_BUSCA || location.search), preArea = qs.get('area'), preCaso = qs.get('caso');
     mostrar({ t: 'area' });
     if (preArea && R.areas[preArea]) {
       escolherArea(preArea);
@@ -955,16 +970,17 @@
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var S = num(form.salario.value), M = Math.round(num(form.meses.value)), sit = marcado(form, 'situacao');
-      if (!validar(form, [['salario', S > 0], ['meses', M > 0 && M <= 600]])) return;
+      if (!validar(form, [['salario', S > 0, 'Informe o salário por mês, em reais.'], ['meses', M > 0 && M <= 600, 'Informe quantos meses ficaram sem depósito. Só o número.']])) return;
       var Mc = Math.min(M, 60), dep = S * 0.08, total = dep * Mc;
       var html = linha('Depósito devido por mês (8%)', moeda.format(dep)) + linha('Meses sem depósito', String(M)) + (M > 60 ? linha('Meses considerados (cinco anos)', '60') : '');
       if (sit === 'sem') html += linha('Multa de 40% sobre esses depósitos', moeda.format(total * 0.4));
       var s = selo('neutro', 'Referência de 8% do salário por mês');
       if (sit === 'sem') s += nota('Na dispensa sem justa causa, a multa de 40% incide sobre todos os depósitos devidos durante o contrato, inclusive os que não foram feitos (Lei 8.036/1990, art. 18, § 1º).');
-      if (sit === 'sim') s += nota('A falta de depósitos é descumprimento de obrigação do contrato e pode, conforme o caso, justificar a rescisão indireta (CLT, art. 483, "d"). A decisão de sair deve ser tomada com orientação de advogado.');
+      if (sit === 'sim') s += nota('A falta de depósitos é descumprimento de obrigação do contrato e pode, conforme o caso, justificar a saída por culpa da empresa, chamada rescisão indireta (CLT, art. 483, "d"). A decisão de sair deve ser tomada com orientação de advogado.');
+      if (sit !== 'sim') s += nota('Em regra, quem já saiu da empresa tem até dois anos, contados do fim do contrato, para cobrar esses depósitos na Justiça (Constituição, art. 7º, XXIX).');
       publicar(form, {
         numero: moeda.format(total), linhas: html, selo: s,
-        msg: 'Olá, equipe IVO. Usei a ferramenta do FGTS no site.\n\nSalário médio de ' + moeda.format(S) + '. O extrato mostra ' + plural(M, 'mês', 'meses') + ' sem depósito.' + ({ sim: ' Ainda trabalho na empresa.', sem: ' Fui dispensado sem justa causa.', outro: ' Já saí da empresa.' })[sit] + '\n\nGostaria de conversar sobre o caso.',
+        msg: 'Olá, equipe IVO. Usei a ferramenta do FGTS no site.\n\nSalário médio de ' + moeda.format(S) + '. Informei ' + plural(M, 'mês', 'meses') + ' sem depósito.' + ({ sim: ' Ainda trabalho na empresa.', sem: ' Fui dispensado sem justa causa.', outro: ' Já saí da empresa.' })[sit] + '\n\nGostaria de conversar sobre o caso.',
       });
     });
   }

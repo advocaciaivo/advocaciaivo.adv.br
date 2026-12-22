@@ -409,6 +409,9 @@ body[data-tema="escuro"] .wa-flutuante { background: var(--areia); color: var(--
 .campo textarea { min-height: 8rem; resize: vertical; }
 .campo input:focus, .campo select:focus, .campo textarea:focus { outline: none; border-color: var(--verde); box-shadow: 0 0 0 3px rgba(23,63,53,.18); }
 .campo__ajuda { font-size: .85rem; color: var(--cinza); }
+.campo__ajuda a[data-wa] { position: relative; padding-block: .9rem; } /* área de toque da ligação, sem mexer na altura da linha */
+.dica--celular { display: none; }
+@media (max-width: 560px) { .dica--larga { display: none; } .dica--celular { display: inline; } }
 .mes-ano { display: grid; grid-template-columns: 1.4fr 1fr; gap: .5rem; }
 .campos > [data-fim][hidden] { display: none; }
 .ferramenta__data { font-size: .85rem; color: var(--cinza); }
@@ -590,10 +593,14 @@ fieldset { border: 0; padding: 0; margin: 0; display: grid; gap: .6rem; }
 .ferramenta__aside { display: grid; gap: 1.5rem; align-content: start; }
 .ferramenta__aside .docs a { color: var(--cafe); }
 @media (max-width: 960px) { .ferramenta__cabeca { position: static; } .ferr-topo { padding-top: calc(var(--topo-h) + 1.25rem); } .selos-confianca { display: none; } .ferramenta__cabeca .migalhas { display: none; } }
-/* vindo de anúncio, a página de ferramenta fica sem o menu (só marca e WhatsApp) */
-.veio-de-anuncio.pagina-ferramenta .topo__nav, .veio-de-anuncio.pagina-ferramenta .topo__menu { display: none; }
-.veio-de-anuncio.pagina-ferramenta .botao--topo { display: inline-flex; margin-left: auto; }
-@media (max-width: 1080px) { .veio-de-anuncio.pagina-ferramenta .botao--topo span { display: none; } .veio-de-anuncio.pagina-ferramenta .botao--topo { min-width: 3rem; min-height: 3rem; justify-content: center; } }
+/* vindo de anúncio, a página de ferramenta e a de área ficam sem o menu (só marca e WhatsApp) */
+.veio-de-anuncio.pagina-ferramenta .topo__nav, .veio-de-anuncio.pagina-ferramenta .topo__menu,
+.veio-de-anuncio.pagina-area .topo__nav, .veio-de-anuncio.pagina-area .topo__menu { display: none; }
+.veio-de-anuncio.pagina-ferramenta .botao--topo, .veio-de-anuncio.pagina-area .botao--topo { display: inline-flex; margin-left: auto; }
+@media (max-width: 1080px) {
+  .veio-de-anuncio.pagina-ferramenta .botao--topo span, .veio-de-anuncio.pagina-area .botao--topo span { display: none; }
+  .veio-de-anuncio.pagina-ferramenta .botao--topo, .veio-de-anuncio.pagina-area .botao--topo { min-width: 3rem; min-height: 3rem; justify-content: center; }
+}
 
 /* atalho para ferramenta na página de área */
 .ferr-atalho { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: 1rem; }
@@ -608,7 +615,8 @@ fieldset { border: 0; padding: 0; margin: 0; display: grid; gap: .6rem; }
 .cookies a { color: var(--verde); }
 .cookies .botao { min-height: 2.6rem; padding: .6rem 1rem; }
 @media (max-width: 600px) {
-  .cookies { left: .5rem; right: .5rem; bottom: .5rem; padding: .9rem 1rem; gap: .7rem; }
+  .cookies { left: .5rem; right: .5rem; bottom: .25rem; padding: .5rem .8rem; gap: .4rem; line-height: 1.3; }
+  .cookies a { padding-block: .6rem .2rem; } /* área de toque do link, sem mexer na altura do aviso */
   .cookies .acoes { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
   .cookies .botao { justify-content: center; padding-inline: .5rem; }
 }
@@ -892,6 +900,7 @@ body:has(.resultado:not([hidden])) .wa-flutuante { display: none; }
 }
 @media (max-width: 600px) {
   .resultado__linha, .check, .opcao span, .cookies { font-size: 1rem; }
+  .cookies .botao { min-height: 2.75rem; padding-block: .4rem; } /* aviso mais baixo no celular (22/12/2026): botões de 44 px, os dois com o mesmo peso */
   .resultado__nota, .campo__ajuda, .autor p { font-size: .9375rem; }
   .n-pilha h2.rotulo, .diag-escolhas--areas button small { font-size: .8125rem; }
 }
