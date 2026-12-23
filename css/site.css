@@ -916,8 +916,11 @@ body:has(.resultado:not([hidden])) .wa-flutuante { display: none; }
 .prosa .tabela tr:last-child td { border-bottom: 0 !important; }
 .prosa .tabela td:first-child { font-weight: 500; color: var(--cafe); }
 @media (max-width: 600px) {
-  .prosa .tabela table:not(:has(th:nth-child(4))) { min-width: 0; font-size: .86rem; line-height: 1.42; hyphens: auto; overflow-wrap: anywhere; }
+  .prosa .tabela table:not(:has(th:nth-child(4))) { min-width: 0; font-size: .86rem; line-height: 1.42; hyphens: auto; overflow-wrap: break-word; hyphenate-limit-chars: 8 3 3; -webkit-hyphenate-limit-before: 4; -webkit-hyphenate-limit-after: 4; }
   .prosa .tabela table:not(:has(th:nth-child(4))) :is(th, td) { padding: .6rem .55rem !important; }
+}
+@media (max-width: 380px) {
+  .prosa .tabela table:not(:has(th:nth-child(4))) :is(th, td) { padding: .6rem .4rem !important; }
 }
 .prosa .exemplo { padding: 1.5rem 1.75rem; background: var(--cartao); border-left: 2px solid var(--verde); }
 .prosa .exemplo p + p { margin-top: 1rem; }
