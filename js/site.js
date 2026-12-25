@@ -212,8 +212,9 @@
   }
 
   // ------------------------------------------------- fotos que trocam --
-  // [data-troca]: as fotos passam sozinhas a cada 4,5 s. As setas trocam na mão,
-  // o botão de pausa segura a troca e, no celular, vale arrastar para o lado.
+  // [data-troca]: cada foto fica 30 segundos (pedido do João, 25/12/2026). As setas trocam na mão e a foto
+  // escolhida também fica os 30 segundos; o botão de pausa segura a troca e, no celular, vale arrastar para o lado.
+  // O mouse em cima da foto não segura mais a troca: com 30 segundos dá tempo de olhar, e para segurar há o botão.
   // Com "reduzir movimento" ligado no aparelho, começam paradas.
   var ICO = {
     ant: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H6M11 6l-6 6 6 6" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>',
@@ -224,7 +225,7 @@
   Array.prototype.forEach.call(document.querySelectorAll('[data-troca]'), function (fig) {
     var fotos = fig.querySelectorAll('picture');
     if (fotos.length < 2) return;
-    var i = 0, timer = null, dentro = false;
+    var i = 0, timer = null;
     var rodando = !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
     var barra = document.createElement('div');
     barra.className = 'n-troca__barra';
@@ -241,7 +242,7 @@
     }
     function agenda() {
       clearInterval(timer); timer = null;
-      if (rodando && !dentro && !document.hidden) timer = setInterval(function () { mostra(i + 1); }, 4500);
+      if (rodando && !document.hidden) timer = setInterval(function () { mostra(i + 1); }, 30000);
     }
     function botao() {
       pausa.innerHTML = rodando ? ICO.pausa : ICO.toca;
@@ -253,10 +254,6 @@
       var t = b.getAttribute('data-t');
       if (t === 'pausa') { rodando = !rodando; botao(); agenda(); } else passo(t === 'prox' ? 1 : -1);
     });
-    fig.addEventListener('mouseenter', function () { dentro = true; agenda(); });
-    fig.addEventListener('mouseleave', function () { dentro = false; agenda(); });
-    fig.addEventListener('focusin', function () { dentro = true; agenda(); });
-    fig.addEventListener('focusout', function () { dentro = false; agenda(); });
     var x0 = null;
     fig.addEventListener('touchstart', function (e) { x0 = e.touches[0].clientX; }, { passive: true });
     fig.addEventListener('touchend', function (e) {
