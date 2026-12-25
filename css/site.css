@@ -924,3 +924,30 @@ body:has(.resultado:not([hidden])) .wa-flutuante { display: none; }
 }
 .prosa .exemplo { padding: 1.5rem 1.75rem; background: var(--cartao); border-left: 2px solid var(--verde); }
 .prosa .exemplo p + p { margin-top: 1rem; }
+
+/* Ferramentas (23/12/2026): botão com palavras para o WhatsApp logo abaixo da frase de abertura, como na página de área.
+   Aparece só onde a página fica em uma coluna (celular e tablet em pé, até 960 px de largura). Em telas mais largas nada
+   muda: a coluna do título, que fica presa ao rolar, não cresce, e o topo do computador já traz o botão escrito.
+   Nessas mesmas larguras, o topo da ferramenta fica mais junto (só espaços, nenhuma letra muda de tamanho), para o botão
+   não empurrar o formulário: o primeiro campo fica onde estava ou um pouco acima (8 px acima no celular). */
+.ferramenta__acoes { margin-top: 1rem; }
+@media (min-width: 961px) { .ferramenta__acoes { display: none; } }
+@media (max-width: 960px) {
+  .pagina-ferramenta .ferr-topo { padding-top: calc(var(--topo-h) + .5rem); }
+  .ferr-topo .ferramenta { gap: 1.25rem; }
+  .ferramenta__cabeca .rotulo { margin-top: 0; }
+  .ferramenta__cabeca h1 { margin-top: .5rem; }
+  .ferramenta__cabeca .lede { margin-top: .75rem; }
+}
+
+/* Aviso de cookies nas páginas de ferramenta, no celular (23/12/2026): o texto e os dois botões ficam na mesma linha, e o
+   aviso fica mais baixo (de 110 para 69 a 88 px), para cobrir menos a primeira tela. Só posição e tamanho: o texto, os botões
+   e o que eles fazem continuam iguais, os dois botões com o mesmo peso e 44 px de altura; a letra do texto vai de 16 para
+   14 px. Abaixo de 350 px de largura não cabe: vale o desenho anterior, com os botões embaixo do texto. Nas outras páginas o
+   aviso não muda; para valer no site inteiro, basta tirar ".pagina-ferramenta" das quatro linhas. */
+@media (min-width: 350px) and (max-width: 600px) {
+  .pagina-ferramenta .cookies { grid-template-columns: minmax(0, 1fr) auto; align-items: center; column-gap: .6rem; padding: .4rem .6rem; font-size: .875rem; }
+  .pagina-ferramenta .cookies a { padding-block: .7rem .3rem; } /* a área de toque do link não diminui com a letra menor */
+  .pagina-ferramenta .cookies .acoes { gap: .35rem; }
+  .pagina-ferramenta .cookies .botao { padding-inline: .35rem; letter-spacing: .08em; }
+}
