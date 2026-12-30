@@ -1077,28 +1077,33 @@ Fontes oficiais: [Constituição Federal, Ato das Disposições Constitucionais 
 
 ## Direito do Consumidor
 
-### Aviso de corte de energia por conta atrasada: 15 dias de antecedência e como conferir
+### Recebi aviso de corte de energia: o que conferir e o que fazer
 Endereço: https://advocaciaivo.adv.br/artigos/aviso-de-corte-de-energia-15-dias/
-Área: Direito do Consumidor · Atualizado em 10 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+Área: Direito do Consumidor · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
 
-Por conta atrasada, o aviso de corte tem de vir com pelo menos 15 dias de antecedência. Ele pode estar impresso em destaque na fatura ou vir em comunicado escrito, específico e com entrega comprovada.
+Quem recebeu aviso de corte de energia tem pelo menos 15 dias, contados do dia útil seguinte ao recebimento, para pagar antes que a luz possa ser desligada. Antes de pagar, confira se ele é mesmo da distribuidora, qual é a data limite e se a conta está em aberto. Corte sem aviso, ou antes da data escrita nele, é irregular: a luz tem de voltar em até 4 horas depois da sua reclamação.
 
-- O aviso por inadimplemento exige pelo menos 15 dias de antecedência (Resolução Normativa ANEEL 1.000/2021, art. 360, § 1º, II).
-- A distribuidora escolhe a forma: comunicado escrito com entrega comprovada ou texto impresso em destaque na fatura.
-- O corte não pode começar na sexta-feira, no sábado, no domingo, em feriado ou na véspera de feriado.
-- Em regra, passados 90 dias do vencimento, aquela conta não justifica mais o corte.
-- A dívida continua e pode ser cobrada de outras formas.
+- O aviso pode vir em destaque na própria conta de luz; comunicado separado só é obrigatório em dois casos.
+- Conta paga até a data limite, ou pelo QR Code do Pix antes de a equipe desligar, já não pode levar ao corte.
+- Pela norma, reclamar da conta do mês não segura o corte; reclamar de diferença cobrada por meses anteriores segura, se for até a data limite.
+- Seguro, doação ou serviço extra cobrado na conta não pode levar ao corte.
 
-**O aviso na fatura vale como notificação?**
-Sim, se vier impresso em destaque na fatura e com pelo menos 15 dias de antecedência. A escolha entre fatura e comunicado escrito é da distribuidora.
+**O aviso veio por mensagem no celular. Vale?**
+Depende de você ter concordado antes em receber avisos assim, em termo de adesão. Mensagem dizendo que o pagamento não foi localizado não substitui o aviso de corte.
 
-**Passados 90 dias, a dívida deixa de existir?**
-Não. Em regra, a conta deixa de justificar o corte, mas a dívida continua e pode ser cobrada de outras formas.
+**Paguei depois da data do aviso. Ainda podem cortar?**
+Depende de como você pagou. Pelo QR Code do Pix, antes de a equipe desligar, o corte é indevido, mesmo depois da data. Por outro meio, envie o comprovante e deixe uma cópia em casa: mostrá-la à equipe impede o corte.
 
-**O corte pode começar na véspera de feriado?**
-Não. Por conta atrasada, o corte não pode começar em feriado nem no dia anterior a feriado.
+**Posso parcelar a conta do aviso?**
+Depende da distribuidora, que pode recusar o parcelamento da conta comum atrasada. Ela é obrigada a aceitar na baixa renda, se a dívida ainda não foi parcelada, e a parcelar, para qualquer consumidor, a diferença cobrada depois por falha dela ou defeito no medidor.
 
-Fontes oficiais: [Resolução Normativa ANEEL 1.000/2021, art. 360, § 1º, II, e § 2º](https://www2.aneel.gov.br/cedoc/ren20211000.html); [Lei 8.987/1995, art. 6º, § 3º, II, e § 4º; Resolução Normativa ANEEL 1.000/2021, art. 359](https://www.planalto.gov.br/ccivil_03/leis/l8987compilada.htm)
+**Se eu pagar uma conta que acho errada, perco o direito de reclamar?**
+Não. Se ficar constatado que a distribuidora cobrou a mais, a norma da ANEEL manda devolver em dobro o que você pagou a mais, com correção e juros; só volta sem a dobra se ela comprovar que o erro veio exclusivamente do consumidor ou de terceiro, nas condições da norma. Guarde o comprovante e o protocolo.
+
+**Não pedi o seguro que aparece na conta. O que faço?**
+Peça à distribuidora o cancelamento e a conta sem esse valor; a parte da energia continua devida. Se ela não provar que você pediu o serviço, devolve em dobro o que você já pagou por ele. A contribuição de iluminação pública e a taxa de lixo não entram nessa regra.
+
+Fontes oficiais: [Resolução Normativa 1.000/2021 da ANEEL, arts. 360 e 656](https://www2.aneel.gov.br/cedoc/ren20211000.html); [Lei 8.987/1995, art. 6º, § 3º](https://www.planalto.gov.br/ccivil_03/leis/l8987compilada.htm); [Procon-DF, Carta de Serviços de 2026](https://procon.df.gov.br/documents/d/procon/2026-carta-de-servicos-consumidor-eleitoral-pdf); [TJDFT, 2ª Turma Cível, março de 2026](https://jurisdf.tjdft.jus.br/api/v1/pesquisa/download/4de60d8a-b155-4c7b-8cc5-8672dbf9bf05)
 
 ### Com quantos dias de atraso a luz pode ser cortada?
 Endereço: https://advocaciaivo.adv.br/artigos/prazo-para-corte-de-luz-por-falta-de-pagamento/
