@@ -26,11 +26,11 @@ window.ivoBusca = (function () {
   }
   function acha(texto, formas) { return formas.some(function (f) { return (' ' + texto).indexOf(' ' + f) >= 0; }); }
 
-  // Nota de cada artigo para a busca: título vale mais, depois seção, pergunta e descrição. "faltam" = palavras sem nenhuma resposta.
+  // Nota de cada artigo para a busca: título vale mais, depois seção, pergunta, descrição e quem assina. "faltam" = palavras sem nenhuma resposta.
   function avaliar(x, ts, area) {
     var nota = 0, faltam = 0, melhor = null, melhorNota = 0;
     ts.forEach(function (formas) {
-      var n = (acha(x.t, formas) ? 10 : 0) + (acha(x.b, formas) ? 4 : 0) + (acha(area, formas) ? 3 : 0) + (acha(x.d, formas) ? 3 : 0);
+      var n = (acha(x.t, formas) ? 10 : 0) + (acha(x.b, formas) ? 4 : 0) + (acha(area, formas) ? 3 : 0) + (acha(x.d, formas) ? 3 : 0) + (acha(x.p, formas) ? 3 : 0);
       var trechos = x.s.concat(x.q).filter(function (y) { return acha(y.n, formas); }).length;
       n += Math.min(trechos, 4);
       if (!n) faltam++;
@@ -46,7 +46,7 @@ window.ivoBusca = (function () {
 
   // Uma linha do /artigos/busca.json pronta para comparar.
   function linha(x) {
-    return { t: simples(x.t), d: simples(x.d), b: simples(x.b),
+    return { t: simples(x.t), d: simples(x.d), b: simples(x.b), p: simples(x.p),
       s: x.s.map(function (y) { return { rotulo: y[0], id: y[1], n: simples(y[0]) }; }),
       q: x.q.map(function (y) { return { rotulo: y, id: 'perguntas', n: simples(y) }; }) };
   }

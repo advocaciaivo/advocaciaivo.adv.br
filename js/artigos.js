@@ -1,6 +1,7 @@
-/* IVO Advocacia · lista de artigos (/artigos/), 25/12/2026; por área do direito desde 30/12/2026
+/* IVO Advocacia · lista de artigos (/artigos/), 25/12/2026; por área do direito e por autor desde 30/12/2026
    A página já vem pronta do gerador, do mais novo ao mais antigo. Este arquivo só filtra, reordena e procura.
-   - Área: fica no endereço (/artigos/#direito-a-saude), para poder ser guardada, enviada e desfeita com o "voltar".
+   - Área e autor: ficam no endereço (/artigos/#direito-a-saude/mateus-ivo), para poderem ser guardados, enviados e desfeitos com o
+     "voltar". Os dois somam: com uma área escolhida, a conta de cada autor é a dessa área, e o contrário também.
    - Busca: acontece toda no aparelho; o que a pessoa digita não vai para o endereço nem para medição nenhuma.
    - Ordem, busca e "mostrar mais" ficam no histórico desta aba: quem abre um artigo e volta encontra a lista como deixou. */
 (function () {
@@ -11,22 +12,28 @@
   var lista = raiz.querySelector('[data-acervo-itens]');
   var itens = Array.prototype.slice.call(lista.children);        // na ordem do gerador: mais novos primeiro
   var links = Array.prototype.slice.call(raiz.querySelectorAll('a[data-area]'));
+  var autores = Array.prototype.slice.call(raiz.querySelectorAll('a[data-autor]'));
   var paineis = Array.prototype.slice.call(raiz.querySelectorAll('[data-painel]'));
   var novo = raiz.querySelector('[data-acervo-novo]');
   var status = raiz.querySelector('[data-acervo-status]');
   var ordem = document.getElementById('ordem-artigos');
-  var caixaOrdem = raiz.querySelector('.acervo__ordem');
+  var caixaAutor = document.getElementById('autor-artigos');       // no celular, faz o papel da lista de autores
+  var escolhas = raiz.querySelector('.acervo__escolhas');
   var mais = raiz.querySelector('[data-acervo-mais]');
   var vazio = raiz.querySelector('[data-acervo-vazio]');
+  var vazioTitulo = raiz.querySelector('[data-acervo-vazio-titulo]');
+  var vazioDica = raiz.querySelector('[data-acervo-vazio-dica]');
   var form = document.querySelector('[data-acervo-busca]');
   var campo = document.getElementById('busca-artigos');
-  var estado = { area: '', ordem: 'novos', busca: '', tudo: false };
+  var LIMPO = { area: '', autor: '', ordem: 'novos', busca: '', tudo: false };
+  var estado = Object.assign({}, LIMPO);
 
   // ------------------------------------------ busca (o motor está em busca.js) --
   var simples = ivoBusca.simples, termos = ivoBusca.termos;
-  var indice = {}, pedido = null;
+  var indice = {}, pedido = null, nomes = {};
+  autores.forEach(function (a) { nomes[a.dataset.autor] = a.dataset.nome || ''; });
   itens.forEach(function (li) { // antes de o índice chegar (ou se ele falhar), procura no que já está na página
-    indice[li.dataset.slug] = { t: simples(li.querySelector('h3').textContent), d: simples(li.querySelector('div > p').textContent), b: '', s: [], q: [] };
+    indice[li.dataset.slug] = { t: simples(li.querySelector('h3').textContent), d: simples(li.querySelector('div > p').textContent), b: '', p: simples(nomes[li.dataset.autor]), s: [], q: [] };
   });
   function carregar() {
     if (pedido) return;
@@ -47,10 +54,27 @@
     a.href = '/artigos/' + li.dataset.slug + '/#' + t.id; a.textContent = t.rotulo;
     p.appendChild(a);
   }
+  function escolhidos(area, autor) {
+    return itens.filter(function (li) { return (!area || li.dataset.area === area) && (!autor || li.dataset.autor === autor); });
+  }
+  function endereco(area, autor) { return [area, autor].filter(Boolean).join('/'); }
+  // Uma lista de escolhas (áreas ou autores): qual está escolhida, quantos artigos há em cada uma e para onde o link leva.
+  // Escolha sem nenhum artigo continua à vista, com o zero, e não abre.
+  function marcar(lista, chave) {
+    lista.forEach(function (a) {
+      var valor = a.dataset[chave], area = chave === 'area' ? valor : estado.area, autor = chave === 'autor' ? valor : estado.autor;
+      var n = escolhidos(area, autor).length, fim = endereco(area, autor), atual = valor === estado[chave];
+      a.querySelector('.acervo__conta').textContent = n;
+      a.setAttribute('href', '/artigos/' + (fim ? '#' + fim : ''));
+      if (atual) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+      if (!n && !atual) a.setAttribute('aria-disabled', 'true'); else a.removeAttribute('aria-disabled');
+      if (chave === 'autor') Array.prototype.forEach.call(caixaAutor.options, function (o) { if (o.value === valor) o.disabled = !n && !atual; });
+    });
+  }
   function desenhar() {
     var ts = termos(estado.busca), procurando = ts.length > 0, proximos = false;
-    var atual = links.filter(function (a) { return a.dataset.area === estado.area; })[0];
-    var visiveis = itens.filter(function (li) { return !estado.area || li.dataset.area === estado.area; });
+    var area = links.filter(function (a) { return a.dataset.area === estado.area; })[0];
+    var visiveis = escolhidos(estado.area, estado.autor);
     var notas = {};
     if (procurando) {
       visiveis.forEach(function (li) { notas[li.dataset.slug] = ivoBusca.avaliar(indice[li.dataset.slug], ts, simples(li.querySelector('.acervo__meta span').textContent)); });
@@ -66,9 +90,10 @@
     else if (estado.ordem === 'antigos') visiveis.reverse();
 
     // O destaque com foto é do artigo mais recente e só aparece na lista completa, na ordem do mais novo.
-    var destaque = !procurando && !estado.area && estado.ordem === 'novos';
+    var destaque = !procurando && !estado.area && !estado.autor && estado.ordem === 'novos';
     novo.hidden = !destaque;
-    paineis.forEach(function (p) { p.hidden = procurando || p.dataset.painel !== estado.area; });
+    // Com autor escolhido, em cima da lista fica a pessoa; só com a área, a área.
+    paineis.forEach(function (p) { p.hidden = procurando || p.dataset.painel !== (estado.autor || estado.area); });
     var linhas = destaque ? visiveis.filter(function (li) { return li.dataset.slug !== novo.dataset.acervoNovo; }) : visiveis;
     var teto = estado.tudo ? linhas.length : POR_VEZ;
     if (linhas.length - teto <= 2) teto = linhas.length; // não esconde um ou dois atrás de um botão
@@ -79,31 +104,35 @@
     mais.hidden = restam <= 0;
     mais.textContent = 'Mostrar mais ' + plural(restam);
     vazio.hidden = visiveis.length > 0;
-    caixaOrdem.hidden = procurando;
-    links.forEach(function (a) { if (a === atual) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+    vazioTitulo.textContent = procurando ? 'Nenhum artigo com essas palavras' : 'Nenhum artigo com essa escolha';
+    vazioDica.hidden = !procurando;
+    escolhas.hidden = procurando;
+    marcar(links, 'area'); marcar(autores, 'autor');
     status.textContent = procurando
       ? (!visiveis.length ? 'Nenhum resultado' : proximos ? 'Nenhum artigo tem todas as palavras. Os mais próximos:' : plural(visiveis.length) + ' para "' + estado.busca.trim() + '"')
       : plural(visiveis.length);
-    if (!procurando) { // no celular esta parte não aparece (a área e a ordem escolhidas estão logo acima e ao lado), mas o leitor de tela a diz
+    if (!procurando) { // no celular esta parte não aparece (o que foi escolhido está logo acima), mas o leitor de tela a diz
       var como = document.createElement('span');
       como.className = 'acervo__como';
-      como.textContent = (atual && atual.dataset.nome ? ' de ' + atual.dataset.nome : '') + (visiveis.length < 2 ? '' : estado.ordem === 'novos' ? ', do mais recente ao mais antigo' : ', do mais antigo ao mais recente');
+      como.textContent = (area && area.dataset.nome ? ' de ' + area.dataset.nome : '') + (estado.autor ? (visiveis.length === 1 ? ' assinado por ' : ' assinados por ') + nomes[estado.autor] : '') + (visiveis.length < 2 || estado.autor ? '' : estado.ordem === 'novos' ? ', do mais recente ao mais antigo' : ', do mais antigo ao mais recente');
       status.appendChild(como);
     }
     ordem.value = estado.ordem;
+    caixaAutor.value = estado.autor;
   }
 
   // ------------------------------------------------------------ histórico --
   // history.state é dividido com js/site.js (chave ivoBusca): aqui só se mexe na chave "acervo".
   function guardar(entradaNova) {
     var h = Object.assign({}, history.state, { acervo: Object.assign({}, estado) });
-    var url = location.pathname + location.search + (estado.area ? '#' + estado.area : '');
+    var fim = endereco(estado.area, estado.autor), url = location.pathname + location.search + (fim ? '#' + fim : '');
     try { history[entradaNova ? 'pushState' : 'replaceState'](h, '', url); } catch (e) {}
   }
   function doEndereco() {
-    var id = location.hash.slice(1), existe = links.some(function (a) { return a.dataset.area === id; });
+    var partes = location.hash.slice(1).split('/').filter(Boolean);
+    var ver = function (lista, chave) { return partes.filter(function (x) { return lista.some(function (a) { return a.dataset[chave] === x; }); })[0] || ''; };
     var g = (history.state && history.state.acervo) || {};
-    estado = { area: existe ? id : '', ordem: g.ordem === 'antigos' ? 'antigos' : 'novos', busca: g.busca || '', tudo: !!g.tudo };
+    estado = { area: ver(links, 'area'), autor: ver(autores, 'autor'), ordem: g.ordem === 'antigos' ? 'antigos' : 'novos', busca: g.busca || '', tudo: !!g.tudo };
     campo.value = estado.busca;
     if (estado.busca) carregar();
     desenhar();
@@ -113,7 +142,7 @@
     if (r.top < 0) window.scrollTo(0, window.scrollY + raiz.getBoundingClientRect().top - (document.querySelector('.topo') || raiz).offsetHeight);
   }
 
-  // Ao trocar de área ou de ordem, a lista nova sobe um pouco e aparece. A busca não faz isso: a cada letra, cansaria.
+  // Ao trocar de área, de autor ou de ordem, a lista nova sobe um pouco e aparece. A busca não faz isso: a cada letra, cansaria.
   function entrar() {
     if (!raiz.animate || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
     [novo].concat(paineis, lista).forEach(function (el) {
@@ -122,15 +151,21 @@
   }
 
   // -------------------------------------------------------------- comandos --
-  links.forEach(function (a) {
-    a.addEventListener('click', function (e) {
-      if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return; // abrir em outra aba continua funcionando
-      e.preventDefault();
-      if (estado.area === a.dataset.area && !estado.busca) return;
-      estado.area = a.dataset.area; estado.tudo = false; estado.busca = ''; campo.value = '';
-      guardar(true); desenhar(); aoTopoDaLista(); entrar();
+  function escolher(chave, valor) {
+    if (estado[chave] === valor && !estado.busca) return;
+    estado[chave] = valor; estado.tudo = false; estado.busca = ''; campo.value = '';
+    guardar(true); desenhar(); aoTopoDaLista(); entrar();
+  }
+  [[links, 'area'], [autores, 'autor']].forEach(function (x) {
+    x[0].forEach(function (a) {
+      a.addEventListener('click', function (e) {
+        if (a.hasAttribute('aria-disabled')) { e.preventDefault(); return; }
+        if (e.metaKey || e.ctrlKey || e.shiftKey || e.button) return; // abrir em outra aba continua funcionando
+        e.preventDefault(); escolher(x[1], a.dataset[x[1]]);
+      });
     });
   });
+  caixaAutor.addEventListener('change', function () { escolher('autor', caixaAutor.value); });
   ordem.addEventListener('change', function () { estado.ordem = ordem.value; estado.tudo = false; guardar(); desenhar(); entrar(); });
   mais.addEventListener('click', function () {
     var primeiro = lista.querySelectorAll('li:not([hidden])').length;
@@ -139,18 +174,18 @@
     if (li) li.querySelector('a').focus({ preventScroll: true }); // quem usa teclado segue de onde estava
   });
   raiz.querySelector('[data-acervo-limpar]').addEventListener('click', function () {
-    estado = { area: '', ordem: 'novos', busca: '', tudo: false }; campo.value = '';
+    estado = Object.assign({}, LIMPO); campo.value = '';
     guardar(); desenhar(); campo.focus();
   });
   var espera = null;
   campo.addEventListener('focus', carregar);
   campo.addEventListener('input', function () {
     carregar(); clearTimeout(espera);
-    espera = setTimeout(function () { estado.busca = campo.value; estado.area = campo.value.trim() ? '' : estado.area; estado.tudo = false; guardar(); desenhar(); }, 140);
+    espera = setTimeout(function () { estado.busca = campo.value; if (estado.busca.trim()) estado.area = estado.autor = ''; estado.tudo = false; guardar(); desenhar(); }, 140);
   });
   form.addEventListener('submit', function (e) {
     e.preventDefault(); clearTimeout(espera);
-    estado.busca = campo.value; if (estado.busca.trim()) estado.area = '';
+    estado.busca = campo.value; if (estado.busca.trim()) estado.area = estado.autor = '';
     guardar(); desenhar();
     if (window.matchMedia('(pointer: coarse)').matches) campo.blur(); // no celular, fecha o teclado e deixa ver a lista
   });
