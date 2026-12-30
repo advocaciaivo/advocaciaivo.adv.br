@@ -1100,25 +1100,33 @@ Não. Por conta atrasada, o corte não pode começar em feriado nem no dia anter
 
 Fontes oficiais: [Resolução Normativa ANEEL 1.000/2021, art. 360, § 1º, II, e § 2º](https://www2.aneel.gov.br/cedoc/ren20211000.html); [Lei 8.987/1995, art. 6º, § 3º, II, e § 4º; Resolução Normativa ANEEL 1.000/2021, art. 359](https://www.planalto.gov.br/ccivil_03/leis/l8987compilada.htm)
 
-### Conta de luz atrasada: em quanto tempo a distribuidora pode cortar a energia?
+### Com quantos dias de atraso a luz pode ser cortada?
 Endereço: https://advocaciaivo.adv.br/artigos/prazo-para-corte-de-luz-por-falta-de-pagamento/
-Área: Direito do Consumidor · Atualizado em 9 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+Área: Direito do Consumidor · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
 
-Por conta atrasada, a distribuidora precisa avisar o consumidor com pelo menos 15 dias de antecedência antes de cortar a luz. Além disso, o corte não pode começar em certos dias e, em regra, não vale mais para fatura vencida há mais de 90 dias.
+Com uma só conta em atraso, a luz já pode ser cortada a partir de 15 dias depois do aviso da distribuidora e, em regra, só até 90 dias depois do vencimento. Na casa classificada como baixa renda, a distribuidora também tem de esperar pelo menos 30 dias do vencimento. Esse corte é proibido na sexta-feira, no fim de semana, em feriado e na véspera de feriado.
 
-- O aviso do corte deve ter pelo menos 15 dias de antecedência.
-- O corte por atraso não pode começar de sexta a domingo, em feriado ou na véspera de feriado.
-- Em regra, passados 90 dias do vencimento, aquela conta não justifica mais o corte.
-- A dívida continua e pode ser cobrada de outras formas.
-- Cobrança por irregularidade no medidor segue regras próprias e pode ser contestada.
+- O aviso pode vir impresso na própria conta, e os 15 dias começam no dia útil seguinte à chegada dele.
+- Depois dos 90 dias a dívida continua, mas em regra já não permite o corte.
+- Mostrar à equipe o comprovante de pagamento impede que ela desligue a luz.
+- Para quem paga depois do corte, a luz volta em até 24 horas na cidade e 48 horas na área rural, e a contagem só começa em dia útil, das 8h às 18h.
 
-**O aviso pode vir só na fatura?**
-Pode, desde que impresso em destaque na fatura. A outra opção é uma notificação escrita, específica e com entrega comprovada (ANEEL, art. 360, § 2º).
+**Estou com duas contas atrasadas e só consigo pagar uma. Qual pago primeiro?**
+A que está no aviso: paga até a data limite escrita nele, ela não pode mais levar ao corte. Se o aviso cita as duas, peça logo o parcelamento da outra.
 
-**A distribuidora pode cortar a luz por uma conta vencida há mais de 90 dias?**
-Em regra, não. A exceção é a distribuidora provar que não pôde cortar antes, por decisão da Justiça ou outro motivo justificável (ANEEL, art. 357).
+**A regra muda de uma distribuidora para outra?**
+Não. Os prazos da ANEEL valem para todas, e também para loja e empresa; só os 30 dias da baixa renda são exclusivos da casa. Mudam o valor da religação e a oferta da religação de urgência.
 
-Fontes oficiais: [Resolução Normativa ANEEL 1.000/2021, art. 360, § 1º, II, e § 2º](https://www2.aneel.gov.br/cedoc/ren20211000.html); [Lei 8.987/1995, art. 6º, § 3º, II, e § 4º](https://www.planalto.gov.br/ccivil_03/leis/l8987compilada.htm)
+**Como a minha casa entra na regra da baixa renda?**
+Ela precisa estar classificada assim na distribuidora. Em geral, tem direito quem recebe o Benefício de Prestação Continuada (BPC) ou a família do Cadastro Único (CadÚnico) com renda de até meio salário mínimo por pessoa. Se alguém precisa de aparelho elétrico de uso contínuo por doença ou deficiência, vale, também no CadÚnico, o limite de três salários mínimos para a família toda, com relatório e atestado médico. Se ainda não foi classificada, peça à distribuidora: a resposta sai em até 5 dias úteis do pedido, ou 10 com visita técnica, e vale no ciclo de cobrança seguinte ao da análise.
+
+**Aluguei uma casa com conta de luz atrasada do morador anterior. Tenho de pagar?**
+Não. Para ligar, religar ou passar a conta para o seu nome, a distribuidora não pode exigir a dívida de outra pessoa nem pedir que você a assuma. Peça a troca de titular, que sai em até 3 dias úteis na cidade e 5 dias úteis na área rural.
+
+**Li que a taxa de religação acabou. É verdade?**
+Não. Ela continua, salvo no corte indevido ou sem aviso e quando a religação normal atrasa. Em abril de 2026, o Supremo Tribunal Federal (STF) decidiu que uma lei do Pará que proibia essa taxa não vale para a energia elétrica, porque só a União pode legislar sobre o assunto.
+
+Fontes oficiais: [Resolução Normativa 1.000/2021 da ANEEL, art. 357](https://www2.aneel.gov.br/cedoc/ren20211000.html); [Lei 8.987/1995, art. 6º, § 3º](https://www.planalto.gov.br/ccivil_03/leis/l8987compilada.htm); [Tema 699 do STJ](https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=699&cod_tema_final=699); [STJ, Primeira Turma, setembro de 2026](https://processo.stj.jus.br/SCON/GetInteiroTeorDoAcordao?num_registro=202504564496&dt_publicacao=01/10/2026)
 
 ### Paguei a dívida e meu nome continua negativado: qual é o prazo
 Endereço: https://advocaciaivo.adv.br/artigos/nome-negativado-depois-de-pagar/
