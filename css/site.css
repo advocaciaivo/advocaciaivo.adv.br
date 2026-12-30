@@ -573,6 +573,9 @@ fieldset { border: 0; padding: 0; margin: 0; display: grid; gap: .6rem; }
 .pessoa__retrato picture { position: absolute; inset: 0; }
 .pessoa__retrato img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .pessoa__nome { font-size: clamp(1.2rem, .95rem + 1vw, 1.6rem); line-height: 1.18; text-wrap: balance; margin-bottom: .35rem; }
+/* o nome de quem assina artigos leva à lista deles; o mesmo traço fino dos outros títulos que são link */
+.pessoa__nome a { padding-block: .8rem; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .2em; text-decoration-color: color-mix(in oklab, currentColor 28%, transparent); transition: text-decoration-color var(--transicao); }
+@media (hover: hover) and (pointer: fine) { .pessoa__nome a:hover { text-decoration-color: currentColor; } }
 .pessoa__cargo { font-size: 1rem; color: var(--sc-ink-soft); }
 .pessoa__oab { font-size: 1rem; color: var(--sc-ink-soft); }
 .pessoa__areas { font-size: .95rem; color: var(--sc-ink-soft); }

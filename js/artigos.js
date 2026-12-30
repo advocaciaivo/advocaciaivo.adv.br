@@ -192,4 +192,14 @@
   window.addEventListener('popstate', doEndereco);
   window.addEventListener('hashchange', doEndereco);
   doEndereco();
+
+  // Quem chega por um link já com a pessoa ou a área escolhida (o nome na página da equipe, a área no alto de um artigo) encontra a
+  // escolha à vista: se ela ficou abaixo da tela, como no celular, a página abre no começo da lista. Quem volta ou recarrega fica onde estava.
+  (function () {
+    var chegada = window.performance && performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+    var painel = paineis.filter(function (p) { return !p.hidden; })[0];
+    if (!painel || (chegada && chegada.type !== 'navigate') || painel.getBoundingClientRect().bottom <= window.innerHeight) return;
+    var y = raiz.querySelector('[data-acervo-principal]').getBoundingClientRect().top + window.scrollY - (document.querySelector('.topo') || raiz).offsetHeight - 8;
+    window.scrollTo({ top: Math.max(0, y), behavior: 'instant' });
+  })();
 })();
