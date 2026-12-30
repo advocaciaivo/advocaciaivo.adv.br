@@ -490,12 +490,12 @@
       var cortou = marcado(form, 'cortou') === 'sim', dCorte = cortou ? lerData(form.datacorte.value) : null, h = hojeUTC();
       if (!validar(form, [['venc', !!venc && venc <= h], ['dataaviso', aviso !== 'sim' || !dAviso || dAviso <= h], ['datacorte', !cortou || !dCorte || (dCorte >= venc && dCorte <= h)]])) return;
       var limite = maisDias(venc, DIAS_LIMITE_CORTE), passou = h > limite, baixa = form.baixarenda.checked, trinta = maisDias(venc, DIAS_BAIXA_RENDA);
-      var fimAviso = dAviso ? fimDoAviso(dAviso) : null, minimo = fimAviso;
+      var fimAviso = dAviso ? fimDoAviso(dAviso) : null, minimo = fimAviso ? maisDias(fimAviso, 1) : null;
       if (baixa && (!minimo || trinta > minimo)) minimo = trinta;
       if (minimo) minimo = primeiroDiaDeCorte(minimo);
       var html = linha('Vencimento da conta', dataCurta(venc)) + linha('Dias de atraso', String(dias(venc, h)));
       if (dAviso) html += linha('Aviso recebido em', dataCurta(dAviso)) + linha('Último dia do prazo do aviso', dataCurta(fimAviso));
-      if (minimo && aviso !== 'nao' && minimo <= limite) html += linha('Primeiro dia em que o corte é possível', dataCurta(minimo) + ' (' + semana[minimo.getUTCDay()] + ')');
+      if (minimo && aviso !== 'nao' && minimo <= limite) html += linha(dAviso ? 'Primeiro dia em que o corte é possível' : 'O corte não pode ser feito antes de', dataCurta(minimo) + ' (' + semana[minimo.getUTCDay()] + ')');
       var problemas = [], s = '';
       if (cortou) {
         if (dCorte) {
@@ -503,23 +503,23 @@
           var dp = diaProibido(dCorte);
           if (dp) problemas.push('o corte foi feito em dia proibido (' + dp + ')');
           if (dCorte > limite) problemas.push('o corte foi feito mais de 90 dias depois do vencimento');
-          if (fimAviso && dCorte < fimAviso) problemas.push('o corte foi feito antes de terminarem os 15 dias do aviso');
+          if (fimAviso && dCorte <= fimAviso) problemas.push('o corte foi feito antes de terminarem os 15 dias do aviso');
           if (baixa && dCorte < trinta) problemas.push('a casa é de baixa renda e o corte foi feito menos de 30 dias depois do vencimento');
         }
         if (aviso === 'nao') problemas.push('não houve aviso prévio');
-        s = problemas.length ? selo('atencao', 'Há sinais de corte irregular') + nota('Pelo que você informou, ' + problemas.join('; ') + '. Guarde a fatura, o aviso (se houver) e o protocolo da reclamação.' + (aviso === 'nao' ? ' Sem aviso prévio, a taxa de religação não é devida.' : '')) : selo('neutro', 'Os prazos informados foram respeitados');
+        s = problemas.length ? selo('atencao', 'Há sinais de corte irregular') + nota('Pelo que você informou, ' + problemas.join('; ') + '. Guarde a fatura, o aviso (se houver) e o protocolo da reclamação.' + (aviso === 'nao' ? ' Sem aviso prévio, a taxa de religação não é devida.' : '')) : selo('neutro', dCorte && dAviso ? 'Os prazos informados foram respeitados' : 'Falta a data do aviso ou a do corte para conferir os prazos');
       } else {
-        if (passou) s = selo('ok', 'Passaram 90 dias do vencimento: o corte por essa conta não é mais permitido');
+        if (passou) s = selo('ok', 'Passaram 90 dias do vencimento: em regra, o corte por essa conta não é mais permitido');
         else if (aviso === 'nao') s = selo('neutro', 'Sem aviso prévio, o corte não pode ser feito');
-        else if (minimo && h < minimo) s = selo('neutro', 'O corte ainda não pode ser feito') + (minimo > limite ? nota('O prazo do aviso só termina depois do limite de 90 dias desta conta, quando o corte, em regra, já não é permitido.') : '');
-        else s = selo('atencao', 'O corte por essa conta ainda é permitido');
+        else if (minimo && h < minimo) s = selo('neutro', 'O corte ainda não pode ser feito') + (minimo > limite ? nota('O primeiro dia possível para o corte só chega depois do limite de 90 dias desta conta, quando ele, em regra, já não é permitido.') : '');
+        else s = selo('atencao', dAviso ? 'O corte por essa conta ainda é permitido' : 'O corte só é possível se o aviso chegou há pelo menos 15 dias');
         s += nota('O corte só pode ser feito das 8h às 18h e não pode começar na sexta-feira, no sábado, no domingo, em feriado ou na véspera de feriado.');
       }
       if (!baixa && !passou && aviso !== 'nao' && (!minimo || trinta > minimo) && (cortou ? !dCorte || dCorte < trinta : h < trinta)) s += nota('Se a casa é classificada como baixa renda (tarifa social), a luz só pode ser cortada a partir de ' + dataCurta(primeiroDiaDeCorte(trinta)) + ': a norma exige também 30 dias desde o vencimento.');
-      if (passou) s += nota('A dívida continua existindo e pode ser cobrada por outros meios, mas não justifica mais a suspensão do fornecimento.');
+      if (passou && (!cortou || dCorte > limite)) s += nota('A dívida continua existindo e pode ser cobrada por outros meios, mas, em regra, não justifica mais o corte.');
       if (form.recuperacao.checked) s += nota('Dívida de recuperação de consumo: o STJ só admite o corte quando a irregularidade foi apurada com direito de defesa do consumidor, e apenas pelo consumo dos 90 dias anteriores à constatação (Tema 699).');
       publicar(form, {
-        numero: dataLonga(limite), linhas: html, selo: s, nota: 'Resolução Normativa ANEEL 1.000/2021, arts. 357 a 360 e 656, e Lei 14.015/2020. A contagem considera os feriados nacionais e os do Distrito Federal. Cada conta em atraso tem o seu próprio prazo.',
+        numero: dataLonga(limite), linhas: html, selo: s, nota: 'Resolução Normativa ANEEL 1.000/2021, arts. 357 a 360 e 656, e Lei 14.015/2020. A contagem considera os feriados nacionais e os do Distrito Federal. Se o aviso marca uma data mais adiante, vale a do aviso. Cada conta em atraso tem o seu próprio prazo.',
         msg: (cortou || (!passou && aviso === 'sim') ? 'URGENTE · ' : '') + 'Olá, equipe IVO. Usei a ferramenta de corte de energia no site.\n\nConta vencida em ' + dataCurta(venc) + '. Aviso de corte: ' + ({ sim: 'sim' + (dAviso ? ', em ' + dataCurta(dAviso) : ''), nao: 'não recebi', ns: 'não sei' })[aviso] + '.' + (cortou ? ' A energia foi cortada' + (dCorte ? ' em ' + dataCurta(dCorte) : '') + '.' : ' A energia ainda não foi cortada.') + (baixa ? ' A casa é classificada como baixa renda.' : '') + (form.recuperacao.checked ? ' A dívida é de recuperação de consumo.' : '') + (problemas.length ? '\nPontos apontados pela ferramenta: ' + problemas.join('; ') + '.' : '') + '\n\nGostaria de conversar sobre o caso.',
       });
     });
