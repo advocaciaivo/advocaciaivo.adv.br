@@ -1133,19 +1133,34 @@ Não. Ela continua, salvo no corte indevido ou sem aviso e quando a religação 
 
 Fontes oficiais: [Resolução Normativa 1.000/2021 da ANEEL, art. 357](https://www2.aneel.gov.br/cedoc/ren20211000.html); [Lei 8.987/1995, art. 6º, § 3º](https://www.planalto.gov.br/ccivil_03/leis/l8987compilada.htm); [Tema 699 do STJ](https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=699&cod_tema_final=699); [STJ, Primeira Turma, setembro de 2026](https://processo.stj.jus.br/SCON/GetInteiroTeorDoAcordao?num_registro=202504564496&dt_publicacao=01/10/2026)
 
-### Paguei a dívida e meu nome continua negativado: qual é o prazo
+### Paguei a dívida e meu nome continua negativado: qual é o prazo e o que fazer hoje
 Endereço: https://advocaciaivo.adv.br/artigos/nome-negativado-depois-de-pagar/
-Área: Direito do Consumidor · Atualizado em 9 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+Área: Direito do Consumidor · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
 
-Depois do pagamento integral da dívida, o credor tem cinco dias úteis para pedir a retirada do nome dos cadastros de inadimplentes. Veja como contar o prazo e o que guardar.
+Depois do pagamento total, o credor tem 5 dias úteis para pedir a retirada do nome da Serasa, do SPC ou de outro cadastro de inadimplentes. O prazo conta do primeiro dia útil depois que o dinheiro fica disponível para ele. Passou o prazo? Consulte o CPF hoje, salve a tela com a data e peça a baixa por escrito ao credor, com o comprovante. Acordo não quitado e protesto em cartório seguem outras regras.
 
-**O prazo de cinco dias úteis vale para qualquer dívida?**
-A Súmula 548 trata do credor que inscreveu o nome do devedor e recebeu o pagamento integral. Situações específicas, como dívidas cedidas a terceiros, podem exigir análise do caso.
+- No boleto, em regra, o credor só recebe no dia útil seguinte, e a data limite fica 1 dia útil depois da do Pix.
+- No acordo em parcelas, as decisões se dividem: confira se o seu diz quando o nome sai.
+- No protesto legítimo, quem pede o cancelamento é quem pagou, salvo combinação clara em contrário.
+- Outra negativação anterior e legítima afasta, em regra, o dano moral, mas não o direito de cancelar a indevida.
+- Para pedir reparação na Justiça, siga o prazo menor: 3 anos, contados do dia em que soube do problema.
 
-**Preciso pedir a baixa ou o credor deve fazer sozinho?**
-A obrigação é do credor. Ainda assim, pedir a baixa por escrito ajuda a documentar o caso.
+**Preciso pedir a baixa ao credor?**
+Não: o dever é dele, mesmo sem pedido. O pedido por escrito ajuda a provar quando ele soube que o nome continuava lá.
 
-**Protesto em cartório segue a mesma regra?**
-Não exatamente. Protesto em cartório tem regras próprias de cancelamento, e o STJ tem entendimento específico sobre a responsabilidade de cada parte. Vale analisar o caso.
+**O protesto em cartório sai junto com a negativação?**
+Não. No protesto legítimo, quem pagou pede o cancelamento no Tabelionato de Protesto, salvo combinação clara em contrário. Leve o documento protestado ou, sem ele, a concordância do credor (anuência), eletrônica ou com firma reconhecida. A consulta na central nacional dos cartórios é feita sem pagar.
 
-Fontes oficiais: [Código de Defesa do Consumidor](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm)
+**A dívida foi vendida para outra empresa. O pagamento ao credor antigo vale?**
+Sim, se você pagou antes de saber da venda (Código Civil, art. 292). Mande o comprovante às duas empresas: quem recebeu o título também pode responder pelo nome mantido, se ficar provado que sabia do pagamento (3ª Turma do STJ, 2023).
+
+**A dívida paga ainda aparece no relatório do Banco Central. É negativação?**
+Não, se ela só aparece nos meses em que existia: o relatório de empréstimos (SCR) guarda esse histórico, e o de cada mês sai no fim do mês seguinte. Se continuar nos meses depois do pagamento, peça a correção à instituição que enviou os dados e, sem solução, à ouvidoria dela.
+
+**Aparecer numa plataforma de negociação de dívidas é estar negativado?**
+Não, por si só, segundo a 8ª Turma Cível do TJDFT (2026). Consulte também o cadastro de inadimplentes.
+
+**Sou obrigado a pagar uma dívida prescrita?**
+Depende de onde ela é cobrada. Prescrita é a dívida que passou do prazo de cobrança: na Justiça, já não pode ser exigida. Fora dela, o STJ ainda não tinha decidido em 30/12/2026 (Tema 1264), e os processos sobre isso estavam suspensos na primeira e na segunda instâncias. Quem paga não pode pedir o dinheiro de volta.
+
+Fontes oficiais: [Tema 735 do STJ, que deu origem à Súmula 548](https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=735&cod_tema_final=735); [Código de Defesa do Consumidor, art. 43](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm); [Súmula 385 do STJ](https://www.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Verbetes/VerbetesSTJ.pdf); [Tema 725 do STJ e Lei 9.492/1997, art. 26](https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=725&cod_tema_final=725); [Lei Distrital 514/1993](https://www.sinj.df.gov.br/sinj/Norma/48473/Lei_514_28_07_1993.html)

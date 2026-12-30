@@ -98,7 +98,7 @@ Advogado responsável: Mateus Ivo, OAB/DF nº 89.193
 ## Artigos: Direito do Consumidor
 - [Recebi aviso de corte de energia: o que conferir e o que fazer](https://advocaciaivo.adv.br/artigos/aviso-de-corte-de-energia-15-dias/): Você tem pelo menos 15 dias para pagar depois de receber o aviso. Veja como saber se ele é verdadeiro, quando contestar e o que fazer se já cortaram.
 - [Com quantos dias de atraso a luz pode ser cortada?](https://advocaciaivo.adv.br/artigos/prazo-para-corte-de-luz-por-falta-de-pagamento/): Uma conta atrasada já basta, mas só depois do aviso. Veja a partir de que dia podem cortar no seu caso, os dias proibidos e em quanto tempo a luz volta.
-- [Paguei a dívida e meu nome continua negativado: qual é o prazo](https://advocaciaivo.adv.br/artigos/nome-negativado-depois-de-pagar/): Depois de quitar a dívida, o credor tem cinco dias úteis para pedir a retirada do seu nome dos cadastros. Entenda a regra e o que fazer.
+- [Paguei a dívida e meu nome continua negativado: qual é o prazo e o que fazer hoje](https://advocaciaivo.adv.br/artigos/nome-negativado-depois-de-pagar/): Depois do pagamento total, o credor tem 5 dias úteis para pedir a baixa. Veja a data no Pix e no boleto e o que fazer se o nome não saiu.
 
 ## Optional
 - [Respostas de todos os artigos, em texto](https://advocaciaivo.adv.br/llms-full.txt)
