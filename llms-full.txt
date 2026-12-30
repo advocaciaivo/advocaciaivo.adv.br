@@ -180,22 +180,34 @@ Peça à instituição que aparece no Registrato a exclusão do registro da dív
 
 Fontes oficiais: [Súmula 479 do STJ](https://www.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Verbetes/VerbetesSTJ.pdf); [Código de Defesa do Consumidor, art. 14, § 3º](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm); [Regulamento do Pix (Resolução BCB 1/2020), art. 41-B](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=1)
 
-### Desconto de empréstimo consignado que eu não fiz: o que fazer
+### Empréstimo consignado não autorizado: o que fazer e quando o banco tem de devolver
 Endereço: https://advocaciaivo.adv.br/artigos/emprestimo-consignado-que-nao-fiz/
-Área: Direito Bancário · Atualizado em 1 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+Área: Direito Bancário · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
 
-Diante de um desconto não reconhecido no contracheque ou no benefício do INSS, o primeiro passo é identificar a origem do contrato e reunir as provas.
+Empréstimo consignado não autorizado se contesta no banco que fez o desconto, com pedido de cancelamento e de devolução das parcelas. Quem recebe do INSS ou tem carteira assinada também reclama no consumidor.gov.br; servidor, no canal do próprio órgão. Se o banco comprovar que você contratou, o desconto continua. Se não comprovar, a Justiça pode anular o contrato e mandar o banco devolver o que descontou.
 
-**Posso pedir a suspensão dos descontos antes do fim do processo?**
-Em alguns casos, sim. O juiz pode determinar a suspensão por meio de tutela de urgência quando há elementos que indiquem a irregularidade e risco de dano. Depende das provas apresentadas.
+- Bloquear o benefício no Meu INSS impede empréstimo novo, mas não cancela o que já está ativo.
+- Não gaste o dinheiro que entrou na conta sem pedido: ele pode ser abatido da devolução.
+- Desconto indevido no benefício do INSS tem de ser devolvido pelo banco em até 30 dias, contados do aviso formal da irregularidade ou da decisão final, fora da Justiça, que o reconhece como indevido.
+- A devolução em dobro não é automática: não cabe quando o engano do banco é justificável.
+- Na Justiça, o prazo para pedir a devolução é de 5 anos. No Distrito Federal, a orientação que predomina conta do último desconto, mas há decisões, em casos de cartão consignado, que contaram desconto por desconto: quem espera pode receber menos.
 
-**O banco depositou um valor na minha conta. Preciso devolver?**
-Esse valor costuma ser tratado no processo, inclusive para eventual compensação. O mais seguro é não usá-lo e manter o registro do depósito.
+**Qual é o prazo para estornar um empréstimo consignado?**
+No benefício do INSS, o banco tem de devolver o desconto indevido em até 30 dias, contados do aviso formal da irregularidade ou da decisão final, fora da Justiça, que o reconhece. Na carteira assinada, se houver decisão que suspenda ou exclua o desconto, são até 2 dias úteis depois que o valor chega ao banco. No Executivo federal, o banco notificado tem até 5 dias úteis para comprovar o contrato ou devolver; se o governo federal excluir o consignado depois, são até 30 dias da notificação dessa decisão. Na Justiça, depende do andamento do processo.
 
-**Fazer boletim de ocorrência é obrigatório?**
-Não é obrigatório, mas é recomendável quando há suspeita de fraude, porque registra a data em que você tomou conhecimento e a sua versão dos fatos.
+**Como será feito o ressarcimento do INSS, e onde cai o dinheiro?**
+No consignado, quem devolve é o banco que fez o desconto: na conta em que o benefício é pago ou em outra, no seu nome, que você indicar. Quem recebe com cartão magnético também pode receber por ordem de pagamento. O ressarcimento feito pelo INSS é outro: vale para desconto de associação ou sindicato e cai na conta do benefício.
 
-Fontes oficiais: [Registrato](https://www.bcb.gov.br/meubc/registrato); [Tema 1.061](https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1061&cod_tema_final=1061); [Código de Defesa do Consumidor](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm); [Tema 929](https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=929&cod_tema_final=929)
+**O que é desconto de entidade associativa?**
+É a mensalidade de associação ou sindicato tirada do benefício do INSS, hoje proibida, mesmo com autorização. Não é consignado. O prazo para contestar no INSS os descontos de março de 2020 a março de 2025 terminou em 20 de junho de 2026. Contra a associação, ainda cabe ação na Justiça estadual. No INSS, o sucessor ou herdeiro já cadastrado segue com o pedido. Quem contestou a tempo, mas ficou sem resposta ou recebeu documento irregular da associação, pôde aderir ao acordo de devolução depois: veja no Meu INSS ou nos Correios se ainda dá. Quem adere desiste de ações contra a União e o INSS, salvo se o pagamento não vier. Para indígenas, quilombolas e maiores de 80 anos, o INSS informa que a devolução é automática.
+
+**O juiz pode parar os descontos antes do fim do processo?**
+Sim, quando há elementos que indicam a irregularidade e risco de dano. Em 2025, o TJDFT mandou suspender as parcelas de um aposentado: contrato sem assinatura, ocorrência policial logo depois do depósito e parcela que comprometia o sustento. Ele teve de depositar em juízo o valor recebido.
+
+**Desconto indevido dá direito a dano moral?**
+Depende do caso: o TJDFT já reconheceu e já negou. O STJ ainda vai decidir se o desconto indevido em benefício previdenciário gera dano moral sem outra prova do prejuízo (Tema 1.435).
+
+Fontes oficiais: [Lei 15.327/2026, art. 2º e art. 3º](https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15327.htm); [Código de Defesa do Consumidor, art. 42, parágrafo único](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm); [Superior Tribunal de Justiça, Tema 1.061](https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1061&cod_tema_final=1061); [Superior Tribunal de Justiça, Súmula 479 e Tema 466](https://www.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Verbetes/VerbetesSTJ.pdf); [Superior Tribunal de Justiça, Tema 929](https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=929&cod_tema_final=929)
 
 ## Direito Imobiliário
 
