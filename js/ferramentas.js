@@ -237,6 +237,8 @@
     internacao: [21, 'internação eletiva'],
     urgencia: [0, 'urgência e emergência'],
   };
+  // O dia do pedido, se for útil, já é o primeiro da conta (RN 566/2022, art. 3º, § 1º, e ANS, perguntas e respostas da RN 623/2024, item 18: pedido em 5/5/2025, 7 dias úteis, termina em 13/5/2025).
+  function limiteDoAtendimento(d, n) { return somarUteis(d, util(d) ? n - 1 : n); }
   function prazoPlano(form) {
     var caixaAt = form.querySelector('[data-atendimento]');
     function sincAt() { if (caixaAt) caixaAt.hidden = marcado(form, 'atendido') !== 'sim'; }
@@ -255,7 +257,7 @@
         s = selo('atencao', 'Urgência e emergência devem ser atendidas na hora');
         situacao = da ? ' Fui atendido em ' + dataCurta(da) + '.' : ' Ainda não fui atendido.';
       } else {
-        lim = somarUteis(d, pz[0]);
+        lim = limiteDoAtendimento(d, pz[0]);
         numero = dataLonga(lim);
         html += linha('Prazo da ANS', pz[0] + ' dias úteis');
         if (da && da > lim) { html += linha('Dias corridos além do prazo', String(dias(lim, da))); s = selo('atencao', 'O atendimento veio depois do prazo da ANS'); situacao = ' Fui atendido em ' + dataCurta(da) + ', ' + plural(dias(lim, da), 'dia', 'dias') + ' depois do prazo.'; }
