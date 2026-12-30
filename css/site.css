@@ -837,7 +837,15 @@ h1, h2 { font-family: var(--sc-font-titulo); }
 .n-fonte { margin-top: .9rem; font-family: var(--sc-font-text); font-size: 1rem; color: var(--sc-ink-soft); }
 .n-pilha .n-citacao { margin-top: 0; }
 .capa--alta { min-height: clamp(30rem, 82svh, 48rem); }
-.capa--alta .capa__foto img { object-position: 50% 72%; }
+.capa--alta .capa__foto img { object-position: 100% 22%; } /* a sala da biblioteca: a janela com as palmeiras e as estantes ficam sempre à vista (30/12/2026) */
+/* A foto aparece limpa: a sombra cobre só o lado do texto, como na abertura da página inicial. No celular, o texto fica embaixo e a foto, em cima. */
+.capa--alta .capa__texto .lede { max-width: 28rem; }
+.capa--alta::after { height: 11rem; background: linear-gradient(to bottom, rgba(11,31,26,.78), rgba(11,31,26,.5) 4.75rem, transparent); }
+.capa--alta .capa__sombra { background:
+  linear-gradient(to right, rgba(11,31,26,.93), rgba(11,31,26,.88) calc(var(--beira) + 17rem), rgba(11,31,26,.6) calc(var(--beira) + 29rem), rgba(11,31,26,.14) calc(var(--beira) + 41rem), transparent calc(var(--beira) + 50rem)),
+  linear-gradient(to top, rgba(11,31,26,.5), transparent 9rem); }
+@media (max-width: 860px) { .capa--alta .capa__sombra { background: linear-gradient(to top, rgba(11,31,26,.97) 0%, rgba(11,31,26,.93) 36%, rgba(11,31,26,.6) 46%, rgba(11,31,26,.12) 58%, transparent 68%); } }
+@media (min-width: 861px) and (max-width: 1700px) and (min-height: 800px) { .capa--alta .capa__foto img { object-position: 100% 42%; } }
 .n-modos { list-style: none; margin: 0; padding: 0; display: grid; gap: 1.9rem; }
 .n-modos li { display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 8fr); gap: .3rem 2.5rem; align-items: baseline; }
 .n-modos h3 { font-size: 1.35rem; line-height: 1.25; }
