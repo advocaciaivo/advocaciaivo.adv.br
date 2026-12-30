@@ -932,29 +932,47 @@
   function limiteRescisao(fim) { var x = maisDias(fim, 10); while (!util(x)) x = maisDias(x, 1); return x; }
 
   // ------------------------------------------------- verbas da rescisão --
+  // Contrato com data para acabar (experiência, prazo certo): sem aviso prévio, salvo a cláusula do art. 481 da CLT; se a empresa
+  // encerra antes, metade da remuneração que faltava (art. 479). FGTS: Lei 8.036, art. 20, I e IX, e Decreto 99.684, art. 14.
   function rescisao(form) {
+    var caixa = form.querySelector('[data-prazo]');
+    function cabePrazo() { return /^(sem|pedido|acordo|ns)$/.test(marcado(form, 'motivo')); }
+    function sinc() { if (caixa) caixa.hidden = !cabePrazo(); }
+    form.addEventListener('change', function (e) { if (e.target.name === 'motivo') sinc(); });
+    aoAbrir(sinc);
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var adm = lerData(form.admissao.value), fim = lerData(form.saida.value), h = hojeUTC(), motivo = marcado(form, 'motivo');
       if (!validar(form, [['admissao', !!adm && adm <= h], ['saida', !!fim && !!adm && fim >= adm && fim <= maisDias(h, 120)]])) return;
       var m = motivo === 'ns' ? 'sem' : motivo, av = diasAviso(adm, fim), lim = limiteRescisao(fim);
-      var S = 'Sim', N = 'Não', SH = 'Sim, se houver';
+      var S = 'Sim', N = 'Não', SH = 'Sim, se houver', prazo = cabePrazo() ? marcado(form, 'prazo') : '', antes = prazo === 'sim';
       var tab = {
         sem: ['Sim: ' + av + ' dias, trabalhado ou indenizado', S, SH, S, S, 'Sim: 40% dos depósitos', 'Sim, se cumpridos os requisitos de tempo de trabalho'],
         pedido: ['Cabe ao empregado cumprir 30 dias; se não cumprir, o valor pode ser descontado', S, SH, S, N, N, N],
         justa: [N, N, SH, N, N, N, N],
         acordo: ['Pela metade, se indenizado', S, SH, S, 'Sim: até 80% do saldo', 'Sim: 20% dos depósitos', N],
+        termo: ['Não: a data já estava combinada', S, SH, S, S, N, N],
       }[m];
+      if (antes) tab[0] = 'Só se o contrato deixava os dois lados saírem antes da data' + (m === 'acordo' ? '; aí, pela metade, se indenizado' : '');
       var nomes = ['Aviso prévio', '13º salário proporcional', 'Férias vencidas, com um terço', 'Férias proporcionais, com um terço', 'Saque do FGTS', 'Multa sobre o FGTS', 'Seguro-desemprego'];
-      var rotulos = { sem: 'Dispensa sem justa causa', pedido: 'Pedido de demissão', justa: 'Dispensa por justa causa', acordo: 'Acordo entre empregado e empresa (CLT, art. 484-A)' };
+      var rotulos = { sem: 'Dispensa sem justa causa', pedido: 'Pedido de demissão', justa: 'Dispensa por justa causa', acordo: 'Acordo entre empregado e empresa (CLT, art. 484-A)', termo: 'Fim do contrato na data combinada' };
       var html = linha('Tempo de casa', tempoDeCasa(adm, fim)) + linha('Saldo de salário (dias trabalhados no mês)', S);
-      nomes.forEach(function (n, i) { html += linha(n, tab[i]); });
+      nomes.forEach(function (n, i) {
+        html += linha(n, tab[i]);
+        if (!i && antes && m === 'sem') html += linha('Indenização por acabar antes da data', 'Sim, se não houver aviso prévio: metade da remuneração que faltava até a data combinada');
+        if (!i && antes && m === 'pedido') html += linha('Saída antes da data combinada', 'A empresa pode cobrar o prejuízo que isso causar, até o limite da lei (CLT, art. 480)');
+      });
       var s = selo('neutro', rotulos[m]);
       if (motivo === 'ns') s += nota('Como o tipo de desligamento não foi informado, a lista é a da dispensa sem justa causa, a mais comum. O motivo consta do termo de rescisão.');
-      s += nota('O pagamento e a entrega dos documentos devem ocorrer em até dez dias contados do término do contrato (CLT, art. 477, § 6º). O aviso prévio, mesmo indenizado, conta como tempo de serviço.');
+      if (prazo === 'ns') s += nota('Se o contrato tinha data para acabar, como o de experiência, o aviso prévio segue outra regra (CLT, arts. 479 a 481). A data consta do contrato ou da carteira de trabalho.');
+      if (antes) s += nota('O contrato com data para acabar tem regra própria para a saída antecipada (CLT, arts. 479 a 481).');
+      if (m === 'termo') s += nota('O contrato de experiência não pode passar de 90 dias, e o contrato com prazo prorrogado mais de uma vez passa a valer sem prazo (CLT, arts. 445 e 451).');
+      if (antes || m === 'termo') s += nota('O contrato de aprendiz e o trabalho temporário têm regras próprias.');
+      if (m !== 'pedido' && m !== 'justa') s += nota('Quem escolheu o saque-aniversário do FGTS não saca o saldo na saída' + (m === 'sem' ? ', só a multa' : '') + ' (Lei 8.036/1990, arts. 20-A e 20-D).');
+      s += nota('O pagamento e a entrega dos documentos devem ocorrer em até dez dias contados do término do contrato (CLT, art. 477, § 6º).' + (m === 'termo' ? '' : ' O aviso prévio, mesmo indenizado, conta como tempo de serviço.'));
       publicar(form, {
         numero: dataLonga(lim), linhas: html, selo: s,
-        msg: 'Olá, equipe IVO. Usei a ferramenta da rescisão no site.\n\n' + rotulos[m] + (motivo === 'ns' ? ' (não sei ao certo o tipo)' : '') + '. Admissão em ' + dataCurta(adm) + ', desligamento em ' + dataCurta(fim) + ' (' + tempoDeCasa(adm, fim) + ').' + (m === 'sem' ? ' Aviso prévio proporcional: ' + av + ' dias.' : '') + ' Prazo para o pagamento: até ' + dataCurta(lim) + '.\n\nGostaria de conversar sobre o caso.',
+        msg: 'Olá, equipe IVO. Usei a ferramenta da rescisão no site.\n\n' + rotulos[m] + (motivo === 'ns' ? ' (não sei ao certo o tipo)' : '') + '.' + (antes ? ' O contrato tinha data para acabar e terminou antes dela.' : prazo === 'ns' ? ' Não sei se o contrato tinha data para acabar.' : '') + ' Admissão em ' + dataCurta(adm) + ', desligamento em ' + dataCurta(fim) + ' (' + tempoDeCasa(adm, fim) + ').' + (m === 'sem' && !antes ? ' Aviso prévio proporcional: ' + av + ' dias.' : '') + ' Prazo para o pagamento: até ' + dataCurta(lim) + '.\n\nGostaria de conversar sobre o caso.',
       });
     });
   }
