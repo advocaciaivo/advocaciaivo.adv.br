@@ -479,31 +479,32 @@ Fontes oficiais: [Resolução Normativa ANS 623/2024](https://bvsms.saude.gov.br
 
 ### Plano de saúde cancelado durante o tratamento: quando o atendimento segue até a alta
 Endereço: https://advocaciaivo.adv.br/artigos/plano-cancelado-durante-tratamento/
-Área: Direito à Saúde · Atualizado em 26 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+Área: Direito à Saúde · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
 
-Ter o plano de saúde cancelado durante o tratamento nem sempre encerra o atendimento. No plano coletivo (de empresa ou entidade, como sindicato), a operadora deve manter até a alta os cuidados de quem está internado ou em tratamento que garanta a sobrevivência ou a integridade física. Para isso, o titular precisa pagar a mensalidade inteira. A regra é do Superior Tribunal de Justiça (STJ, Tema 1082) e tem três exceções. No individual ou familiar, a operadora só pode cancelar por fraude ou falta de pagamento, nas condições da lei, e nunca com o titular internado.
+Mesmo com o plano de saúde coletivo cancelado, internação e tratamento essencial à sobrevivência ou à integridade física devem seguir até a alta, se a mensalidade inteira for paga, salvo três exceções. A regra é do Superior Tribunal de Justiça (STJ, Tema 1082). No plano individual ou familiar, a operadora só pode cancelar por fraude ou falta de pagamento, nas condições da lei, e nunca com o titular internado.
 
-- No coletivo, o contrato pode acabar, mas o tratamento essencial segue até a alta, com a mensalidade inteira paga (o total, não só o desconto em folha) e salvo 3 exceções.
-- No individual ou familiar, cancelar por atraso exige mais de 60 dias sem pagamento nos últimos 12 meses, seguidos ou não, e aviso comprovado. Com o titular internado, nunca.
+- No coletivo (de empresa ou entidade, como sindicato), a proteção vale mesmo com cancelamento regular. A mensalidade inteira é o total, não só o desconto em folha.
+- As 3 exceções: a operadora provar que ofereceu de fato um plano individual, que avisou do direito à portabilidade (troca de plano sem perder as carências, os prazos de espera já cumpridos) ou que a empresa ou entidade contratou outro plano coletivo.
+- No individual ou familiar, cancelar por atraso exige mais de 60 dias sem pagamento nos últimos 12 meses, seguidos ou não, e aviso comprovado.
 - Continue pagando, guarde o aviso e peça ao médico um relatório que diga o que acontece se o tratamento parar.
-- Com as mensalidades em dia, a pessoa tem 60 dias, contados de quando soube do fim do coletivo, para pedir a troca de plano sem perder as carências (prazos de espera) já cumpridas.
+- Com as mensalidades em dia, a pessoa tem 60 dias, contados de quando soube do fim do coletivo, para pedir a portabilidade.
 
 **Quantos meses o plano de saúde pode ser cancelado?**
-Com pelo menos 2 mensalidades em aberto e mais de 60 dias de atraso, seguidos ou não, nos últimos 12 meses, no individual ou familiar, com aviso comprovado e nunca com o titular internado. Sem motivo, só o coletivo: no empresarial com 30 ou mais beneficiários, depois de 12 meses, se o contrato prever e com aviso de pelo menos 60 dias.
+Com pelo menos 2 mensalidades em aberto e aviso comprovado, no individual ou familiar e para quem paga o coletivo à operadora ou à administradora. No individual, são precisos também mais de 60 dias de atraso, seguidos ou não, nos últimos 12 meses, e o titular não pode estar internado. No mais, o coletivo segue o contrato.
 
 **Fui demitido durante o tratamento. Perco o plano da empresa?**
-Nem sempre. Quem sai sem justa causa e contribuiu com a mensalidade pode ficar por um terço do tempo em que contribuiu, entre 6 e 24 meses, pagando o valor inteiro. É preciso optar em até 30 dias do comunicado da empresa (Lei 9.656/1998, art. 30; RN ANS 488/2022). O direito acaba antes com novo emprego que dê acesso a plano ou se a empresa cancelar o plano de todos. Num caso de doença grave, a Terceira Turma do STJ manteve a cobertura até a alta mesmo depois do prazo, com pagamento integral (REsp 2.157.012/SP, 2026).
+Nem sempre. Quem sai sem justa causa e contribuiu com a mensalidade pode ficar por um terço do tempo em que contribuiu, entre 6 e 24 meses, pagando o valor inteiro. É preciso optar em até 30 dias do comunicado da empresa (Lei 9.656/1998, art. 30; RN ANS 488/2022). O direito acaba antes com novo emprego que dê acesso a plano ou se a empresa cancelar o plano de todos. Mesmo depois do prazo, a Terceira Turma do STJ manteve a cobertura até a alta num caso de doença grave, com pagamento integral (REsp 2.157.012/SP, 2026).
 
 **O cancelamento durante o tratamento gera dano moral?**
-Não automaticamente. Em 2026, a 1ª Turma Cível do TJDFT negou a indenização porque a decisão urgente foi cumprida a tempo e não se provou que o tratamento parou (Acórdão 2213404); a Quarta Turma do STJ a manteve num cancelamento indevido durante o tratamento contínuo de uma criança (REsp 2.254.557/SP).
+Não automaticamente. Em 2026, a 1ª Turma Cível do TJDFT negou a indenização porque a decisão urgente foi cumprida a tempo e não se provou que o tratamento parou (Acórdão 2213404); a Quarta Turma do STJ a manteve num cancelamento indevido durante o tratamento contínuo de uma criança.
 
 **Podem cobrar parcela depois do cancelamento do plano?**
-Se quem pediu o fim do plano coletivo foi o consumidor, não podem cobrar mais 60 dias de mensalidade como aviso prévio, segundo a Quarta Turma do STJ (REsp 2.275.498/SP, 2026). Mensalidades vencidas e coparticipações (parte paga por uso) anteriores ao pedido continuam devidas (RN ANS 561/2022, art. 15).
+Depende. Se o consumidor pediu o fim do plano coletivo, não podem cobrar 60 dias de mensalidade como aviso prévio, segundo a Quarta Turma do STJ (REsp 2.275.498/SP, 2026). Mensalidades vencidas e coparticipações (parte paga por uso) anteriores ao pedido continuam devidas (RN ANS 561/2022, art. 15).
 
 **O plano de saúde pode negar contratação por causa de doença?**
-Não: a ANS proíbe recusar ou excluir alguém por doença (Súmula Normativa 27/2015). A doença pode ficar sem cobertura nos primeiros 24 meses, se a operadora provar que já existia e que a pessoa sabia ao contratar (Lei 9.656/1998, art. 11).
+Não: a ANS proíbe recusar ou excluir alguém por doença (Súmula Normativa 27/2015). Mas, salvo urgência provada, o plano novo pode deixar de cobrir, por até 24 meses, só cirurgias, internação em UTI e procedimentos de alta complexidade ligados diretamente à doença declarada (RN ANS 558/2022, art. 2º). O resto segue coberto, cumprida a carência. Se a operadora alegar doença escondida, terá de provar. No plano de empresa com 30 ou mais pessoas, não há essa espera se a entrada é pedida em até 30 dias do contrato ou da admissão. Na portabilidade, ela não recomeça para o que o plano antigo já cobria (RN ANS 438/2018, arts. 8º e 21).
 
-Fontes oficiais: [STJ, Tema 1082](https://processo.stj.jus.br/processo/julgamento/eletronico/documento/?documento_tipo=integra&documento_sequencial=273174906&registro_numero=201902014325&peticao_numero=202200681931&publicacao_data=20240930&O=JT); [STJ, Tema 1047](https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1047&cod_tema_final=1047); [Lei 9.656/1998, art. 13](https://www.planalto.gov.br/ccivil_03/leis/l9656compilado.htm); [RN ANS 593/2023](https://componentes-portal.ans.gov.br/link/legislacao/15435)
+Fontes oficiais: [STJ, Tema 1082](https://processo.stj.jus.br/processo/julgamento/eletronico/documento/?documento_tipo=integra&documento_sequencial=273174906&registro_numero=201902014325&peticao_numero=202200681931&publicacao_data=20240930&O=JT); [Lei 9.656/1998, art. 13](https://www.planalto.gov.br/ccivil_03/leis/l9656compilado.htm); [RN ANS 593/2023](https://componentes-portal.ans.gov.br/link/legislacao/15435)
 
 ### Home care pelo plano de saúde: quando o convênio deve pagar e o que fazer se negar
 Endereço: https://advocaciaivo.adv.br/artigos/home-care-plano-de-saude/
@@ -535,104 +536,111 @@ Fontes oficiais: [Resolução Normativa ANS 465/2021, art. 13](https://component
 
 ### Plano de saúde negou medicamento: quando a recusa vale e o que fazer agora
 Endereço: https://advocaciaivo.adv.br/artigos/plano-de-saude-negou-medicamento/
-Área: Direito à Saúde · Atualizado em 25 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+Área: Direito à Saúde · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
 
-Se o plano de saúde negou um medicamento, o primeiro passo é pedir a recusa por escrito, com o motivo, e um relatório do médico. Com risco à saúde, dá para pedir ao juiz uma decisão urgente (liminar). Remédio fora do rol, a lista de cobertura da ANS (Agência Nacional de Saúde Suplementar), ainda pode ser coberto, se cumprir todos os 5 requisitos do Supremo Tribunal Federal (STF); já o remédio para tratamento em casa está entre as exclusões da lei, salvo o tratamento oral do câncer.
+Se o plano de saúde negou um medicamento, o primeiro passo é pedir a recusa por escrito, com o motivo, e um relatório do médico. Com risco à saúde, dá para pedir ao juiz uma decisão urgente (liminar). Remédio fora do rol, a lista da ANS (Agência Nacional de Saúde Suplementar), pode ser coberto se cumprir todos os 5 requisitos do Supremo Tribunal Federal (STF), salvo as exclusões da lei.
 
 - Em regra, o pedido de remédio deve ter resposta em até 5 dias úteis; em urgência ou emergência, na hora.
+- O remédio para tratamento em casa está entre as exclusões da lei, salvo o tratamento oral do câncer.
 - O remédio oral contra o câncer, com registro na Anvisa (Agência Nacional de Vigilância Sanitária) e uso aprovado para a doença, deve ser coberto, conforme o tipo de plano.
-- Sem registro na Anvisa, o plano não é obrigado a fornecer o remédio.
-- Fora da bula, depende do caso.
+- Sem registro na Anvisa, em regra, o plano não é obrigado a fornecer o remédio.
+- Fora da bula, depende: se o uso não foi aprovado no SUS, junte a prova dos 5 requisitos.
 
-**O plano pode negar o remédio ou a internação por carência?**
-Em urgência ou emergência, só nas primeiras 24 horas da contratação; carência maior é abusiva para o STJ (Súmula 597). Nos demais casos, até 180 dias, ou 300 para o parto no tempo certo da gestação (Lei 9.656, art. 12, V). Por doença anterior ao plano, só nos primeiros 24 meses, e cabe à operadora provar (art. 11). Internação exige plano com cobertura hospitalar.
-
-**Preciso de advogado para reclamar na ANS?**
-Não. O próprio beneficiário pode reclamar, por si ou por outra pessoa.
+**O plano pode negar o remédio por carência?**
+Sim, mas, em urgência ou emergência, só nas primeiras 24 horas da contratação; carência maior é abusiva para o STJ (Súmula 597). Nos demais casos, até 180 dias (Lei 9.656, art. 12, V). Se o contrato previu, doença declarada na contratação limita, por até 24 meses, só cirurgia, UTI e alta complexidade ligadas a ela, sem urgência provada (art. 11). No plano de empresa com 30 ou mais beneficiários, quem pediu a entrada em até 30 dias do contrato ou da contratação no emprego não tem essas esperas (RN ANS 557/2022, arts. 6º e 7º). No plano só ambulatorial, a urgência não inclui internação.
 
 **O remédio usado no home care entra na cobertura?**
-Se a internação em casa substitui a do hospital, a 2ª Turma Cível do TJDFT decidiu que entram os remédios indispensáveis ao tratamento, não os de uso comum sem ligação necessária com ele (Apelação Cível 0709570-05.2025.8.07.0007, 2026). Se não substitui, vale o contrato ou o negociado (RN 465, art. 13). O STJ ainda vai definir se o contrato pode proibir o home care (Tema 1340).
+Depende. Se a internação em casa substitui a do hospital, a 2ª Turma Cível do TJDFT decidiu que entram os remédios indispensáveis ao tratamento, não os de uso comum sem ligação necessária com ele (processo 0709570-05.2025.8.07.0007, 2026). Se não substitui, vale o contrato ou o negociado (RN 465, art. 13). Em 30/12/2026, o STJ ainda não tinha definido se o contrato pode proibir o home care (Tema 1340).
 
 **Já comprei o remédio. Dá para pedir o valor de volta?**
-Dá para pedir, mas depende do caso: leve recusa, receita, notas e recibos a um advogado ou à Defensoria. Num caso de remédio oral contra o câncer comprado depois da recusa, a operadora teve de devolver tudo (TJDFT, 8ª Turma Cível, 0753418-60.2025.8.07.0001, 2026). Sem pedido ao plano nem recusa, e com remédios fora da receita, o TJDFT negou a devolução (3ª Turma Cível, 0736558-52.2023.8.07.0001, 2025). Em urgência ou emergência, sem como usar a rede, o reembolso segue os limites do contrato e a tabela do plano, em até 30 dias da entrega dos documentos (Lei 9.656, art. 12, VI). Se a operadora não garantiu o atendimento por falta de prestador e o paciente teve de pagar, o reembolso é integral, em até 30 dias do pedido de reembolso, menos eventual coparticipação (parte do paciente); no plano com livre escolha, em regra, valem os limites do contrato (RN 566, art. 10).
+Depende. Se a recusa foi indevida, a Terceira Turma do STJ não limita a devolução à tabela do plano (AgInt no AREsp 2.454.372, 2024). Num caso de remédio oral contra o câncer comprado depois da recusa, a operadora teve de devolver tudo (TJDFT, 8ª Turma Cível, 2026). Sem pedido ao plano nem recusa, e com remédios fora da receita, o TJDFT negou a devolução (3ª Turma Cível, 0736558-52.2023.8.07.0001, 2025).
+
+**Paguei porque o plano não garantiu prestador: ele devolve tudo?**
+Sim, pela norma da ANS, em até 30 dias do pedido, menos eventual coparticipação (parte do paciente); no plano com livre escolha, em regra, valem os limites do contrato (RN 566, art. 10). Mas a Terceira Turma do STJ admite limitar o valor à tabela do contrato, e a lei faz isso na urgência sem rede disponível (Lei 9.656, art. 12, VI).
 
 **Entrei na Justiça ou estou em tratamento: o plano pode cancelar?**
-No plano individual ou familiar, entrar na Justiça não está entre os motivos: a operadora só pode cancelar por fraude ou por mais de 60 dias sem pagamento, seguidos ou não, nos últimos 12 meses, e nunca com o titular internado (Lei 9.656, art. 13). No atraso, em regra, só 10 dias depois de avisar, se a dívida não for paga (RN ANS 593/2023, arts. 4º a 6º). No coletivo (de empresa, sindicato ou associação), mesmo encerrado pela operadora, quem está internado ou em tratamento necessário à sobrevivência ou à integridade física segue atendido até a alta, se a mensalidade for paga por inteiro. A proteção pode cair se a operadora provar que ofereceu plano individual, que comunicou a portabilidade de carências (levar a outro plano a espera já cumprida, pedindo em até 60 dias da notícia do fim do contrato) ou que a empresa ou entidade contratou outro plano coletivo (STJ, Tema 1.082; RN 438/2018, art. 8º).
+Não por esse motivo, no plano individual ou familiar: a operadora só pode cancelar por fraude ou por mais de 60 dias sem pagamento, seguidos ou não, nos últimos 12 meses, em regra depois de avisar e dar 10 dias para pagar, e nunca com o titular ou um dependente internado (Lei 9.656, art. 13; RN ANS 593/2023). O coletivo pode ser encerrado como o contrato prever, com aviso prévio; o de empresa com menos de 30 beneficiários, só com motivo justificado (STJ, Tema 1047). Mas quem está internado ou em tratamento necessário à sobrevivência ou à integridade física segue, em regra, atendido até a alta, se pagar a mensalidade inteira (STJ, Tema 1082; exceções na página sobre plano cancelado).
 
 Fontes oficiais: [Resolução Normativa ANS 623/2024, art. 14](https://bvsms.saude.gov.br/bvs/saudelegis/ans/2024/res0623_19_12_2024.html); [Lei 9.656/1998, art. 10, § 13, e STF, ADI 7265](https://portal.stf.jus.br/processos/detalhe.asp?incidente=6514968); [Lei 9.656/1998, art. 12, I, "c", e II, "g"](https://www.planalto.gov.br/ccivil_03/leis/l9656compilado.htm)
 
 ### Falso coletivo no plano de saúde: o reajuste anual pode seguir o teto da ANS?
 Endereço: https://advocaciaivo.adv.br/artigos/falso-coletivo-plano-de-saude/
-Área: Direito à Saúde · Atualizado em 24 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+Área: Direito à Saúde · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
 
 Falso coletivo é o plano de saúde coletivo só no papel, sem um grupo real por trás. O reajuste anual dele pode seguir o índice da Agência Nacional de Saúde Suplementar (ANS) para planos individuais, no lugar do percentual da operadora. Mas isso é exceção, não é automático: depende das provas de cada caso, e as decisões se dividem.
 
-- No Superior Tribunal de Justiça (STJ), a 3ª Turma admite, por exceção, os índices da ANS no plano empresarial de poucos usuários da mesma família. Para isso, o aumento por sinistralidade (ligado aos gastos com atendimentos) tem de ser abusivo e sem demonstração dos custos. A 4ª Turma nega que o plano vire individual automaticamente.
+- No Superior Tribunal de Justiça (STJ), a 3ª Turma (grupo de julgadores) admite, por exceção, os índices da ANS no plano empresarial de poucos usuários da mesma família, se o aumento por sinistralidade (ligado aos gastos com atendimentos) é abusivo e sem demonstração dos custos. A 4ª Turma nega que o plano vire individual automaticamente.
 - No Tribunal de Justiça do Distrito Federal e dos Territórios (TJDFT), uma turma reconheceu o falso coletivo num plano por adesão com um único beneficiário e sem prova de vínculo. Para outra, família pequena não basta se o titular é sócio real da empresa.
 - Pela ANS, entrar no coletivo sem o vínculo exigido equivale a ter plano individual ou familiar.
 - Ao contestar, continue pagando o boleto inteiro.
 
 **Quem tem de provar que o reajuste do plano coletivo está certo?**
-Depende do juiz, que pode passar essa tarefa à operadora se a alegação parecer verdadeira ou o consumidor estiver em desvantagem para provar (CDC, art. 6º, VIII, que não vale para a autogestão).
+Depende do juiz, que pode passar essa tarefa à operadora se a alegação parecer verdadeira ou o consumidor estiver em desvantagem para provar (Código de Defesa do Consumidor, art. 6º, VIII, que não vale para a autogestão, o plano administrado pela própria empresa ou entidade). Quem processa ainda mostra quem está no plano, os laços de família e o que indica a falta de grupo real (TJDFT, 3ª Turma Cível, Agravo 0706525-77.2026.8.07.0000).
 
 **O plano do empresário individual pode ser equiparado ao individual?**
-Pode, quando a operadora faz ou mantém o contrato sem a prova que tem de exigir na contratação e todo ano: inscrição nos órgãos competentes e regularidade na Receita Federal por pelo menos seis meses, além do vínculo exigido dos beneficiários. Se o empresário não está regular no aniversário do contrato, a operadora pode encerrar o plano com aviso prévio de 60 dias, caso a regularidade não seja comprovada nesse prazo (RN ANS 557/2022, arts. 9º e 10).
+Pode, quando a operadora faz ou mantém o contrato sem a prova que tem de exigir na contratação e todo ano: inscrição nos órgãos competentes e regularidade na Receita Federal por pelo menos seis meses, além do vínculo dos beneficiários. Mas, se o registro não estiver regular no aniversário do contrato, a operadora tem de avisar com 60 dias e só encerra o plano se a prova não vier nesse prazo (RN ANS 557/2022, arts. 9º e 10).
 
 **Preciso de advogado para reclamar na ANS?**
-Não. Dá para reclamar em nome próprio ou de outra pessoa.
+Não, e dá para reclamar por outra pessoa, se ela souber.
 
 **A operadora pode cancelar o plano empresarial com poucas pessoas?**
-Pode, depois do prazo de vigência inicial (o primeiro período), conforme o contrato e com aviso prévio (nota da ANS de 20/05/2024). Com menos de 30 beneficiários, precisa também de motivo idôneo (adequado e justificado), pelo Tema 1047 do STJ, que vale para todos os tribunais. No plano do empresário individual, o cancelamento só cabe no aniversário do contrato, com aviso de 60 dias e as razões, salvo por falta de pagamento ou de regularidade (RN ANS 557/2022, art. 14). Quem está internado ou em tratamento necessário à sobrevivência ou à integridade física deve continuar atendido até a alta, com a mensalidade paga por inteiro. Mas essa proteção pode cair se a operadora provar que ofereceu plano individual, que comunicou o direito à portabilidade de carências (levar para outro plano os prazos de espera já cumpridos) ou que a empresa contratou outro plano coletivo (Tema 1.082).
+Pode, mas, com menos de 30 beneficiários, só com motivo idôneo, ou seja, adequado e justificado (Tema 1047 do STJ, que vale para todos os tribunais). O contrato também precisa prever o cancelamento, que só cabe depois da vigência inicial e com aviso prévio. No plano do empresário individual, salvo falta de pagamento ou de regularidade, só no aniversário, com aviso de 60 dias e as razões (RN ANS 557/2022, art. 14). Quem está internado ou em tratamento necessário à sobrevivência ou à integridade física deve continuar atendido até a alta, com a mensalidade paga por inteiro. Essa proteção pode cair se a operadora provar que ofereceu plano individual, que avisou da portabilidade de carências (trocar de plano sem cumprir de novo os prazos de espera) ou que a empresa contratou outro coletivo (Tema 1.082).
 
 **Posso parar de pagar enquanto discuto o reajuste?**
-É arriscado: pode levar à exclusão ou ao cancelamento. No coletivo que a pessoa não paga direto à operadora, vale o contrato, e a rescisão exige sempre aviso prévio. Nos contratos firmados após 1º de janeiro de 1999 ou adaptados à Lei 9.656/1998, para quem contrata como pessoa física, inclusive o empresário individual, ou paga o coletivo direto à operadora, a ANS exige, em regra, pelo menos 2 mensalidades em aberto e aviso até o 50º dia de atraso, com 10 dias para pagar. Aviso que chega depois só vale se também der esses 10 dias. Se a operadora provar que tentou avisar por todos os meios do cadastro e não conseguiu, pode cancelar 10 dias depois da última tentativa (RN ANS 593/2023). No plano individual ou familiar, a Lei 9.656/1998 exige também mais de 60 dias de atraso, seguidos ou não, nos últimos 12 meses (art. 13, parágrafo único, II).
+É arriscado: a parte não paga pode virar atraso e levar à perda do plano. Nos coletivos feitos depois de 1º/1/1999 ou adaptados à Lei 9.656/1998, o empresário individual e quem paga o plano à operadora ou à administradora de benefícios só podem perdê-lo por atraso, em regra, com previsão no contrato, pelo menos 2 mensalidades em aberto, aviso e 10 dias para pagar. Se a operadora provar que tentou avisar por todos os meios do cadastro, pode cancelar 10 dias depois da última tentativa (RN ANS 593/2023). Quando quem paga à operadora é a empresa ou a entidade, vale o contrato, com aviso prévio.
 
-Fontes oficiais: [RN ANS 557/2022, arts. 5º e 39](https://componentes-portal.ans.gov.br/link/legislacao/14829); [RN ANS 565/2022, arts. 35 e 37 a 39](https://componentes-portal.ans.gov.br/link/legislacao/14678)
+Fontes oficiais: [RN ANS 557/2022, arts. 5º e 39](https://componentes-portal.ans.gov.br/link/legislacao/14829); [RN ANS 565/2022, arts. 35 e 37 a 39](https://componentes-portal.ans.gov.br/link/legislacao/14678); [Índice aprovado pela ANS em 29/05/2026](https://www.gov.br/ans/pt-br/assuntos/noticias/beneficiario/ans-define-teto-de-5-11-para-reajuste-de-planos-de-saude-individuais-familiares); [STJ, 3ª Turma, AgInt no REsp 2.226.757](https://processo.stj.jus.br/SCON/GetInteiroTeorDoAcordao?num_registro=202502940609&dt_publicacao=29/10/2026); [STJ, 4ª Turma, REsp 2.121.223](https://processo.stj.jus.br/SCON/GetInteiroTeorDoAcordao?num_registro=202400282910&dt_publicacao=06/07/2026)
 
 ### Terapia ABA pelo plano de saúde: o que a operadora deve cobrir no autismo
 Endereço: https://advocaciaivo.adv.br/artigos/terapia-aba-plano-de-saude/
-Área: Direito à Saúde · Atualizado em 23 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+Área: Direito à Saúde · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
 
-O plano de saúde com atendimento ambulatorial (feito sem internação) deve cobrir a terapia ABA indicada pelo médico que acompanha a pessoa com autismo, cumprida a carência (prazo de espera). Desde 1º de julho de 2022, a Agência Nacional de Saúde Suplementar (ANS) obriga a cobertura do método que o médico indicar no autismo, e a operadora (a empresa do plano) deve oferecer profissional apto a aplicá-lo. Pela regra da ANS, as sessões de ABA com psicólogo, fonoaudiólogo, terapeuta ocupacional ou fisioterapeuta não têm limite de quantidade, e o Superior Tribunal de Justiça (STJ) considera abusivo limitar o número das que foram prescritas no autismo.
+O plano de saúde com atendimento ambulatorial (feito sem internação) deve cobrir a terapia ABA indicada pelo médico que acompanha a pessoa com autismo, cumprida a carência (prazo de espera). A Agência Nacional de Saúde Suplementar (ANS) obriga a cobertura do método que o médico indicar no autismo, com profissional apto a aplicá-lo. Pela mesma regra, as sessões de ABA com psicólogo, fonoaudiólogo, terapeuta ocupacional ou fisioterapeuta não têm limite de quantidade.
 
-- Procure no contrato a cobertura ambulatorial: é nela que entra a sessão de terapia.
-- A ABA indicada pelo médico no autismo tem cobertura pela regra da própria ANS. Outra terapia, fora da lista da ANS, depende de todos os requisitos fixados pelo Supremo Tribunal Federal (STF).
+- Procure no contrato a palavra "ambulatorial": é nessa cobertura que entra a sessão de terapia. Contrato feito até 1º/1/1999 e não adaptado à lei segue o que está escrito nele.
+- Desde 1º de julho de 2022, a regra da ANS alcança qualquer método que o médico indicar para as sessões no autismo. A terapia fora da lista da ANS depende, em regra, de todos os requisitos do Supremo Tribunal Federal (STF); na equoterapia (com cavalos), os tribunais se dividem.
+- Se o plano negar, demorar ou cortar sessões, reclame na ANS: a operadora (a empresa do plano), depois de notificada, tem até 5 dias úteis para responder.
 - Se, num município que o contrato atende, ninguém da rede puder atender em até 10 dias úteis do pedido da sessão, a operadora deve garantir atendimento fora da rede ou em município vizinho.
-- Desde 1º de julho de 2025, a negativa deve vir por escrito, com o motivo.
+- A negativa deve vir por escrito, com o motivo.
 
 **Existe carência para começar as terapias pelo plano?**
-Pode existir, conforme o contrato. O máximo é de 180 dias nos casos comuns e de 24 horas na urgência e emergência; o parto tem prazo próprio (Lei 9.656/1998, art. 12, V). Doença que já existia antes da contratação pode ter regra própria nos primeiros 24 meses de contrato (mesma lei, art. 11). Antes de contratar, pergunte por escrito se a operadora vai aplicar essa regra ao diagnóstico e o que ficaria restrito.
+Depende do contrato: são no máximo 180 dias nos casos comuns e 24 horas na urgência e emergência (Lei 9.656/1998, art. 12, V). Se o diagnóstico é anterior ao contrato e foi declarado, as sessões de terapia seguem cobertas, cumprida a carência. Por até 24 meses, a operadora só pode deixar de cobrir cirurgias, internação em UTI e procedimentos de alta complexidade ligados diretamente a ele (Resolução Normativa nº 558/2022, art. 2º). Se ela alegar que ele foi escondido, terá de provar. No plano de empresa com 30 ou mais pessoas, quem pede a entrada em até 30 dias do contrato ou da admissão não cumpre nenhuma dessas esperas (nº 557/2022, arts. 6º e 7º).
 
 **A família pode escolher a clínica de ABA?**
-Pode preferir uma clínica, mas o prazo da ANS não garante vaga nela: basta haver na rede, no município, um profissional habilitado e apto ao método indicado. Nos planos com livre escolha, dá para usar quem é de fora da rede, com reembolso até o limite do contrato.
+Pode preferir uma clínica, mas o prazo da ANS não garante vaga nela: basta haver na rede, no município, um profissional habilitado e apto ao método indicado.
 
 **O plano paga acompanhante na escola?**
-Em 2026, a 2ª Turma Cível do TJDFT entendeu que não, mesmo com recomendação médica: o apoio é principalmente pedagógico e social e cabe à escola ou ao sistema de ensino (Apelação Cível 0701308-85.2024.8.07.0012). A decisão não obriga outros julgadores.
+Não, em regra, nem na escola nem em casa: para a Terceira e a Quarta Turmas do STJ (2026), só se o contrato previr. Segundo a 2ª Turma Cível do TJDFT, o apoio é principalmente pedagógico e cabe à escola ou ao sistema de ensino.
 
 **O plano chamou para uma junta médica. O que é isso?**
-Quando o médico da operadora discorda do médico do paciente, um terceiro profissional desempata, e o parecer dele vale para a cobertura. A família nunca paga o desempatador e, na urgência ou emergência, não cabe junta (Resolução Normativa da ANS nº 424/2017). Na Justiça, o juiz não fica preso a esse parecer (STJ, Tema Repetitivo 1.069, sobre cirurgia plástica depois da bariátrica).
+Quando o médico da operadora discorda do médico do paciente, um terceiro desempata, e o parecer dele vale para a cobertura. A família nunca paga o desempatador. A junta não cabe na urgência ou emergência e só pode parar o prazo do atendimento uma vez, por 3 dias úteis. Faltar à junta presencial sem avisar faz valer a opinião da operadora (Resolução Normativa da ANS nº 424/2017). Na Justiça, o juiz não fica preso a esse parecer (STJ, Tema Repetitivo 1069, sobre plástica depois da bariátrica).
 
-**Preciso de advogado para reclamar na ANS?**
-Não. O próprio consumidor pode reclamar, por si ou por outra pessoa, como o pai ou a mãe pela criança.
+**O plano pode ser cancelado durante as terapias do meu filho?**
+Depende. O individual, só por fraude ou falta de pagamento. O coletivo pode, com aviso prévio, mas o tratamento que garante a sobrevivência ou a integridade física continua até a alta, com a mensalidade paga por inteiro (STJ, Tema 1.082). Isso pode cair se a operadora provar que ofereceu plano individual, que avisou da portabilidade (troca sem nova carência) ou que a empresa contratou outro coletivo. Em 2026, duas turmas do STJ aplicaram a regra a terapias de autismo; no TJDFT, há decisões nos dois sentidos.
 
-Fontes oficiais: [Resolução Normativa da ANS nº 465/2021, art. 6º, § 4º (incluído pela nº 539/2022)](https://componentes-portal.ans.gov.br/link/legislacao/24989); [Anúncio oficial da ANS de 23/06/2022](https://www.gov.br/ans/pt-br/assuntos/noticias/beneficiario/ans-altera-regras-de-cobertura-para-tratamento-de-transtornos-globais-do-desenvolvimento); [STJ, Tema Repetitivo 1.295](https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1295&cod_tema_final=1295); [Lei 9.656/1998, art. 10, § 13, e STF, ADI 7265](https://portal.stf.jus.br/processos/detalhe.asp?incidente=6514968); [Resolução Normativa da ANS nº 566/2022](https://componentes-portal.ans.gov.br/link/legislacao/22646); [Resolução Normativa da ANS nº 623/2024, art. 14](https://bvsms.saude.gov.br/bvs/saudelegis/ans/2024/res0623_19_12_2024.html)
+**Quem tem autismo tem desconto no plano de saúde?**
+Não por lei, só se o contrato trouxer. A lei proíbe o plano de cobrar da pessoa autista valor diferente por causa do autismo (Lei 13.146/2015, art. 23).
+
+Fontes oficiais: [Resolução Normativa da ANS nº 465/2021, art. 6º, § 4º (incluído pela nº 539/2022)](https://componentes-portal.ans.gov.br/link/legislacao/24989); [STJ, Tema Repetitivo 1.295](https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1295&cod_tema_final=1295); [Lei 9.656/1998, art. 10, § 13, e STF, ADI 7265](https://portal.stf.jus.br/processos/detalhe.asp?incidente=6514968); [Resolução Normativa da ANS nº 566/2022](https://componentes-portal.ans.gov.br/link/legislacao/22646); [Resolução Normativa da ANS nº 623/2024, art. 14](https://bvsms.saude.gov.br/bvs/saudelegis/ans/2024/res0623_19_12_2024.html)
 
 ### Reajuste do plano de saúde aos 59 anos: a última faixa etária, as travas e como contestar
 Endereço: https://advocaciaivo.adv.br/artigos/reajuste-plano-de-saude-59-anos/
-Área: Direito à Saúde · Atualizado em 23 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+Área: Direito à Saúde · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
 
-O plano de saúde pode aumentar aos 59 anos, mas só se o aumento estiver previsto no contrato, seguir as normas da Agência Nacional de Saúde Suplementar (ANS) e não tiver percentual exagerado ou escolhido sem critério, como decidiu o Superior Tribunal de Justiça (STJ). Nos contratos feitos a partir de 1º de janeiro de 2004, essa é a última faixa de idade, e o aumento só pode entrar no mês seguinte ao do aniversário. Esses contratos têm duas travas da ANS: o preço da última faixa não pode passar de seis vezes o da primeira (0 a 18 anos), e o aumento acumulado das três últimas mudanças de faixa (aos 49, 54 e 59 anos) não pode ser maior que o das seis anteriores (dos 19 aos 44 anos).
+O reajuste do plano de saúde aos 59 anos só vale se estiver previsto no contrato, seguir as normas da Agência Nacional de Saúde Suplementar (ANS) e não for exagerado nem aleatório. São as condições do Superior Tribunal de Justiça (STJ). Nos contratos desde 2004, essa é a última faixa de idade, com duas travas de preço, e o aumento só pode entrar no mês seguinte ao do aniversário.
 
-- Enquanto contesta, o mais seguro é pagar o boleto inteiro, já com o aumento: a parte não paga pode ser tratada como atraso, e o atraso pode levar à perda do plano.
-- O teto anual da ANS não limita o aumento por idade. Ele é só do reajuste anual, no plano individual ou familiar regulamentado pela Lei 9.656/1998 (posterior a ela ou adaptado).
+- As duas travas (contratos desde 2004): a última faixa custa até seis vezes a primeira (0 a 18 anos), e há limite para o aumento acumulado aos 49, 54 e 59 anos.
+- Contrato anterior a 2004 segue regra própria.
 - As condições do STJ valem também no plano coletivo.
+- O teto anual da ANS não limita o aumento por idade. Em regra, ele é do reajuste anual do plano individual ou familiar regulamentado (contratado depois de 1º/1/1999 ou adaptado à Lei 9.656/1998).
+- Enquanto contesta, o mais seguro é pagar o boleto inteiro.
 - Para contestar: explicação por escrito da operadora (a empresa do plano), reclamação na ANS e, se não resolver, a Justiça.
 
 **O plano pode aumentar por idade depois dos 59 anos?**
 Não, nos contratos desde 2004: a faixa de 59 anos ou mais é a última. O reajuste anual continua, no mês de aniversário do contrato.
 
 **Qual é o teto do reajuste anual da ANS em 2026?**
-É de 5,11% para os contratos com aniversário de maio de 2026 a abril de 2027, só no plano individual ou familiar regulamentado.
+É de 5,11% para os contratos com aniversário de maio de 2026 a abril de 2027, no plano individual ou familiar regulamentado.
 
 **No plano coletivo, o aumento por idade precisa esperar 12 meses?**
 Não. A mudança de faixa etária é exceção ao prazo mínimo de 12 meses entre aumentos do coletivo (Resolução Normativa ANS 565/2022, art. 24).
@@ -641,98 +649,101 @@ Não. A mudança de faixa etária é exceção ao prazo mínimo de 12 meses entr
 Sim. O beneficiário tem direito à informação sobre o reajuste aplicado (Código de Defesa do Consumidor, art. 6º, III, que o STJ não aplica aos planos de autogestão).
 
 **Posso reclamar na ANS por outra pessoa, como um familiar?**
-Sim. Segundo a ANS, o consumidor pode reclamar em nome próprio ou por outra pessoa.
+Sim. A ANS aceita reclamação para outra pessoa, desde que ela saiba.
 
 Fontes oficiais: [Resolução Normativa ANS 563/2022, art. 2º](https://componentes-portal.ans.gov.br/link/legislacao/14846); [Superior Tribunal de Justiça, Tema 952](https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=952&cod_tema_final=952); [Estatuto da Pessoa Idosa (Lei 10.741/2003), art. 15, § 3º](https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741compilado.htm)
 
 ### Quanto tempo o plano tem para autorizar cirurgia e o que fazer quando ele demora
 Endereço: https://advocaciaivo.adv.br/artigos/prazo-para-o-plano-autorizar/
-Área: Direito à Saúde · Atualizado em 22 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+Área: Direito à Saúde · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
 
-Pelas regras da Agência Nacional de Saúde Suplementar (ANS), o plano tem até 10 dias úteis, a partir do pedido, para autorizar ou negar uma cirurgia com internação marcada ou de alta complexidade (classificação da ANS). Nos demais procedimentos, o limite é de 5 dias úteis, e na urgência e na emergência a resposta deve ser imediata. Há ainda um segundo prazo, para a cirurgia acontecer: até 21 dias úteis contados do pedido na internação marcada e na alta complexidade, e imediato na urgência e na emergência.
+O plano de saúde tem até 10 dias úteis, contados do pedido, para autorizar ou negar cirurgia com internação marcada ou de alta complexidade; na urgência ou emergência, a resposta é imediata. Nos demais casos, o limite é de 5 dias úteis, pelas regras da Agência Nacional de Saúde Suplementar (ANS). A cirurgia com internação marcada ou de alta complexidade deve acontecer em até 21 dias úteis, também contados do pedido.
 
-- Resposta (autorizar ou negar): imediata na urgência e na emergência, até 10 dias úteis na internação marcada e na alta complexidade, até 5 dias úteis nos demais casos.
-- A cirurgia com internação marcada ou de alta complexidade deve acontecer em até 21 dias úteis contados do pedido, e não da autorização.
-- O andamento do pedido pode ser consultado a qualquer momento, inclusive pela internet, e a negativa vem por escrito, mesmo sem pedido.
+- A junta médica, aberta quando os médicos discordam, muda o prazo da resposta, mas não aumenta o da cirurgia, que só pode parar uma vez, por 3 dias úteis.
+- Se, no município que o contrato atende, nenhum hospital ou médico da rede puder fazer a cirurgia a tempo, a operadora deve garantir outro, fora da rede ou em município vizinho.
+- Dizer que o pedido está “em análise” não vale como resposta. A negativa vem por escrito, mesmo sem pedido.
 - Demora ou negativa: reclamação na ANS, sem advogado, e, havendo risco à saúde, pedido de decisão urgente ao juiz.
 
 **O que fazer quando o plano de saúde demora a autorizar?**
-Para exame, terapia ou cirurgia, o caminho é o mesmo: contar os dias úteis desde o pedido e, vencido o prazo de resposta, reclamar na ANS. Em exames e terapias sem internação e fora da alta complexidade, a resposta deve vir em até 5 dias úteis. O exame de laboratório já deve ser feito em até 3 dias úteis contados do pedido.
+Na urgência, não espere: procure logo um advogado ou a Defensoria Pública. Nos demais casos, inclusive exame e terapia, conte os dias úteis desde o pedido e, vencido o prazo, reclame na ANS.
 
 **Quais resoluções da ANS valem hoje para liberar cirurgia?**
-Para responder ao pedido, vale a RN 623/2024, em vigor desde 1º de julho de 2025; para a cirurgia acontecer, a RN 566/2022. Os prazos estão na tabela acima.
+Para responder ao pedido, vale a RN 623/2024, em vigor desde 1º de julho de 2025; para a cirurgia acontecer, a RN 566/2022.
 
 **Quanto tempo leva para o plano de saúde liberar uma cirurgia bariátrica?**
-Valem os mesmos prazos: com internação marcada, resposta em até 10 dias úteis e cirurgia em até 21 dias úteis contados do pedido. A plástica reparadora ou funcional indicada pelo médico do paciente depois da bariátrica tem cobertura obrigatória pelo Tema Repetitivo 1069 do STJ, tese que todos os tribunais devem seguir. Com dúvida justificada sobre ser só estética, cabe junta médica, paga pela operadora; se o parecer for contra, o paciente ainda pode ir à Justiça, e o juiz não fica preso a ele.
+Valem os mesmos prazos: resposta em até 10 dias úteis e cirurgia em até 21, contados do pedido. Mas o contrato pode prever espera de até 24 meses por obesidade declarada na contratação (ver a pergunta sobre carência). A plástica reparadora ou funcional indicada pelo médico do paciente depois da bariátrica tem cobertura obrigatória (STJ, Tema Repetitivo 1069, que todos os tribunais devem seguir). Com dúvida justificada sobre ser só estética, cabe junta médica, paga pela operadora.
 
 **O plano pode chamar junta médica antes de liberar a cirurgia?**
-Quando o médico da operadora discorda do pedido do médico do paciente, a operadora deve garantir uma junta médica de 3 profissionais: o médico do paciente, o da operadora e um desempatador, cujo parecer vale para decidir a cobertura no plano. O paciente nunca paga o desempatador, e não cabe junta na urgência ou na emergência (RN ANS 424/2017, arts. 3º, 6º e 9º). Se o parecer for contra, o paciente ainda pode ir à Justiça, e o juiz não fica preso a ele (STJ, Tema Repetitivo 1069, sobre cirurgia plástica depois da bariátrica).
+Sim, quando o médico do plano discorda do pedido, salvo em urgência ou emergência. São 3 profissionais: o médico do paciente, o da operadora e um desempatador, que o paciente nunca paga e cujo parecer decide a cobertura no plano (RN ANS 424/2017, arts. 3º, 6º e 9º). A resposta passa a seguir os prazos dessa norma, mas a cirurgia, ou o parecer contra ela, tem de sair no prazo de atendimento (até 21 dias úteis), que só pode parar uma vez, por 3 dias úteis (art. 4º). Quem falta sem avisar à junta presencial precisa refazer o pedido (art. 16). Se o parecer for contra, dá para ir à Justiça, e o juiz não fica preso a ele (STJ, Tema Repetitivo 1069, sobre plástica depois da bariátrica).
 
 **Quanto tempo de carência para cirurgia?**
-A lei limita a carência: até 180 dias nos casos comuns, até 300 dias para o parto no tempo certo da gestação e até 24 horas na urgência e na emergência (Lei 9.656/1998, art. 12, V). Acima dessas 24 horas, contadas da contratação, a carência é abusiva para o STJ (Súmula 597). Doença que já existia antes da contratação pode ter regra própria (mesma lei, art. 11), e a internação depende de cobertura hospitalar no plano.
+Até 180 dias nos casos comuns, até 300 dias para o parto no tempo certo da gestação e até 24 horas na urgência e na emergência (Lei 9.656/1998, art. 12, V). Acima dessas 24 horas, contadas da contratação, a carência é abusiva para o STJ (Súmula 597). Se o contrato previu, a cirurgia ligada a doença declarada na contratação pode ficar sem cobertura por até 24 meses, sem urgência provada; se a pessoa é acusada de esconder a doença, a operadora tem de provar (art. 11). No plano de empresa com 30 ou mais beneficiários, quem pediu a entrada em até 30 dias do contrato ou da contratação no emprego não tem essas esperas (RN ANS 557/2022, arts. 6º e 7º). A internação depende de cobertura hospitalar no plano.
+
+**Paguei a cirurgia porque o plano não garantiu médico ou hospital: ele devolve?**
+Sim. A norma da ANS manda devolver tudo, inclusive o transporte, em até 30 dias do pedido de reembolso (RN 566/2022, art. 10). Mas a Terceira Turma do STJ admite limitar o valor à tabela do contrato; na recusa indevida, não (AgInt no AREsp 2.454.372, 2024). Nos planos com livre escolha de prestadores, valem os limites do contrato, salvo procedimento fora da cláusula de reembolso ou contrato sem tabela. A coparticipação (parte do custo paga pelo beneficiário) pode ser descontada.
+
+**Paguei uma cirurgia de urgência fora da rede: tenho reembolso?**
+Sim, quando não for possível usar a rede do plano: a lei garante o reembolso nos limites do contrato e pela tabela de preços do plano, em até 30 dias depois da entrega dos documentos (Lei 9.656/1998, art. 12, VI).
 
 Fontes oficiais: [Resolução Normativa ANS 623/2024, art. 12](https://bvsms.saude.gov.br/bvs/saudelegis/ans/2024/res0623_19_12_2024.html); [Resolução Normativa ANS 566/2022, art. 3º](https://componentes-portal.ans.gov.br/link/legislacao/22646); [Código de Processo Civil, art. 300](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm)
 
 ### Plano de saúde negou a cirurgia: o que pedir por escrito, onde reclamar e os prazos
 Endereço: https://advocaciaivo.adv.br/artigos/plano-de-saude-negou-cirurgia/
-Área: Direito à Saúde · Atualizado em 20 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+Área: Direito à Saúde · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
 
-Se o plano de saúde negou a cirurgia, peça a negativa por escrito, com o motivo e a cláusula do contrato ou a norma que a justifica: desde 1º de julho de 2025, a operadora deve entregá-la mesmo sem pedido. Com ela e o relatório do médico, é possível pedir reanálise à Ouvidoria do plano e reclamar na ANS (Agência Nacional de Saúde Suplementar), sem advogado. Havendo risco à saúde, dá para pedir ao juiz uma decisão urgente.
+Se o plano de saúde negou a cirurgia, peça a negativa por escrito, com o motivo e a cláusula do contrato ou a norma que a justifica. Desde 1º de julho de 2025, a operadora deve entregá-la mesmo sem pedido. Com ela e o relatório do médico, é possível reclamar na ANS (Agência Nacional de Saúde Suplementar), sem advogado. Havendo risco à saúde, dá para pedir ao juiz uma decisão urgente (liminar).
 
 - Na urgência e na emergência, a resposta deve ser imediata e a carência (prazo de espera) não passa de 24 horas da contratação; internação exige plano com cobertura hospitalar.
-- Fora da urgência e da emergência, a operadora tem até 5 dias úteis para responder, ou até 10 dias úteis em internação marcada e em procedimento que a lista da ANS classifica como de alta complexidade.
+- Fora da urgência, a operadora tem até 5 dias úteis para responder, ou até 10 em internação marcada e em procedimento que a lista da ANS chama de alta complexidade.
 - Estar fora da lista da ANS não impede, por si só, a cobertura, se presentes todos os requisitos fixados pelo Supremo Tribunal Federal (STF).
-- Com risco à saúde, dá para pedir ao juiz uma decisão urgente, com advogado ou, para quem não pode pagar, pela Defensoria Pública.
+- A Ouvidoria do plano pode reanalisar o pedido, mas não é condição para reclamar na ANS nem para ir à Justiça.
 
-**Qual é o período de carência do plano de saúde?**
-A lei fixa máximos de 24 horas para urgência e emergência, 300 dias para parto no tempo certo da gestação e 180 dias para os demais casos. Não é verdade, portanto, que o plano não cobre nada nos primeiros 180 dias.
+**Paguei a cirurgia que o plano negou: tenho reembolso?**
+Depende. Se a recusa foi indevida, a Terceira Turma do STJ entende que a devolução não se limita aos preços do plano. Para a mesma turma, quem foi para fora da rede por escolha própria não tem reembolso (AgInt no AREsp 2.454.372, 2024), salvo se o plano tem livre escolha de prestadores.
 
-**Quem pagou a cirurgia por falta de médico da rede no prazo tem reembolso?**
-Se a operadora não garantiu o atendimento por falta de prestador, deve reembolsar integralmente, inclusive o transporte, em até 30 dias contados do pedido de reembolso (Resolução Normativa ANS 566/2022, art. 10). Nos planos com livre escolha de prestadores, valem os limites do contrato, salvo se o procedimento não estiver na cláusula de reembolso ou o contrato não tiver tabela de reembolso; a coparticipação, parte paga pelo beneficiário em cada uso, pode ser descontada.
+**Paguei porque o plano não garantiu médico no prazo: tenho reembolso?**
+Sim: a norma da ANS manda reembolsar tudo, inclusive o transporte, em até 30 dias do pedido (Resolução Normativa ANS 566/2022, art. 10), mas a Terceira Turma do STJ admite limitar o valor à tabela do contrato. Nos planos com livre escolha, valem os limites do contrato, salvo procedimento fora da cláusula de reembolso ou contrato sem tabela. A coparticipação, parte paga em cada uso, pode ser descontada.
 
 **O plano pode trocar o hospital onde a cirurgia seria feita?**
-Pode, por outro equivalente e com aviso aos consumidores e à ANS com 30 dias de antecedência, prazo dispensado só na rescisão por fraude ou infração sanitária ou fiscal (Lei 9.656/1998, art. 17). Se a troca ocorrer durante uma internação, o hospital mantém o paciente até a alta, por conta da operadora.
+Pode, por outro equivalente e com aviso aos consumidores e à ANS 30 dias antes; só o prazo é dispensado, na rescisão por fraude ou infração sanitária ou fiscal (Lei 9.656/1998, art. 17). Se a troca ocorrer durante uma internação, o hospital mantém o paciente até a alta, por conta da operadora.
 
 **Como acompanhar o pedido de cirurgia no plano?**
-A operadora deve permitir consultar o andamento a qualquer momento e é obrigada a oferecer essa consulta pela internet, no canal que indicar (Resolução Normativa ANS 623/2024, art. 13).
+A operadora é obrigada a oferecer essa consulta, a qualquer momento, pela internet, no canal que indicar (Resolução Normativa ANS 623/2024, art. 13).
 
 **É possível reclamar na ANS em nome de um familiar?**
-Sim. A ANS aceita reclamação de consumidor em nome próprio ou para outras pessoas, sem exigir advogado.
+Sim. A ANS aceita reclamação para outra pessoa, desde que ela saiba.
 
 Fontes oficiais: [Resolução Normativa ANS 623/2024, art. 14](https://bvsms.saude.gov.br/bvs/saudelegis/ans/2024/res0623_19_12_2024.html); [Lei 9.656/1998, arts. 35-C e 12, V](https://www.planalto.gov.br/ccivil_03/leis/l9656compilado.htm); [Supremo Tribunal Federal, ADI 7265](https://portal.stf.jus.br/processos/detalhe.asp?incidente=6514968)
 
 ### Carência do plano de saúde na urgência: o prazo máximo é de 24 horas
 Endereço: https://advocaciaivo.adv.br/artigos/carencia-urgencia-emergencia-plano-de-saude-24-horas/
-Área: Direito à Saúde · Atualizado em 15 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+Área: Direito à Saúde · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
 
-Em urgência ou emergência, a carência máxima do plano de saúde é de 24 horas, contadas da data da contratação (Lei 9.656/1998, art. 12, V, c, e Súmula 597 do STJ). Depois disso, o Superior Tribunal de Justiça considera abusiva a cláusula que ainda impede o atendimento. A internação, porém, depende de o plano ter cobertura hospitalar.
+Em urgência ou emergência, a carência máxima do plano de saúde é de 24 horas, contadas da data da contratação; a internação depende de o plano ter cobertura hospitalar. O limite está na Lei 9.656/1998 (art. 12, V, c). Passado esse prazo, o Superior Tribunal de Justiça (STJ) considera abusiva a cláusula que ainda impede o atendimento (Súmula 597).
 
-- Urgência e emergência: carência de no máximo 24 horas, contadas da contratação.
-- Cláusula que passa desse limite é considerada abusiva pelo STJ (Súmula 597).
-- Os 180 dias valem para os casos comuns, e não para a urgência.
-- Para internar, o plano precisa incluir cobertura hospitalar.
+- Plano só ambulatorial: cobre a urgência apenas nas primeiras 12 horas, sem internação, e a operadora tem de remover o paciente para o SUS.
+- Plano com internação: depois de 24 horas de contrato, turmas (grupos de julgadores) do STJ e da Justiça do Distrito Federal têm afastado as 12 horas.
+- Doença anterior, no plano com internação: provada a urgência, depois de 24 horas, turmas do STJ consideram abusiva a recusa, mesmo nos 24 meses de espera dela.
+- Plano de empresa com 30 ou mais beneficiários: quem pediu a entrada em até 30 dias do contrato ou da admissão não tem carência.
 - A negativa deve vir por escrito, com a cláusula ou a norma usada, mesmo sem pedido.
 - Com risco à saúde, dá para pedir ao juiz uma decisão urgente.
 
 **A carência de 24 horas conta de quando?**
-Da data da contratação do plano. É o que diz a Súmula 597 do STJ. Essa data costuma estar no contrato, na carteirinha ou no aplicativo da operadora.
+Da data da contratação, e não da consulta (Súmula 597 do STJ). Essa data costuma estar no contrato, na carteirinha ou no aplicativo da operadora.
 
 **O plano pode negar internação por carência?**
-Em urgência ou emergência, depois de 24 horas da contratação, a carência não justifica a recusa. A internação, porém, depende de o plano ter cobertura hospitalar. Em plano só ambulatorial, a situação precisa ser examinada com o contrato.
+Depende. Na urgência ou emergência, depois de 24 horas de contrato, não pode, se o plano tem cobertura hospitalar. Nos casos comuns, pode: a carência vai até 180 dias, salvo nos coletivos sem carência (ver a tabela).
 
-**Preciso de advogado para reclamar na ANS?**
-Não. A própria pessoa pode registrar a reclamação, em nome próprio ou para outra pessoa. A ANS então faz a intermediação com a operadora.
+**Plano só ambulatorial cobre internação de urgência?**
+Não. A cobertura vai até as primeiras 12 horas do atendimento e cessa antes se for preciso internar; daí em diante, a conta passa a quem contratou. Mas a operadora tem de remover o paciente, em ambulância, para uma unidade do SUS e responde por ele até o registro lá (Resolução CONSU 13/1998, arts. 2º e 7º). Exceções: se o risco de vida impede a remoção, quem contratou negocia a conta com o hospital; se a família assina termo escolhendo outra unidade, a operadora fica livre da remoção.
 
 **Parto prematuro entra na carência de 300 dias?**
-Os 300 dias valem para o parto a termo, no tempo certo da gestação. Parto antes do tempo por complicação da gravidez entra na regra de urgência, com o limite de 24 horas.
+Não, se vem de complicação da gravidez: no plano que cobre internação e parto, vale a regra da urgência, de 24 horas. Os 300 dias são do parto no tempo certo. A operadora pode citar o limite de 12 horas da Resolução CONSU 13/1998 (art. 4º), que decisões do TJDFT já afastaram.
 
-**A operadora pode recusar só por telefone?**
-Desde 1º de julho de 2025, a negativa deve ser entregue por escrito, com o motivo e a cláusula ou norma que a justifica. Isso vale mesmo que o beneficiário não peça.
+**Plano por adesão tem carência?**
+Depende da data. Não tem para quem entra em até 30 dias do contrato coletivo, nem para quem se ligou à entidade depois disso e pede a entrada em até 30 dias do aniversário desse contrato. Fora desses prazos, pode ter. A espera por doença anterior pode existir sempre (Resolução Normativa ANS 557/2022, arts. 17 e 18).
 
-**A operadora que cancela o plano coletivo pode interromper uma internação?**
-O STJ decidiu que, mesmo depois de a operadora cancelar o plano coletivo, ela deve manter o atendimento de quem está internado ou em tratamento necessário à sobrevivência ou à integridade física, até a alta, desde que a mensalidade continue sendo paga por inteiro (Tema 1.082).
-
-Fontes oficiais: [Lei dos Planos de Saúde (Lei 9.656/1998), art. 12, V, c](https://www.planalto.gov.br/ccivil_03/leis/l9656compilado.htm); [Resolução Normativa ANS 623/2024, art. 14](https://bvsms.saude.gov.br/bvs/saudelegis/ans/2024/res0623_19_12_2024.html); [Código de Processo Civil, art. 300](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm)
+Fontes oficiais: [Lei dos Planos de Saúde (Lei 9.656/1998), art. 12, V, c](https://www.planalto.gov.br/ccivil_03/leis/l9656compilado.htm); [Súmula 597 do Superior Tribunal de Justiça](https://www.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Verbetes/VerbetesSTJ.pdf); [Tema 1314 do Superior Tribunal de Justiça](https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1314&cod_tema_final=1314); [Resolução CONSU 13/1998, arts. 2º e 7º](https://componentes-portal.ans.gov.br/link/legislacao/14781); [Resolução Normativa ANS 623/2024, art. 14](https://bvsms.saude.gov.br/bvs/saudelegis/ans/2024/res0623_19_12_2024.html)
 
 ### Reajuste do plano de saúde em 2026: como saber se o aumento do boleto está certo
 Endereço: https://advocaciaivo.adv.br/artigos/reajuste-do-plano-de-saude-como-conferir/
