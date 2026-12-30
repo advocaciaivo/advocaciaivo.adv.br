@@ -460,22 +460,37 @@ Fontes oficiais: [Lei de Incorporações (Lei 4.591/1964), art. 43-A, caput](htt
 
 ## Direito à Saúde
 
-### O plano de saúde negou cobertura: o que fazer, passo a passo
+### Plano de saúde negou a cobertura: o que fazer, em que ordem, e os prazos do plano
 Endereço: https://advocaciaivo.adv.br/artigos/plano-de-saude-negou-cobertura/
-Área: Direito à Saúde · Atualizado em 9 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+Área: Direito à Saúde · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
 
-Diante da negativa de cobertura, a negativa por escrito e o relatório médico são os documentos centrais, tanto para a reclamação à operadora e à ANS quanto para um pedido de urgência à Justiça.
+Se o plano de saúde negou, junte a negativa por escrito e um relatório do médico: com eles, dá para reclamar na ANS e, se preciso, ir à Justiça. A ANS é a Agência Nacional de Saúde Suplementar, e a reclamação não exige advogado. Em urgência ou emergência, a resposta do plano deve ser na hora e, com risco à saúde, dá para pedir logo ao juiz uma decisão urgente.
 
-**O plano pode cancelar meu contrato durante um tratamento?**
-Há regras específicas para cancelamento, e o STJ decidiu que, mesmo depois de rescindir o plano coletivo, a operadora deve manter o atendimento de quem está internado ou em tratamento necessário à sua sobrevivência ou à sua integridade física, até a alta, desde que a mensalidade continue sendo paga por inteiro (Tema 1.082). Cada situação precisa ser analisada.
+- Desde 1º de julho de 2025, a operadora (a empresa do plano) deve entregar a negativa por escrito, com o motivo, mesmo que ninguém peça.
+- Na urgência e na emergência, a carência (tempo de espera depois da contratação) é de no máximo 24 horas; para internar, o plano precisa ter cobertura hospitalar.
+- Fora da urgência, a operadora tem, em regra, até 5 dias úteis para responder, ou até 10 em internação marcada e alta complexidade.
+- Estar fora da lista da ANS não impede, por si só, a cobertura: ela depende de todos os requisitos fixados pelo Supremo Tribunal Federal (STF).
+- Na reclamação à ANS, a operadora tem até 5 dias úteis para responder sobre cobertura. Quem não pode pagar advogado tem a Defensoria Pública.
 
-**Quanto tempo a operadora tem para autorizar um procedimento?**
-A operadora tem de responder ao pedido em até 5 dias úteis, ou em até 10 dias úteis quando é procedimento de alta complexidade ou internação marcada; em urgência e emergência, a resposta é imediata (Resolução Normativa ANS 623/2024, art. 12). Além disso, o atendimento tem prazo máximo para acontecer: de 3 dias úteis, para exames de laboratório, a 21 dias úteis, para internações marcadas e procedimentos de alta complexidade (Resolução Normativa ANS 566/2022). A ferramenta de prazo de atendimento deste site calcula a data limite.
+**O plano de saúde pode recusar quem já tem uma doença?**
+Não por causa da doença: a ANS proíbe essa seleção em qualquer tipo de plano (Súmula Normativa 27), e a lei proíbe barrar alguém por idade ou deficiência (Lei 9.656/1998, art. 14). A operadora pode conferir os requisitos do plano, aplicar carência e, por até 24 meses, deixar de fora cirurgia, UTI e alta complexidade ligadas à doença declarada (RN ANS 558/2022), com as exceções explicadas junto da tabela de motivos.
 
-**Preciso de advogado para reclamar na ANS?**
-Não. A reclamação na ANS pode ser feita diretamente pelo beneficiário. O advogado é importante quando a negativa persiste ou quando há urgência.
+**Preciso reclamar na ANS antes de ir à Justiça?**
+Não. Nenhuma lei obriga a esperar a ANS e, com risco de dano, cabe pedido urgente ao juiz. Mas guarde a prova do pedido ao plano e da resposta: o juiz já tem de conferi-la no tratamento fora da lista da ANS, e o STJ começou a julgar se ela será exigida nas ações de consumo em geral (Tema 1.396, sem resultado em 30/12/2026).
 
-Fontes oficiais: [Resolução Normativa ANS 623/2024](https://bvsms.saude.gov.br/bvs/saudelegis/ans/2024/res0623_19_12_2024.html); [Lei 9.656/1998](https://www.planalto.gov.br/ccivil_03/leis/l9656compilado.htm); [ADI 7265](https://portal.stf.jus.br/processos/detalhe.asp?incidente=6514968)
+**O plano pode cancelar o contrato no meio do tratamento?**
+Depende: o contrato pode ser encerrado, mas, em regra, quem está internado continua atendido até a alta. No plano coletivo (da empresa ou de entidade), a operadora deve manter até a alta quem está internado ou em tratamento que garanta a sobrevivência ou a integridade física, desde que o titular pague a mensalidade inteira (STJ, Tema 1.082). A proteção pode cair se a operadora provar que ofereceu plano individual, que avisou da portabilidade (mudar de plano levando a carência já cumprida) ou que a empresa ou entidade fechou outro plano coletivo. No plano individual ou familiar (contratado direto com a operadora), ela só pode cancelar por fraude ou falta de pagamento, e nunca durante a internação do titular (Lei 9.656/1998, art. 13). Nos planos com cobertura hospitalar contratados depois de 1º de janeiro de 1999 ou adaptados à lei, a ANS estende isso a qualquer beneficiário internado (RN ANS 593/2023, art. 15).
+
+**O plano pode cancelar por atraso na mensalidade?**
+Sim, com limites. No plano individual ou familiar, nunca durante a internação do titular, e o atraso tem de passar de 60 dias, seguidos ou não, nos últimos 12 meses, com pelo menos 2 mensalidades em aberto e aviso comprovado, em regra até o 50º dia (Lei 9.656/1998, art. 13; RN ANS 593/2023, art. 4º). No coletivo pago direto à operadora ou à administradora, também se exigem o aviso e as 2 mensalidades; se quem paga é a empresa, vale o contrato.
+
+**A negativa do plano gera indenização por dano moral?**
+Sozinha, não. O STJ fixou, no Tema 1.365, que a recusa indevida não basta: é preciso provar outros elementos do caso, além do aborrecimento.
+
+**Posso resolver isso pela minha mãe?**
+Em parte. A reclamação na ANS pode ser feita em nome de outra pessoa. Na Justiça, se sua mãe está lúcida, é ela quem assina a procuração, o documento que autoriza o advogado. No pedido urgente, ele pode apresentá-la em até 15 dias. Se ela não consegue exprimir a vontade, mesmo por causa passageira, o juiz nomeia um curador para representá-la, que pode ser só para aquele processo (Código de Processo Civil, arts. 71, 72, 104 e 105).
+
+Fontes oficiais: [Resoluções Normativas ANS 623/2024, arts. 12 e 14, e 566/2022, art. 3º](https://bvsms.saude.gov.br/bvs/saudelegis/ans/2024/res0623_19_12_2024.html); [ANS, página da Notificação de Intermediação Preliminar](https://www.gov.br/ans/pt-br/assuntos/consumidor/notificacao-de-intermediacao-preliminar-nip); [Lei dos Planos de Saúde (Lei 9.656/1998), arts. 35-C e 12, V](https://www.planalto.gov.br/ccivil_03/leis/l9656compilado.htm); [Supremo Tribunal Federal, ADI 7265](https://portal.stf.jus.br/processos/detalhe.asp?incidente=6514968); [Resolução Normativa ANS 566/2022, art. 10](https://componentes-portal.ans.gov.br/link/legislacao/22646)
 
 ### Plano de saúde cancelado durante o tratamento: quando o atendimento segue até a alta
 Endereço: https://advocaciaivo.adv.br/artigos/plano-cancelado-durante-tratamento/
