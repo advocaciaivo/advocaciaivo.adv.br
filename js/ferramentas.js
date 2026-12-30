@@ -153,6 +153,15 @@
   function feriado(d) { return !!feriados(d.getUTCFullYear())[d.toISOString().slice(0, 10)]; }
   function util(d) { var w = d.getUTCDay(); return w !== 0 && w !== 6 && !feriado(d); }
   function somarUteis(d, n) { var x = new Date(d); while (n > 0) { x.setUTCDate(x.getUTCDate() + 1); if (util(x)) n--; } return x; }
+  // Carnaval (segunda e terça) e Corpus Christi não são feriado nacional, mas também não são dia útil bancário (Resolução CMN 4.880/2020, art. 6º).
+  var cacheBan = {};
+  function semBanco(d) {
+    var a = d.getUTCFullYear(), s = cacheBan[a];
+    if (!s) { s = cacheBan[a] = {}; [-48, -47, 60].forEach(function (k) { var p = pascoa(a); p.setUTCDate(p.getUTCDate() + k); s[p.toISOString().slice(0, 10)] = 1; }); }
+    return !!s[d.toISOString().slice(0, 10)];
+  }
+  function diaDeBanco(d) { return util(d) && !semBanco(d); }
+  function proximoDiaDeBanco(d) { var x = new Date(d); do { x.setUTCDate(x.getUTCDate() + 1); } while (!diaDeBanco(x)); return x; }
 
   // ================================================================ SAÚDE ==
   // ------------------------------------------------- reajuste do plano --
@@ -170,10 +179,15 @@
   var trocaDeFaixa = [19, 24, 29, 34, 39, 44, 49, 54, 59]; // RN ANS 563/2022, que substituiu a RN 63/2003 (contratos desde 2004)
   var ROTULO_REAJUSTE = 'Aumento aplicado';
   function reajuste(form) {
+    var caixaAntigo = form.querySelector('[data-antigo]');
+    // contrato de até 1º/1/1999 e não adaptado: vale o que está nele, e o limite da ANS só entra se ele for omisso (RN ANS 565/2022, art. 12)
+    function sincAntigo() { var t = marcado(form, 'tipo'); if (caixaAntigo) caixaAntigo.hidden = t !== 'individual' && t !== 'ns'; }
+    form.addEventListener('change', sincAntigo); sincAntigo();
     form.addEventListener('submit', function (e) {
       e.preventDefault();
       var a = num(form.antes.value), d = num(form.depois.value), mes = lerMes(form, 'mes'), tipo = marcado(form, 'tipo'), idade = Math.round(num(form.idade.value));
       if (!validar(form, [['antes', a > 0], ['depois', d > 0], ['mes_m', !!mes && mes <= HOJE_MES]])) return;
+      var antigo = !!form.antigo && form.antigo.checked && (tipo === 'individual' || tipo === 'ns');
       var faixa = form.faixa.checked, idadeDeTroca = !faixa && trocaDeFaixa.indexOf(idade) > -1;
       var p = (d / a - 1) * 100, ciclo = null;
       tetosAns.forEach(function (c) { if (mes >= c.de && mes <= c.ate) ciclo = c; });
@@ -183,26 +197,28 @@
       if (ciclo) html += linha('Limite da ANS para planos individuais (' + nomeCiclo + ')', pct(ciclo.teto));
       if (acima) {
         var n = Math.min(12, Math.max(1, mesesEntre(mes, HOJE_MES)));
-        html += linha('Mensalidade se o aumento fosse o limite', moeda.format(limite)) + linha('Cobrado acima do limite por mês', moeda.format(d - limite));
-        if (tipo === 'individual' && !faixa) html += linha('Acima do limite desde o aumento (' + plural(n, 'mês', 'meses') + ')', moeda.format((d - limite) * n));
+        html += linha('Mensalidade se o aumento fosse o limite', moeda.format(limite)) + (antigo ? '' : linha('Cobrado acima do limite por mês', moeda.format(d - limite)));
+        if (tipo === 'individual' && !faixa && !antigo) html += linha('Acima do limite desde o aumento (' + plural(n, 'mês', 'meses') + ')', moeda.format((d - limite) * n));
       }
       var s = '', txt = '', caiu = p < -0.005;
-      if (caiu) s = (ciclo && ciclo.teto < 0 && (tipo === 'individual' || tipo === 'ns') && acima) ? selo('atencao', 'Redução menor que a fixada pela ANS para o período') : selo('ok', 'A mensalidade diminuiu: não há aumento a comparar');
+      if (caiu) s = (ciclo && ciclo.teto < 0 && !antigo && (tipo === 'individual' || tipo === 'ns') && acima) ? selo('atencao', 'Redução menor que a fixada pela ANS para o período') : selo('ok', 'A mensalidade diminuiu: não há aumento a comparar');
       else if (!ciclo) s = selo('neutro', 'Sem limite da ANS cadastrado para esse mês');
       else if (faixa) s = selo('neutro', 'Aumento com mudança de faixa de idade: segue regras próprias');
+      else if (antigo) s = selo('neutro', 'Contrato antigo: em regra, vale o que está escrito nele');
       else if (tipo === 'individual') s = acima ? selo('atencao', 'Aumento acima do limite da ANS para o período') : selo('ok', 'Aumento dentro do limite da ANS');
       else if (tipo === 'ns') s = acima ? selo('atencao', 'Acima do limite da ANS, se o plano for individual') : selo('ok', 'Dentro do limite da ANS');
       else s = ciclo.teto > 0 && p > ciclo.teto * 2 ? selo('atencao', 'Mais que o dobro do limite dos planos individuais') : selo('neutro', 'Plano coletivo: o limite da ANS não se aplica');
-      if (tipo === 'individual') txt = 'Planos contratados diretamente com a operadora: o aumento anual não pode passar do limite autorizado pela ANS para o período (maio a abril).';
-      else if (tipo === 'ns') txt = 'O limite da ANS vale para planos contratados diretamente com a operadora. Se o plano veio pela empresa ou por associação, ele serve só de referência. O tipo do plano consta do contrato e da carteirinha.';
+      if (antigo) txt = 'Contrato de até 1º de janeiro de 1999 e nunca adaptado à lei dos planos: o aumento anual segue o que está escrito nele. Se o contrato não disser qual é o índice nem como a conta é feita, o limite da ANS serve de teto. Alguns planos seguem percentual próprio, autorizado pela ANS em termo de compromisso.';
+      else if (tipo === 'individual') txt = 'Planos contratados diretamente com a operadora a partir de 1999, ou adaptados à lei dos planos: o aumento anual não pode passar do limite autorizado pela ANS para o período (maio a abril).';
+      else if (tipo === 'ns') txt = 'O limite da ANS vale para planos contratados diretamente com a operadora a partir de 1999, ou adaptados à lei dos planos. Se o plano veio pela empresa ou por associação, ele serve só de referência. O tipo do plano consta do contrato e da carteirinha.';
       else txt = 'Planos coletivos não têm limite da ANS, mas o aumento deve seguir o contrato e ser justificado pela operadora. Contratos com menos de 30 pessoas recebem um reajuste único por operadora. O limite dos planos individuais aparece só como referência.';
       if (idade >= 60) txt += ' A partir dos 60 anos, contratos assinados desde 2004 não podem ter aumento por mudança de faixa de idade: a última faixa começa aos 59 anos.';
-      else if (idadeDeTroca) txt += ' Aos ' + idade + ' anos também pode haver aumento por mudança de faixa de idade. Se o aumento veio no mês do aniversário, marque essa opção e refaça a conta.';
+      else if (idadeDeTroca) txt += ' Aos ' + idade + ' anos também pode haver aumento por mudança de faixa de idade. Se o aumento veio no mês do aniversário ou no seguinte, marque essa opção e refaça a conta.';
       else if (faixa) txt += ' Mudança de faixa de idade: nos contratos assinados desde 2004, as trocas ocorrem aos 19, 24, 29, 34, 39, 44, 49, 54 e 59 anos, a última faixa não pode custar mais que seis vezes a primeira, e o STJ exige percentuais previstos no contrato e razoáveis (Tema 952).';
       var nomes = { individual: 'contratado direto com a operadora', empresarial: 'empresarial', adesao: 'coletivo por adesão', ns: 'de tipo que não sei' };
       publicar(form, {
         rotulo: caiu ? 'Redução aplicada' : ROTULO_REAJUSTE, numero: pct(Math.abs(p) < 0.005 ? 0 : (caiu ? -p : p)), linhas: html, selo: s, nota: txt,
-        msg: 'Olá, equipe IVO. Usei a calculadora de reajuste do plano de saúde no site.\n\nPlano ' + nomes[tipo] + '. A mensalidade passou de ' + moeda.format(a) + ' para ' + moeda.format(d) + ' em ' + mesBR(mes) + ' (' + pct(p) + ').' + (idade > 0 ? ' Idade: ' + idade + ' anos.' : '') + (form.faixa.checked ? ' O aumento veio no mês do aniversário.' : '') + (ciclo ? ' Limite da ANS no período: ' + pct(ciclo.teto) + '.' : '') + '\n\nGostaria de conversar sobre o reajuste.',
+        msg: 'Olá, equipe IVO. Usei a calculadora de reajuste do plano de saúde no site.\n\nPlano ' + nomes[tipo] + '. A mensalidade passou de ' + moeda.format(a) + ' para ' + moeda.format(d) + ' em ' + mesBR(mes) + ' (' + pct(p) + ').' + (idade > 0 ? ' Idade: ' + idade + ' anos.' : '') + (form.faixa.checked ? ' O aumento veio no mês do aniversário ou no seguinte.' : '') + (antigo ? ' O contrato é de até 1º de janeiro de 1999 e não foi adaptado à lei dos planos.' : '') + (ciclo ? ' Limite da ANS no período: ' + pct(ciclo.teto) + '.' : '') + '\n\nGostaria de conversar sobre o reajuste.',
       });
     });
   }
@@ -442,15 +458,27 @@
   }
 
   // --------------------------------------------------- corte de energia --
-  var DIAS_AVISO = 15, DIAS_LIMITE_CORTE = 90; // REN ANEEL 1.000/2021, arts. 360 e 357
+  var DIAS_AVISO = 15, DIAS_LIMITE_CORTE = 90, DIAS_BAIXA_RENDA = 30; // REN ANEEL 1.000/2021, arts. 360, 357 e 358
+  // Feriados do Distrito Federal, que a norma da ANEEL também protege (ela não separa feriado nacional de local):
+  // Corpus Christi (Lei Distrital 72/1989) e Dia do Evangélico, 30 de novembro (Lei Distrital 963/1995).
+  function feriadoDF(d) {
+    var p = pascoa(d.getUTCFullYear()); p.setUTCDate(p.getUTCDate() + 60);
+    var s = d.toISOString().slice(0, 10); return s.slice(5) === '11-30' || s === p.toISOString().slice(0, 10);
+  }
+  function primeiroUtilDF(d) { var x = new Date(d); while (!util(x) || feriadoDF(x)) x.setUTCDate(x.getUTCDate() + 1); return x; }
+  // Os 15 dias são corridos; o primeiro e o último, se caírem em fim de semana ou feriado, passam para o dia útil seguinte (art. 656).
+  function fimDoAviso(dAviso) { return primeiroUtilDF(maisDias(primeiroUtilDF(maisDias(dAviso, 1)), DIAS_AVISO - 1)); }
   var semana = ['domingo', 'segunda-feira', 'terça-feira', 'quarta-feira', 'quinta-feira', 'sexta-feira', 'sábado'];
   function diaProibido(d) { // REN 1.000/2021, art. 359, e Lei 14.015/2020
     var w = d.getUTCDay();
     if (w === 5 || w === 6 || w === 0) return semana[w];
     if (feriado(d)) return 'feriado';
+    if (feriadoDF(d)) return 'feriado no Distrito Federal';
     if (feriado(maisDias(d, 1))) return 'véspera de feriado';
+    if (feriadoDF(maisDias(d, 1))) return 'véspera de feriado no Distrito Federal';
     return '';
   }
+  function primeiroDiaDeCorte(d) { var x = new Date(d); while (diaProibido(x)) x.setUTCDate(x.getUTCDate() + 1); return x; }
   function corte(form) {
     var cxAviso = form.querySelector('[data-aviso]'), cxCorte = form.querySelector('[data-cortou]');
     function sincDatas() { cxAviso.hidden = marcado(form, 'aviso') !== 'sim'; cxCorte.hidden = marcado(form, 'cortou') !== 'sim'; }
@@ -461,9 +489,13 @@
       var venc = lerData(form.venc.value), aviso = marcado(form, 'aviso'), dAviso = aviso === 'sim' ? lerData(form.dataaviso.value) : null;
       var cortou = marcado(form, 'cortou') === 'sim', dCorte = cortou ? lerData(form.datacorte.value) : null, h = hojeUTC();
       if (!validar(form, [['venc', !!venc && venc <= h], ['dataaviso', aviso !== 'sim' || !dAviso || dAviso <= h], ['datacorte', !cortou || !dCorte || (dCorte >= venc && dCorte <= h)]])) return;
-      var limite = maisDias(venc, DIAS_LIMITE_CORTE), minimo = dAviso ? maisDias(dAviso, DIAS_AVISO) : null, passou = h > limite;
+      var limite = maisDias(venc, DIAS_LIMITE_CORTE), passou = h > limite, baixa = form.baixarenda.checked, trinta = maisDias(venc, DIAS_BAIXA_RENDA);
+      var fimAviso = dAviso ? fimDoAviso(dAviso) : null, minimo = fimAviso;
+      if (baixa && (!minimo || trinta > minimo)) minimo = trinta;
+      if (minimo) minimo = primeiroDiaDeCorte(minimo);
       var html = linha('Vencimento da conta', dataCurta(venc)) + linha('Dias de atraso', String(dias(venc, h)));
-      if (minimo) html += linha('Aviso recebido em', dataCurta(dAviso)) + linha('Corte não pode ocorrer antes de', dataCurta(minimo));
+      if (dAviso) html += linha('Aviso recebido em', dataCurta(dAviso)) + linha('Último dia do prazo do aviso', dataCurta(fimAviso));
+      if (minimo && aviso !== 'nao' && minimo <= limite) html += linha('Primeiro dia em que o corte é possível', dataCurta(minimo) + ' (' + semana[minimo.getUTCDay()] + ')');
       var problemas = [], s = '';
       if (cortou) {
         if (dCorte) {
@@ -471,22 +503,24 @@
           var dp = diaProibido(dCorte);
           if (dp) problemas.push('o corte foi feito em dia proibido (' + dp + ')');
           if (dCorte > limite) problemas.push('o corte foi feito mais de 90 dias depois do vencimento');
-          if (minimo && dCorte < minimo) problemas.push('o corte foi feito menos de 15 dias depois do aviso');
+          if (fimAviso && dCorte < fimAviso) problemas.push('o corte foi feito antes de terminarem os 15 dias do aviso');
+          if (baixa && dCorte < trinta) problemas.push('a casa é de baixa renda e o corte foi feito menos de 30 dias depois do vencimento');
         }
         if (aviso === 'nao') problemas.push('não houve aviso prévio');
         s = problemas.length ? selo('atencao', 'Há sinais de corte irregular') + nota('Pelo que você informou, ' + problemas.join('; ') + '. Guarde a fatura, o aviso (se houver) e o protocolo da reclamação.' + (aviso === 'nao' ? ' Sem aviso prévio, a taxa de religação não é devida.' : '')) : selo('neutro', 'Os prazos informados foram respeitados');
       } else {
         if (passou) s = selo('ok', 'Passaram 90 dias do vencimento: o corte por essa conta não é mais permitido');
         else if (aviso === 'nao') s = selo('neutro', 'Sem aviso prévio, o corte não pode ser feito');
-        else if (minimo && h < minimo) s = selo('neutro', 'O corte ainda não pode ser feito');
+        else if (minimo && h < minimo) s = selo('neutro', 'O corte ainda não pode ser feito') + (minimo > limite ? nota('O prazo do aviso só termina depois do limite de 90 dias desta conta, quando o corte, em regra, já não é permitido.') : '');
         else s = selo('atencao', 'O corte por essa conta ainda é permitido');
         s += nota('O corte só pode ser feito das 8h às 18h e não pode começar na sexta-feira, no sábado, no domingo, em feriado ou na véspera de feriado.');
       }
+      if (!baixa && !passou && aviso !== 'nao' && (!minimo || trinta > minimo) && (cortou ? !dCorte || dCorte < trinta : h < trinta)) s += nota('Se a casa é classificada como baixa renda (tarifa social), a luz só pode ser cortada a partir de ' + dataCurta(primeiroDiaDeCorte(trinta)) + ': a norma exige também 30 dias desde o vencimento.');
       if (passou) s += nota('A dívida continua existindo e pode ser cobrada por outros meios, mas não justifica mais a suspensão do fornecimento.');
       if (form.recuperacao.checked) s += nota('Dívida de recuperação de consumo: o STJ só admite o corte quando a irregularidade foi apurada com direito de defesa do consumidor, e apenas pelo consumo dos 90 dias anteriores à constatação (Tema 699).');
       publicar(form, {
-        numero: dataLonga(limite), linhas: html, selo: s, nota: 'Resolução Normativa ANEEL 1.000/2021, arts. 357, 359 e 360, e Lei 14.015/2020. Cada conta em atraso tem o seu próprio prazo.',
-        msg: (cortou || (!passou && aviso === 'sim') ? 'URGENTE · ' : '') + 'Olá, equipe IVO. Usei a ferramenta de corte de energia no site.\n\nConta vencida em ' + dataCurta(venc) + '. Aviso de corte: ' + ({ sim: 'sim' + (dAviso ? ', em ' + dataCurta(dAviso) : ''), nao: 'não recebi', ns: 'não sei' })[aviso] + '.' + (cortou ? ' A energia foi cortada' + (dCorte ? ' em ' + dataCurta(dCorte) : '') + '.' : ' A energia ainda não foi cortada.') + (form.recuperacao.checked ? ' A dívida é de recuperação de consumo.' : '') + (problemas.length ? '\nPontos apontados pela ferramenta: ' + problemas.join('; ') + '.' : '') + '\n\nGostaria de conversar sobre o caso.',
+        numero: dataLonga(limite), linhas: html, selo: s, nota: 'Resolução Normativa ANEEL 1.000/2021, arts. 357 a 360 e 656, e Lei 14.015/2020. A contagem considera os feriados nacionais e os do Distrito Federal. Cada conta em atraso tem o seu próprio prazo.',
+        msg: (cortou || (!passou && aviso === 'sim') ? 'URGENTE · ' : '') + 'Olá, equipe IVO. Usei a ferramenta de corte de energia no site.\n\nConta vencida em ' + dataCurta(venc) + '. Aviso de corte: ' + ({ sim: 'sim' + (dAviso ? ', em ' + dataCurta(dAviso) : ''), nao: 'não recebi', ns: 'não sei' })[aviso] + '.' + (cortou ? ' A energia foi cortada' + (dCorte ? ' em ' + dataCurta(dCorte) : '') + '.' : ' A energia ainda não foi cortada.') + (baixa ? ' A casa é classificada como baixa renda.' : '') + (form.recuperacao.checked ? ' A dívida é de recuperação de consumo.' : '') + (problemas.length ? '\nPontos apontados pela ferramenta: ' + problemas.join('; ') + '.' : '') + '\n\nGostaria de conversar sobre o caso.',
       });
     });
   }
@@ -547,11 +581,13 @@
       e.preventDefault();
       var d = lerData(form.data.value), h = hojeUTC();
       if (!validar(form, [['data', !!d && d <= h]])) return;
-      var lim = somarUteis(d, 5), passou = h > lim, n = dias(lim, h);
+      // O prazo conta do primeiro dia útil depois que o dinheiro fica disponível para o credor (STJ, Tema 735). No Pix, na hora;
+      // no boleto, em regra, no dia útil seguinte ao pagamento, e boleto pago em dia sem banco conta como pago no próximo dia útil (30/12/2026).
+      var lim = somarUteis(d, 5), boleto = somarUteis(proximoDiaDeBanco(diaDeBanco(d) ? d : proximoDiaDeBanco(d)), 5), passou = h > lim, n = dias(h > boleto ? boleto : lim, h);
       publicar(form, {
-        numero: dataLonga(lim), linhas: linha('Pagamento feito em', dataCurta(d)) + linha('Prazo do credor', '5 dias úteis'),
+        numero: dataLonga(lim), linhas: linha('Pagamento feito em', dataCurta(d)) + linha('Prazo do credor', '5 dias úteis') + linha('Se você pagou por boleto', 'até ' + dataCurta(boleto)),
         selo: passou
-          ? selo('atencao', 'O prazo terminou há ' + plural(n, 'dia', 'dias')) + nota('Se o nome continua no cadastro, consulte o CPF no Serasa, no SPC e na Equifax (antiga Boa Vista) e salve a consulta com a data.')
+          ? selo('atencao', h > boleto ? 'O prazo terminou há ' + plural(n, 'dia', 'dias') : 'O prazo terminou, salvo se você pagou por boleto') + nota('Se o nome continua no cadastro, consulte o CPF no Serasa, no SPC e na Equifax (antiga Boa Vista) e salve a consulta com a data.')
           : selo('ok', 'Ainda dentro do prazo'),
         msg: 'Olá, equipe IVO. Usei a ferramenta de prazo da baixa no site.\n\nPaguei a dívida em ' + dataCurta(d) + '. O prazo de 5 dias úteis (Súmula 548 do STJ) ' + (passou ? 'terminou' : 'termina') + ' em ' + dataCurta(lim) + '.' + (passou ? ' Meu nome continua negativado.' : '') + '\n\nGostaria de conversar sobre o caso.',
       });
@@ -952,11 +988,12 @@
       e.preventDefault();
       var S = num(form.salario.value), H = num(form.horas.value), M = Math.round(num(form.meses.value)), j = marcado(form, 'jornada');
       if (!validar(form, [['salario', S > 0], ['horas', H > 0 && H <= 60], ['meses', M > 0 && M <= 600]])) return;
-      var div = j === '40' ? 200 : 220, hora = S / div, he = hora * 1.5, porMes = H * 30 / 7, mes = he * porMes, Mc = Math.min(M, 60);
+      var div = j === '40' ? 200 : j === '42' ? 210 : 220, hora = S / div, he = hora * 1.5, porMes = H * 30 / 7, mes = he * porMes, Mc = Math.min(M, 60);
       var html = linha('Hora normal (salário dividido por ' + div + ')', moeda.format(hora)) + linha('Hora extra com 50%', moeda.format(he)) +
         linha('Horas extras por mês, em média', porMes.toLocaleString('pt-BR', { maximumFractionDigits: 1 })) + linha('Referência em ' + plural(Mc, 'mês', 'meses'), moeda.format(mes * Mc));
       var s = selo('neutro', 'Referência com o adicional mínimo de 50%');
-      if (j === 'ns') s += nota('Como a jornada não foi informada, a conta usa a de 44 horas semanais (divisor 220), a mais comum. Na jornada de 40 horas, a hora vale mais.');
+      if (j === 'ns') s += nota('Como a jornada não foi informada, a conta usa a de 44 horas semanais (divisor 220), a mais comum até 15/12/2026. Com 42 ou 40 horas, a hora vale mais.');
+      if (j === '44' || j === 'ns') s += nota('Desde 16/12/2026, a semana normal é de até 42 horas, sem redução do salário (Emenda Constitucional 141/2026). Para as horas extras feitas depois dessa data, refaça a conta com 42 horas.');
       if (M > 60) s += nota('Só é possível cobrar os últimos cinco anos (Constituição, art. 7º, XXIX): a referência considera 60 meses.');
       publicar(form, {
         numero: moeda.format(mes), linhas: html, selo: s,

@@ -1,9 +1,11 @@
 /* IVO Advocacia · comportamento do site
-   Nada se move sozinho. Este arquivo cuida do topo, do menu do celular, do
-   sumário dos artigos e da origem das campanhas (para a mensagem do WhatsApp
-   dizer de qual anúncio a pessoa veio). */
+   Este arquivo cuida do topo, do menu do celular, das fotos que abrem e trocam,
+   do sumário dos artigos e da origem das campanhas (para a mensagem do WhatsApp
+   dizer de qual anúncio a pessoa veio). Sozinha, só a foto do escritório troca,
+   a cada 30 segundos; o resto do movimento responde a quem está na página. */
 (function () {
   'use strict';
+  var VERSAO = (document.currentScript && document.currentScript.src.split('?')[1]) || '';
 
   // ------------------------------------------------- origem da campanha --
   // Anúncios devem levar ?utm_source=...&utm_campaign=... e, para distinguir um anúncio
@@ -126,13 +128,19 @@
       barra.className = 'cookies'; barra.setAttribute('data-tema', 'claro'); barra.setAttribute('role', 'region'); barra.setAttribute('aria-label', 'Cookies');
       barra.innerHTML = '<p>Usamos cookies para medir quais anúncios e páginas são úteis. <a href="/privacidade/">Privacidade</a></p><div class="acoes"><button class="botao" type="button" data-c="sim">Aceitar</button><button class="botao" type="button" data-c="nao">Recusar</button></div>';
       document.body.appendChild(barra);
+      // No celular o aviso ocupa a largura toda: o botão do WhatsApp sobe a altura dele, em vez de ficar atrás (30/12/2026).
+      var subir = function () {
+        var r = barra.getBoundingClientRect();
+        document.documentElement.style.setProperty('--aviso', barra.isConnected && r.right > window.innerWidth - 90 ? Math.ceil(r.height) + 'px' : '0px');
+      };
+      subir(); window.addEventListener('resize', subir);
       ESPERA = [];
       barra.addEventListener('click', function (e) {
         var b = e.target.closest('[data-c]'); if (!b) return;
         try { localStorage.setItem('ivo-cookies', b.getAttribute('data-c') === 'sim' ? 'sim-2' : 'nao'); } catch (x) {}
         var guardados = ESPERA || []; ESPERA = null;
         if (b.getAttribute('data-c') === 'sim') { carregarMedicao(); guardados.forEach(function (x) { enviar(x[0], x[1]); }); }
-        barra.remove();
+        barra.remove(); window.removeEventListener('resize', subir); subir();
       });
     }
   }
@@ -152,9 +160,9 @@
 
   // Links fixos de WhatsApp: acrescenta a origem e registra o clique.
   var tituloArtigo = location.pathname.indexOf('/artigos/') === 0 && document.querySelector('.artigo-capa h1');
-  // Página com mensagem própria (ferramenta ou área, no cartão da lateral): os botões do topo, do menu e o flutuante levam essa
+  // Página com mensagem própria (ferramenta, área ou atendimento, no cartão da lateral): os botões do topo, do menu e o flutuante levam essa
   // mensagem, e não a geral (22/12/2026). O nome do botão na medição não muda.
-  var propria = document.querySelector('aside a[data-wa^="ferramenta-"], aside a[data-wa^="area-"]'), textoProprio = '';
+  var propria = document.querySelector('aside a[data-wa^="ferramenta-"], aside a[data-wa^="area-"], aside a[data-wa^="atendimento-"]'), textoProprio = '';
   try { if (propria) textoProprio = new URL(propria.href).searchParams.get('text') || ''; } catch (e) {}
   // O navegador troca espaço por "+" ao remontar o endereço; com %20, a mensagem chega igual em qualquer celular (22/12/2026).
   function semMais(u) { return u.toString().replace(/\+/g, '%20'); }
@@ -176,9 +184,67 @@
   });
 
   // ------------------------------------------------------------------ topo --
-  var topo = document.querySelector('[data-topo]');
-  function topoScroll() { topo.classList.toggle('is-solido', window.scrollY > 24); }
+  var topo = document.querySelector('[data-topo]'), topoSolido = false;
+  function topoScroll() { var s = window.scrollY > 24; if (s !== topoSolido) { topoSolido = s; topo.classList.toggle('is-solido', s); } }
 
+  // -------------------------------------------------------------- movimento --
+  // As regras estão em css/site.css, bloco "Movimento". Daqui saem só duas coisas: avisar que a foto chegou à tela e abrir uma
+  // foto por cima da outra. Com "reduzir movimento" ligado no aparelho, nada disso acontece e tudo já está no lugar.
+  var PARADO = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  var CURVA = 'cubic-bezier(.22, .7, .2, 1)';
+  var DE = { direita: 'inset(0 0 0 100%)', esquerda: 'inset(0 100% 0 0)' };
+  // Chama f quando a foto está carregada e pronta para desenhar (ou depois de 1,5 s, para nunca ficar um vazio na página).
+  function pronta(img, f) {
+    var feito = false;
+    function ja() { if (!feito) { feito = true; f(); } }
+    if (!img) { ja(); return; }
+    img.loading = 'eager';
+    setTimeout(ja, 1500);
+    if (img.decode) img.decode().then(ja, ja);
+    else if (img.complete) ja();
+    else { img.addEventListener('load', ja); img.addEventListener('error', ja); }
+  }
+  // Fotos empilhadas no mesmo lugar: a nova abre por cima e as de baixo só saem quando ela termina, para não aparecer vazio
+  // no meio da troca. Se a pessoa mudar de ideia antes, vale a última escolha.
+  function pilha(fotos) {
+    var atual = 0, vez = 0, alto = 1;
+    Array.prototype.forEach.call(fotos, function (f, k) { f.classList.toggle('ativa', k === 0); });
+    return function (n, lado, tempo) {
+      var minha = ++vez, nova = fotos[n];
+      if (n === atual || !nova) return;
+      pronta(nova.querySelector('img'), function () {
+        if (minha !== vez) return;
+        fotos[atual].classList.remove('ativa'); fotos[atual].classList.add('saindo');
+        nova.classList.remove('saindo'); nova.classList.add('ativa'); nova.style.zIndex = ++alto;
+        atual = n;
+        function limpa() { if (atual === n) Array.prototype.forEach.call(fotos, function (f) { f.classList.remove('saindo'); }); }
+        if (PARADO || !lado || !nova.animate) { limpa(); return; }
+        nova.animate([{ clipPath: DE[lado] }, { clipPath: 'inset(0 0 0 0)' }], { duration: tempo, easing: CURVA }).onfinish = limpa;
+        // Por dentro, a imagem vem um pouco do mesmo lado.
+        nova.querySelector('img').animate([{ translate: lado === 'direita' ? '7% 0' : '-7% 0' }, { translate: '0 0' }], { duration: tempo, easing: CURVA });
+      });
+    };
+  }
+  // Fotos que abrem quando a pessoa chega nelas. Só entram as que ainda estão abaixo da tela quando a página carrega:
+  // foto que a pessoa já está vendo nunca some para reaparecer.
+  if (!PARADO && 'IntersectionObserver' in window) {
+    var fotoDe = function (el) { return el.querySelector('.ativa img') || el.querySelector('img'); };
+    // Uma tela antes: manda carregar. Na tela: abre.
+    var perto = new IntersectionObserver(function (en) {
+      en.forEach(function (x) { if (x.isIntersecting) { perto.unobserve(x.target); fotoDe(x.target).loading = 'eager'; } });
+    }, { rootMargin: '0px 0px 100% 0px' });
+    var chegou = new IntersectionObserver(function (en) {
+      en.forEach(function (x) {
+        if (!x.isIntersecting) return;
+        var el = x.target; chegou.unobserve(el);
+        pronta(fotoDe(el), function () { el.classList.remove('espera'); el.classList.add('abre'); });
+      });
+    }, { rootMargin: '0px 0px -10% 0px' });
+    document.querySelectorAll('.n-foto, .n-troca, .moldura, .area-linha__foto, .pessoa__retrato').forEach(function (el) {
+      if (el.getBoundingClientRect().top < window.innerHeight) return;
+      el.classList.add('espera'); perto.observe(el); chegou.observe(el);
+    });
+  }
   // ------------------------------------------------------------------ menu --
   var botaoMenu = document.querySelector('.topo__menu');
   var menu = document.getElementById('menu-movel');
@@ -199,6 +265,14 @@
   }
 
   // ------------------------------------------------------ sumário do artigo --
+  // Índice do artigo: aberto quando fica ao lado do texto (computador), fechado quando vem antes dele (celular).
+  var caixaSumario = document.querySelector('.sumario details');
+  if (caixaSumario && window.matchMedia) {
+    var aoLado = window.matchMedia('(min-width: 1081px)');
+    var ajusta = function () { caixaSumario.open = aoLado.matches; };
+    ajusta();
+    if (aoLado.addEventListener) aoLado.addEventListener('change', ajusta);
+  }
   var sumario = document.querySelectorAll('.sumario a');
   if (sumario.length && 'IntersectionObserver' in window) {
     var porId = {};
@@ -225,8 +299,8 @@
   Array.prototype.forEach.call(document.querySelectorAll('[data-troca]'), function (fig) {
     var fotos = fig.querySelectorAll('picture');
     if (fotos.length < 2) return;
-    var i = 0, timer = null;
-    var rodando = !(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    var i = 0, timer = null, mostrar = pilha(fotos);
+    var rodando = !PARADO;
     var barra = document.createElement('div');
     barra.className = 'n-troca__barra';
     barra.innerHTML = '<button type="button" class="n-troca__btn" data-t="ant" aria-label="Foto anterior">' + ICO.ant + '</button>' +
@@ -235,9 +309,10 @@
       '<button type="button" class="n-troca__btn" data-t="pausa"></button>';
     fig.appendChild(barra);
     var conta = barra.querySelector('.n-troca__conta'), pausa = barra.querySelector('[data-t="pausa"]');
-    function mostra(n) {
+    function mostra(n) { // a foto nova vem do lado para onde a pessoa passou
+      var lado = n > i ? 'direita' : 'esquerda';
       i = (n + fotos.length) % fotos.length;
-      Array.prototype.forEach.call(fotos, function (p, k) { p.classList.toggle('ativa', k === i); });
+      mostrar(i, lado, 1000);
       conta.textContent = (i + 1) + ' / ' + fotos.length;
     }
     function agenda() {
@@ -268,4 +343,11 @@
 
   window.addEventListener('scroll', topoScroll, { passive: true });
   topoScroll();
+
+  // Assistentes de IA que navegam pelo site (30/12/2026): as ferramentas só carregam onde há quem use (js/agentes.js).
+  if (document.modelContext || navigator.modelContext) {
+    var ag = document.createElement('script');
+    ag.src = '/js/agentes.js' + (VERSAO ? '?' + VERSAO : '');
+    document.head.appendChild(ag);
+  }
 })();

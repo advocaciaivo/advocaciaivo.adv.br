@@ -1,0 +1,1126 @@
+# IVO Advocacia e Consultoria Jurídica: respostas dos artigos
+
+> Escritório de advocacia em Brasília (DF). Resumo de cada artigo publicado em https://advocaciaivo.adv.br/artigos/, com a resposta, as perguntas mais comuns e as fontes oficiais. Atualizado em 30 de dezembro de 2026. Ao citar, use o endereço do artigo.
+
+Conteúdo informativo. Cada situação depende dos documentos e precisa ser avaliada por um advogado.
+
+## Direito Bancário
+
+### Advogado para golpe do Pix e fraude bancária em Brasília
+Endereço: https://advocaciaivo.adv.br/atuacao/direito-bancario/golpe-do-pix-e-fraude-bancaria/
+Área: Direito Bancário · Atualizado em 30 de dezembro de 2026
+
+O dinheiro saiu por Pix, no cartão ou em um empréstimo, e o banco respondeu que foi com a sua senha. Atuamos para clientes de bancos e contas digitais, em golpes como a ligação da falsa central e em operações que o cliente não fez.
+
+**Como o caso anda no Distrito Federal**
+1. Contestação com protocolo: Compra no cartão: conteste assim que notar. No Pix, o pedido não depende de boletim de ocorrência. Guarde telas e protocolos.
+2. Ocorrência na Polícia Civil: Quem mora no Distrito Federal registra pela internet, na Delegacia Eletrônica, opção Fraudes. Informe agências, contas, bancos, chaves Pix e valores: sem isso, a ocorrência pode ser cancelada.
+3. Ouvidoria e Banco Central: A Ouvidoria do banco tem, em regra, dez dias úteis para responder. Reclamar no Banco Central exige conta gov.br prata ou ouro, com verificação em duas etapas. Anexe as provas ao registrar: depois não dá para juntar. Ele não resolve casos individuais: a resposta é do banco.
+4. Vara cível ou Justiça Federal: O cliente pode processar o banco no lugar onde mora. No TJDFT, Gama, Ceilândia, Sobradinho e Planaltina, por exemplo, têm fórum próprio. Banco que seja empresa pública federal é processado na Justiça Federal.
+5. Prova e sentença: Cabe ao banco provar que não falhou (Código de Defesa do Consumidor, art. 14, § 3º). Você leva os indícios, como extratos anteriores com o seu padrão.
+
+**O banco negou a devolução. Ainda posso ir à Justiça?**
+Pode. O pedido pelo aplicativo depende de saldo nas contas por onde o dinheiro passou; a ação discute se o banco falhou.
+
+**Dá para processar o dono da conta que recebeu o dinheiro? E o banco dele?**
+O dono, sim: em um caso, só ele foi condenado (2ª Turma Cível, Acórdão 2114326, de 2026). O banco, depende. Para a 3ª Turma do STJ, paga se abriu a conta com documento falso ou não agiu diante de movimentação suspeita; não paga se prova que tomou esses cuidados (REsp 2.222.137, de 2025, pedido negado).
+
+**Fizeram um empréstimo em meu nome. Posso parar de pagar?**
+Parar por conta própria é arriscado, porque o banco pode continuar cobrando. Na ação, dá para pedir que o juiz suspenda as parcelas antes da sentença, conforme as provas da fraude e o risco da espera.
+
+**Meu pai é idoso e caiu no golpe. A idade pesa?**
+Pode pesar, mas não basta. A 2ª Turma Cível disse que a idade reforça o dever de proteção do banco, em transferências fora do padrão (Acórdão 2185346, de 2026). Negou, porém, o pedido de outra pessoa idosa, que fez um único Pix no próprio celular (Acórdão 2055818, de 2025).
+
+**O que devo contar na primeira mensagem?**
+Pelo WhatsApp, diga o dia e a hora do golpe, se foi Pix, cartão ou empréstimo, e a resposta do banco. Não envie senhas nem códigos. A conversa pode ser na sede ou por vídeo.
+
+Fontes oficiais: [STJ, Súmula 479](https://www.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Verbetes/VerbetesSTJ.pdf); [Código de Defesa do Consumidor, arts. 14, 27 e 101](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm); [Banco Central, guia do MED](https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Guia_MED.pdf); [Banco Central, manual de disputas do Pix](https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Regulamento_Pix/XI_Manual_de_resolucao_de_disputa.pdf); [Código de Processo Civil, arts. 300 e 429](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm)
+
+### Caí no golpe do Pix: o banco devolve? Quando ele responde e quando não responde
+Endereço: https://advocaciaivo.adv.br/artigos/golpe-do-pix-o-banco-devolve/
+Área: Direito Bancário · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+O banco pode devolver Pix de golpe dos últimos 80 dias, pelo MED (Mecanismo Especial de Devolução), se restar saldo nas contas que receberam o dinheiro: conteste já no aplicativo. Na Justiça, há decisões nos dois sentidos. O banco foi condenado por aprovar operações fora do perfil do cliente ou abrir a conta do golpista sem conferir a identidade. Quem fez o Pix com a própria senha, sem falha do banco provada, já perdeu.
+
+- Faça agora: conteste o Pix no aplicativo do banco e guarde o protocolo.
+- O MED vale mesmo para Pix autorizado com a sua senha, se houver suspeita bem fundada de fraude, e só devolve o saldo que restar nas contas por onde o dinheiro passou.
+- Na Justiça, a regra geral do Superior Tribunal de Justiça (STJ), na Súmula 479 e no Tema 466, é que o banco responde por fraude de terceiros ligada à sua atividade, mas ele pode se defender provando que a culpa foi só do cliente ou do golpista.
+- As turmas (grupos de julgadores) do STJ divergem quando a própria vítima, enganada, faz o Pix ou entrega a senha, como na falsa central.
+- No golpe do falso advogado, o Tribunal de Justiça do Distrito Federal (TJDFT) tem negado o pedido quando a própria vítima fez e confirmou o Pix, sem falha do banco provada.
+
+**Preciso de boletim de ocorrência para pedir a devolução pelo MED?**
+Não para abrir o pedido, pelo guia do Banco Central. Depois, o banco pode pedir documentos, e o boletim ajuda como prova.
+
+**Dá para cancelar um Pix que já foi feito?**
+Só antes de ele ser concluído: na tela de confirmação ou enquanto o banco segura o pagamento para analisar suspeita de fraude. Depois, o caminho no golpe é pedir a devolução pelo MED.
+
+**O Banco Central obriga o banco a devolver?**
+Não no caso individual: ele recebe a reclamação, mas avisa que quem responde é o próprio banco.
+
+**O limite noturno do Pix vale em caso de golpe?**
+Vale, com golpe ou sem, no Pix entre pessoas físicas: no período noturno, em geral das 20h às 6h, o limite é de mil reais, salvo pedido expresso do cliente (Instrução Normativa BCB 512/2024). Em aparelho não cadastrado, são 200 reais por transação e mil reais por dia, salvo operação confirmada em outro aparelho já cadastrado, quando o banco oferece essa opção (Instrução Normativa BCB 491/2024).
+
+**Contas digitais seguem as mesmas regras dos bancos no golpe?**
+Sim, segundo a 3ª Turma do STJ: as mesmas regras valem para elas, que também devem processar as transações com segurança (REsp 2.269.747).
+
+Fontes oficiais: [Súmula 479 e Tema 466 do Superior Tribunal de Justiça](https://www.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Verbetes/VerbetesSTJ.pdf); [Código de Defesa do Consumidor, art. 14, § 3º](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm); [Regulamento do Pix (Resolução BCB 1/2020), art. 41-B](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=1); [Guia do MED do Banco Central, seções 4.2.4 e 4.2.5](https://www.bcb.gov.br/content/estabilidadefinanceira/pix/Guia_MED.pdf)
+
+### Empréstimo feito por golpista no meu nome: quem paga e como contestar a dívida
+Endereço: https://advocaciaivo.adv.br/artigos/emprestimo-feito-no-golpe-quem-paga/
+Área: Direito Bancário · Atualizado em 25 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+O empréstimo feito por golpista pode ser contestado. Se o golpe foi na conta da vítima, o banco pode ter de arcar com o prejuízo quando a segurança dele falhou, mas o Superior Tribunal de Justiça (STJ) tem decisões a favor e contra o cliente. Se a pessoa nega o contrato, cabe ao banco provar na Justiça que ele é autêntico, mas só dizer que não reconhece pode não bastar.
+
+- Avise o banco por escrito e guarde o protocolo.
+- Se você nega o contrato, aponte o que não bate: foto, aparelho, endereço.
+- Conteste o Pix do golpe em até 80 dias da transação, sem certeza de devolução.
+- Não use o dinheiro que caiu na conta: ele pode ter de ser devolvido.
+
+**Como saber se tem empréstimo no meu nome pelo CPF?**
+Pelo Registrato, do Banco Central, com conta gov.br prata ou ouro e verificação em duas etapas. O relatório não é atualizado no mesmo dia: se nada aparecer logo após o golpe, consulte de novo em outro dia.
+
+**O banco diz que tem minha selfie. Isso prova que fiz o empréstimo?**
+Sozinha, nem sempre. Em 2026, duas turmas do TJDFT acharam selfie e documentos insuficientes sem outras provas seguras de quem contratou (acórdãos 2126266 e 2186736). No mesmo ano, a 3ª Turma do STJ validou empréstimo com selfie, documentos, outros mecanismos de segurança e depósito na conta da pessoa, sem indício de fraude (REsp 2.197.156).
+
+**O banco tem de devolver em dobro o que descontou?**
+Depende. A lei manda devolver em dobro o que foi pago em cobrança indevida, salvo engano justificável. O STJ não exige prova de má-fé: basta a cobrança contrariar a boa-fé objetiva, o dever de lealdade (Tema 929, ainda não definitivo em dezembro de 2026). No TJDFT, em 2026, a 2ª Turma Cível mandou devolver em dobro (acórdão 2092527) e a 1ª, só o valor simples, porque o titular usou o dinheiro (acórdão 2155944).
+
+**Negativaram meu nome por esse empréstimo. Cabe dano moral?**
+Negativação indevida gera dano moral por si só, segundo a 3ª Turma do STJ (REsp 2.269.747, de 2026). Sem ela, varia: em 2026, o TJDFT reconheceu o dano por descontos na aposentadoria (acórdão 2092527) e o negou por falta de situação grave (acórdão 2155944).
+
+**Fizeram empréstimo no meu nome. Posso processar o banco?**
+Pode, inclusive na cidade onde mora (CDC, art. 101, I). Dá para pedir a anulação do contrato, a devolução dos descontos e, conforme o caso, dano moral. Quem comprovar falta de recursos tem direito à Defensoria Pública.
+
+Fontes oficiais: [Súmula 479 do STJ](https://www.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Verbetes/VerbetesSTJ.pdf); [Tema 1.061 do STJ](https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&cod_tema_inicial=1061&cod_tema_final=1061); [Código de Defesa do Consumidor, art. 14, § 3º, II](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm)
+
+### Compras no cartão que não fiz: o que fazer agora e quando o banco responde pela fraude
+Endereço: https://advocaciaivo.adv.br/artigos/compras-no-cartao-que-nao-fiz/
+Área: Direito Bancário · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+Se apareceu no seu cartão uma compra que você não fez, bloqueie o cartão, avise o banco na hora e conteste a compra; o Banco Central também recomenda registrar boletim de ocorrência. Em regra, o banco responde por fraude de terceiros ligada a falha do serviço dele. Mas, em compra presencial com cartão e senha, dentro do perfil do cliente, o Tribunal de Justiça do Distrito Federal (TJDFT) já exigiu do consumidor prova dessa falha.
+
+- Bloqueie o cartão, conteste cada compra pelos canais oficiais do banco e guarde o protocolo.
+- O boletim de ocorrência corre em paralelo: não espere por ele para contestar.
+- No cartão de crédito, conteste pelo menos 10 dias antes do vencimento: a lei proíbe cobrar esse valor até a solução.
+- Banco não pede senha, código nem operação no aplicativo para barrar compra: isso é sinal de golpe.
+- Nas decisões, compras fora do perfil do cliente pesaram contra o banco; compra presencial com cartão e senha, dentro do perfil, pesou contra o consumidor.
+
+**Compra não reconhecida no cartão de crédito exige boletim de ocorrência?**
+Não para contestar. O Banco Central recomenda registrar o boletim em paralelo, sem esperar por ele.
+
+**A cobrança sai da fatura enquanto o banco analisa?**
+Depende da data. No cartão de crédito, se você contestou pelo menos 10 dias antes do vencimento, o banco não pode cobrar o valor até resolver o caso nem repeti-lo na fatura seguinte; você pode descontá-lo e pagar o resto (CDC, art. 54-G, I). Com menos tempo, conteste assim mesmo.
+
+**Fizeram uma compra no meu cartão de crédito pela internet. Muda algo?**
+O caminho é o mesmo. Nas decisões citadas, pesou se a compra fugia do perfil do cliente e se o banco provou a autenticação.
+
+**Vale para cartão de banco digital?**
+Vale, segundo a 3ª Turma do STJ: as contas digitais também devem processar as transações com segurança.
+
+**Passaram meu cartão de débito e não fui eu. O que muda?**
+Os passos são os mesmos: bloquear, contestar e registrar boletim. Mas o dinheiro já saiu da conta, e a regra dos 10 dias é do cartão de crédito: guarde o extrato e peça a devolução ao contestar.
+
+Fontes oficiais: [Súmula 479 do STJ](https://www.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Verbetes/VerbetesSTJ.pdf); [Código de Defesa do Consumidor, art. 14, § 3º](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm); [Resolução CMN 4.949/2021, art. 4º](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20CMN&numero=4949)
+
+### Golpe do Pix: o que fazer nas primeiras horas para pedir a devolução pelo MED
+Endereço: https://advocaciaivo.adv.br/artigos/golpe-do-pix-primeiras-horas-med/
+Área: Direito Bancário · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+No golpe do Pix, conteste logo na área Pix do aplicativo do banco de onde o dinheiro saiu: o pedido de devolução só vale para Pix de até 80 dias. Ele se chama MED (Mecanismo Especial de Devolução), vale mesmo para Pix feito com a própria senha e só devolve se houver saldo nas contas que receberam o dinheiro.
+
+- Pix ainda em análise ou agendado: procure a opção de cancelar na tela da transação.
+- Pix concluído: conteste na área Pix do aplicativo, em até 80 dias do Pix, e anote o protocolo.
+- O banco não pode exigir boletim de ocorrência para abrir o pedido.
+- A devolução depende de saldo na conta de quem recebeu ou nas contas para onde o dinheiro foi repassado.
+- Banco negou ou não respondeu: Ouvidoria e, depois, reclamação no Banco Central (disputa do Pix) em até 45 dias corridos do fato. A reclamação feita antes no banco interrompe esse prazo até a resposta formal dele, mas registre logo.
+- Na Justiça, quando a própria vítima fez o Pix, há decisões nos dois sentidos.
+
+**Quanto tempo demora para cair a devolução do Pix?**
+Pelo guia do Banco Central, depois da análise (até 7 dias) e do pedido de devolução (até 3 dias), cada banco de destino tem 6 horas para devolver, com os pedidos em sequência. Com 4 bancos, o guia fala em até 24 horas nessa etapa.
+
+**Quanto tempo demora para estornar um Pix de golpe?**
+As regras só preveem cancelar o Pix antes de ele ser concluído. Depois, vale o MED: até 7 dias de análise, mais até 3 dias para pedir a devolução e 6 horas por banco de destino. Já os 80 dias são o limite para fazer o pedido.
+
+**O Banco Central devolve o dinheiro do golpe?**
+Não. Ele recebe reclamações, mas avisa que não resolve casos individuais: quem responde é o próprio banco.
+
+**Qual o prazo para entrar na Justiça contra o banco?**
+Pelo Código de Defesa do Consumidor, 5 anos, contados de quando a pessoa soube do dano e de quem o causou (art. 27). Não se confunde com os prazos do MED nem da disputa do Pix.
+
+**Quem mora no DF precisa processar o banco na cidade da sede dele?**
+Não. Pelo Código de Defesa do Consumidor, a ação de reparação pode ser proposta, se o consumidor preferir, na cidade onde ele mora (art. 101, I).
+
+Fontes oficiais: [Regulamento do Pix (Resolução BCB 1/2020), art. 41-B](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=1); [Súmula 479 e Tema 466 do Superior Tribunal de Justiça](https://www.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Verbetes/VerbetesSTJ.pdf); [Código de Defesa do Consumidor, art. 14, § 3º, II](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm)
+
+### Golpe da falsa central: quando o banco tem que devolver o dinheiro
+Endereço: https://advocaciaivo.adv.br/artigos/golpe-da-falsa-central-banco-tem-que-devolver-dinheiro/
+Área: Direito Bancário · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+No golpe da falsa central de atendimento, o banco pode ter de devolver o dinheiro se falhou na segurança, como ao aprovar operações fora do seu perfil; há decisões nos dois sentidos. Caiu agora? Desligue, avise o banco pelo número do verso do cartão e, se fez Pix, conteste já no aplicativo: vale para Pix de até 80 dias e depende de saldo nas contas de destino.
+
+- O golpe: alguém se passa pela central do banco e pede senha, código ou Pix para uma "conta segura". Banco nunca pede isso.
+- O banco responde por fraude ligada a falha dele, salvo se provar culpa exclusiva do cliente ou de terceiro.
+- No Superior Tribunal de Justiça (STJ), as Turmas (grupos de julgadores) se dividem: a 3ª tem condenado o banco que aprova operações fora do perfil do cliente, mas já negou o pedido quando não viu falha dele; a 4ª tem tratado a falsa central como fato externo, que afasta a responsabilidade do banco.
+- O prazo para pedir a reparação na Justiça é de 5 anos, contados de quando a pessoa soube do dano e de quem o causou.
+
+**Como denunciar um golpe de Pix?**
+Registre boletim de ocorrência e conteste o Pix no aplicativo do seu banco.
+
+**O Banco Central manda o banco devolver?**
+Não no caso individual: ele avisa que quem responde é o próprio banco, em até 10 dias úteis depois da reclamação.
+
+**Como pedir a devolução do Pix pelo MED?**
+Peça ao seu próprio banco, na área Pix do aplicativo ou nos canais de atendimento, em até 80 dias do Pix.
+
+**O banco pode exigir boletim de ocorrência para abrir o MED?**
+Não para abrir o pedido: o guia do Banco Central proíbe pedir documentos nesse momento. Depois, o banco pode pedir documentos, por isso convém ter o boletim.
+
+**Fizeram empréstimo em meu nome no golpe. O que fazer?**
+Peça à instituição que aparece no Registrato a exclusão do registro da dívida que você não reconhece e, se não resolver, à Ouvidoria dela e ao Banco Central. Peça também a cópia do contrato, que as regras do Conselho Monetário Nacional mandam entregar sem demora.
+
+Fontes oficiais: [Súmula 479 do STJ](https://www.stj.jus.br/docs_internet/jurisprudencia/tematica/download/SU/Verbetes/VerbetesSTJ.pdf); [Código de Defesa do Consumidor, art. 14, § 3º](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm); [Regulamento do Pix (Resolução BCB 1/2020), art. 41-B](https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?tipo=Resolu%C3%A7%C3%A3o%20BCB&numero=1)
+
+### Desconto de empréstimo consignado que eu não fiz: o que fazer
+Endereço: https://advocaciaivo.adv.br/artigos/emprestimo-consignado-que-nao-fiz/
+Área: Direito Bancário · Atualizado em 1 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+Diante de um desconto não reconhecido no contracheque ou no benefício do INSS, o primeiro passo é identificar a origem do contrato e reunir as provas.
+
+**Posso pedir a suspensão dos descontos antes do fim do processo?**
+Em alguns casos, sim. O juiz pode determinar a suspensão por meio de tutela de urgência quando há elementos que indiquem a irregularidade e risco de dano. Depende das provas apresentadas.
+
+**O banco depositou um valor na minha conta. Preciso devolver?**
+Esse valor costuma ser tratado no processo, inclusive para eventual compensação. O mais seguro é não usá-lo e manter o registro do depósito.
+
+**Fazer boletim de ocorrência é obrigatório?**
+Não é obrigatório, mas é recomendável quando há suspeita de fraude, porque registra a data em que você tomou conhecimento e a sua versão dos fatos.
+
+Fontes oficiais: [Registrato](https://www.bcb.gov.br/meubc/registrato); [Tema 1.061](https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1061&cod_tema_final=1061); [Código de Defesa do Consumidor](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm); [Tema 929](https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=929&cod_tema_final=929)
+
+## Direito Imobiliário
+
+### Advogado para atraso na entrega de imóvel em Brasília
+Endereço: https://advocaciaivo.adv.br/atuacao/direito-imobiliario/atraso-na-entrega-do-imovel/
+Área: Direito Imobiliário · Atualizado em 30 de dezembro de 2026
+
+A data do contrato passou, as chaves não vieram e o aluguel continua. Atuamos da leitura do contrato à ação na Justiça, para quem quer ficar com o imóvel na planta ou desfazer a compra. Para começar, conte pelo WhatsApp a data prometida.
+
+**Como o caso anda no Distrito Federal**
+1. O relato e as quatro datas: Pelo WhatsApp, conte a data prometida, se já há habite-se e se você quer ficar com o imóvel ou desfazer a compra. Com o contrato, anotamos quatro datas: prevista, fim da tolerância, habite-se e chaves. A conversa pode ser na sede ou por vídeo.
+2. Notificação à construtora: É o pedido formal de entrega, distrato ou devolução; guarde a prova dele. O Procon-DF recebe a reclamação pela internet e dá 20 dias para a empresa se manifestar, mas não pode obrigá-la a resolver.
+3. Ação na vara cível: O consumidor escolhe entre o lugar onde mora, o da empresa e o indicado no contrato. No DF, o endereço define o fórum: para Vicente Pires e Arniqueira, é o de Águas Claras. Com banco que é empresa pública federal entre os réus, a causa vai para a Justiça Federal.
+4. Conciliação e processo eletrônico: A ação é eletrônica. Em regra, o juiz marca audiência de conciliação no começo (Código de Processo Civil, art. 334), no TJDFT de preferência por vídeo.
+5. Sentença e apelação: O recurso vai para uma das turmas cíveis. Como elas divergem sobre prazo extra e condomínio, a ação trata dos dois lados desde o começo.
+
+**Até quando posso entrar com a ação pelo atraso?**
+Em regra, até dez anos depois do descumprimento do contrato (Código Civil, arts. 189 e 205; 7ª Turma Cível, Acórdão 1367039, de 2021).
+
+**O aluguel que paguei durante o atraso volta?**
+Pode entrar na indenização, que tem duas formas de cálculo. A da lei parte do que você pagou à construtora, e a 8ª Turma Cível não deixou somar a ela aluguel estimado (Acórdão 2181937, de 2026). A 3ª Turma do STJ, com a tese do Minha Casa, Minha Vida, usou o aluguel de um imóvel parecido, mesmo sem recibos (REsp 2.212.015, de 2026).
+
+**Já recebi as chaves. Ainda dá para cobrar o atraso?**
+Dá, dentro do prazo. Para quem ficou com o imóvel e estava em dia, a indenização da lei é devida na entrega. Antes de assinar o termo das chaves, confira a data, que em regra encerra essa conta, e veja se ele fala em quitação.
+
+**Devo juros de obra. A construtora pode reter as chaves?**
+Depende do que falta pagar. A Lei 4.591/1964 permite reter o imóvel de quem não está em dia (art. 52). A 7ª Turma Cível mandou entregar as chaves a quem só devia esses juros (Acórdão 2090023, de 2026); a 3ª aceitou a recusa quando faltava também parte do preço (Acórdão 1973324, de 2025).
+
+**O atraso dá direito a dano moral?**
+Não é automático: pesa o que a espera causou. Em 2026, a 3ª Turma Cível manteve a indenização pela espera frustrada da moradia (Acórdão 2194215), e a 5ª exigiu prova além do atraso (Acórdão 2152188).
+
+Fontes oficiais: [Lei 4.591/1964, arts. 35-A, 43-A, 52 e 67-A](https://www.planalto.gov.br/ccivil_03/leis/l4591compilado.htm); [Lei distrital 6.138/2018, art. 68](https://www.sinj.df.gov.br/sinj/Norma/94156cc83d524f1ba6d0c0555ec9cd9d/Lei_6138_26_04_2018.html); [Código de Defesa do Consumidor, art. 101, I](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm); [Código Civil, arts. 189 e 205](https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm); [TJDFT, IRDR 6](https://www.tjdft.jus.br/consultas/gerenciamento-de-precedentes/irdr/irdr-6-merito-1.pdf)
+
+### Atraso na entrega do imóvel na planta: até quando a construtora pode atrasar e o que fazer
+Endereço: https://advocaciaivo.adv.br/artigos/atraso-na-entrega-de-imovel-na-planta/
+Área: Direito Imobiliário · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+A construtora pode atrasar a entrega do imóvel na planta em até 180 dias corridos sem penalidade, mas só se essa folga estiver clara e destacada no contrato. Depois disso, quem não causou o atraso pode desfazer o contrato e receber tudo de volta, mais a multa do contrato. Quem mantém a compra em dia recebe, pela lei, 1% ao mês sobre o que pagou à incorporadora (a empresa que vendeu).
+
+- A tolerância máxima é de 180 dias corridos; se o contrato previr menos, vale o prazo dele.
+- Sem cláusula clara e destacada, não há tolerância, e o atraso conta desde a data prevista no contrato.
+- Quem desfaz o contrato por causa do atraso, sem tê-lo causado, recebe a devolução corrigida, com a multa do contrato, em até 60 dias corridos.
+- O 1% ao mês é pago na entrega, proporcional aos dias e corrigido, sobre o que foi efetivamente pago à incorporadora, a quem mantém o contrato e está em dia com as parcelas.
+- É um caminho ou outro: a lei proíbe somar as duas compensações.
+- Dano moral não vem só do atraso: é preciso provar uma situação excepcional.
+
+**O que o Código do consumidor diz sobre atraso na entrega?**
+O Código de Defesa do Consumidor garante a reparação de danos materiais e morais (art. 6º, VI), proíbe o fornecedor de deixar de fixar prazo para cumprir sua obrigação (art. 39, XII) e anula cláusulas que coloquem o consumidor em desvantagem exagerada (art. 51, IV). No atraso de imóvel na planta, as regras específicas estão na Lei 4.591/1964, art. 43-A, e o STJ admite examinar a cláusula do contrato pelo Código quando há relação de consumo.
+
+**O saldo devedor continua subindo durante o atraso?**
+Depende do contrato. No Minha Casa, Minha Vida, passado o prazo com a tolerância, o saldo continua a ser corrigido, mas por outro índice: pelo Tema 996 do STJ, o índice do setor, que acompanha o custo da construção, dá lugar ao IPCA (índice de inflação), a não ser que o IPCA pese mais para o consumidor. A tese foi firmada só para o programa, nas faixas de renda que ela indica; nos outros contratos, é preciso examinar o que está escrito.
+
+**Posso pedir a devolução com multa e também a indenização de 1% ao mês?**
+Não. A lei diz que a indenização mensal, devida na entrega a quem mantém o contrato e está em dia, em hipótese alguma pode ser somada à multa do desfazimento. É preciso escolher entre desfazer o contrato e mantê-lo.
+
+**Quando recebo a indenização de 1% se mantiver o contrato?**
+Na entrega do imóvel, se você estiver em dia com os pagamentos. Segundo o TJDFT, a contagem vai, em regra, até a entrega das chaves.
+
+**Em quanto tempo a construtora devolve o dinheiro se eu desfizer o contrato por atraso?**
+Para quem não causou o atraso, a lei manda devolver em até 60 dias corridos contados do desfazimento todos os valores pagos, corrigidos, mais a multa do contrato. Esse prazo é diferente do previsto para quem desiste por vontade própria.
+
+**Até quando posso entrar com a ação?**
+Em regra, em até dez anos, contados do descumprimento do contrato (Código Civil, arts. 189 e 205). A 7ª Turma Cível do TJDFT aplicou os dez anos à devolução do que foi pago quando a culpa é da construtora (Acórdão 1367039, de 2021). Outros pedidos, como a devolução de condomínio, podem ter outro prazo. Quanto antes, mais fácil reunir as provas.
+
+**Lei sobre atraso de entrega de obra: qual é?**
+É a Lei 4.591/1964, a Lei de Incorporações, no art. 43-A, incluído pela Lei 13.786/2018. Ele trata da tolerância de até 180 dias, da devolução integral para quem não causou o atraso e desfaz o contrato, e do 1% ao mês, devido na entrega a quem mantém o contrato e está em dia.
+
+**Onde encontro a data de entrega no contrato?**
+No quadro-resumo, que abre o contrato. A lei exige que ele traga o prazo final para o habite-se e as consequências do atraso.
+
+Fontes oficiais: [Lei de Incorporações (Lei 4.591/1964), art. 43-A, caput, incluído pela Lei 13.786/2018](https://www.planalto.gov.br/ccivil_03/leis/l4591.htm); [Código de Defesa do Consumidor (Lei 8.078/1990), art. 6º, VI](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm); [STJ, 3ª Turma, REsp 2.186.492 (2026)](https://processo.stj.jus.br/SCON/GetInteiroTeorDoAcordao?num_registro=202404571511&dt_publicacao=11/06/2026); [TJDFT, 8ª Turma Cível, Acórdão 2181937 (2026)](https://jurisdf.tjdft.jus.br/api/v1/pesquisa/download/1942351e-9216-4357-accf-9aed54f8e571); [TJDFT, Câmara de Uniformização, IRDR 6, Acórdão 1069061 (2017)](https://www.tjdft.jus.br/consultas/gerenciamento-de-precedentes/irdr/irdr-6-merito-1.pdf); [Código Civil, arts. 189 e 205](https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+
+### Juros de obra depois do prazo de entrega: quando a cobrança é ilegal e o que fazer
+Endereço: https://advocaciaivo.adv.br/artigos/juros-de-obra-depois-do-prazo/
+Área: Direito Imobiliário · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+No Minha Casa, Minha Vida, juros de obra após o prazo de entrega, já contada a tolerância, não podem ser cobrados de quem não causou o atraso. É tese do Superior Tribunal de Justiça (STJ); em outros contratos, há decisões do Tribunal de Justiça do Distrito Federal (TJDFT) no mesmo sentido. O que foi pago durante o atraso pode ser pedido de volta. A cobrança também aparece como taxa ou juros de evolução de obra.
+
+- Fora do Minha Casa, Minha Vida, as decisões do TJDFT valem caso a caso; a tese do STJ, o Tema 996, foi firmada só para o programa.
+- Durante a obra, até o fim do prazo com a tolerância (o prazo extra previsto no contrato), a cobrança é permitida.
+- Depois das chaves entregues em dia, o TJDFT tem decisões nos dois sentidos.
+- Parar de pagar o banco por conta própria pode negativar o nome, mesmo com a obra atrasada.
+- A devolução depende de prova do que foi pago só de juros de obra, e o dobro não é automático.
+
+**Evolução de obra abate no financiamento?**
+Não. Na fase de obra, a parcela é de juros, atualização e encargos, e não diminui a dívida. Ela passa a abater com a obra concluída, em regra depois de averbado o habite-se.
+
+**A devolução dos juros de obra é em dobro?**
+Nem sempre. Pela tese do STJ no Tema 929, de 2026, o dobro não exige prova de má-fé: cabe quando a cobrança contraria a boa-fé objetiva (o dever de lealdade e cuidado), e é a empresa que tem de provar que o cumpriu. Não cabe no engano justificável, o que inclui tribunais divididos sobre a cobrança e cláusula anulada depois.
+
+**A construtora pode segurar as chaves por causa dos juros de obra?**
+Há decisões do TJDFT nos dois sentidos. A lei só dá a posse a quem está em dia com o contrato (Lei 4.591/1964, art. 52). A 3ª Turma Cível aceitou a recusa a quem devia juros de obra e parte do preço (Acórdão 1973324, 2025); a 7ª, pelas circunstâncias do caso, manteve a ordem de entrega a quem já tinha pago mais de 90% e só devia os juros (Acórdão 2090023, 2026).
+
+**Nome negativado por juros de obra indevidos dá dano moral?**
+A 5ª Turma Cível do TJDFT decidiu que sim, numa cobrança da construtora, posterior ao prazo com a tolerância (Acórdão 1388418, 2021). O consumidor precisa provar a negativação indevida (1ª Turma Cível, Acórdão 1265443, 2020). Quem já tinha outra inscrição legítima pode cancelar a irregular, mas sem dano moral (Súmula 385 do STJ).
+
+**Até quando dá para pedir os juros de obra de volta?**
+Em regra, em até dez anos, contados do fim do prazo com a tolerância (4ª Turma Cível do TJDFT, Acórdão 1854264, 2024). O STJ também aplica dez anos à reparação pelo atraso na entrega (agravo em recurso especial 2.109.686, 2025).
+
+**O banco pode só abater os juros de obra do saldo devedor?**
+Num caso do Minha Casa, Minha Vida com a obra ainda não entregue, o STJ disse que não: mandou devolver em dinheiro o que foi pago depois do prazo, corrigido desde cada pagamento (agravo em recurso especial 2.109.686, 2025).
+
+Fontes oficiais: [Superior Tribunal de Justiça (STJ), Tema 996](https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&cod_tema_inicial=996&cod_tema_final=996); [Lei 4.591/1964, art. 43-A](https://www.planalto.gov.br/ccivil_03/leis/l4591.htm); [STJ, Tema 929, e Código de Defesa do Consumidor, art. 42](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm)
+
+### Cobrança de condomínio antes da entrega das chaves: quem paga e como contestar
+Endereço: https://advocaciaivo.adv.br/artigos/condominio-antes-da-entrega-das-chaves/
+Área: Direito Imobiliário · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+Em regra, o comprador não deve condomínio antes da entrega das chaves. No Distrito Federal, o Tribunal de Justiça (TJDFT) fixou que, depois do habite-se, documento que atesta o fim da obra, a conta é da vendedora (construtora ou incorporadora) até o comprador receber a posse do imóvel. Ele pode ter de pagar quando só falta quitar o preço ou quando o contrato manda: nesses casos, as decisões divergem.
+
+- Pela tese do TJDFT, a vendedora paga do habite-se até as chaves, mesmo que o financiamento do comprador atrase, mas há decisões contrárias.
+- Quem já pagou pode pedir a devolução à vendedora; pesam a causa da demora e o contrato.
+- O IPTU, em regra, segue o mesmo caminho nas decisões do TJDFT.
+- Depois da posse, paga o comprador, em regra; o Superior Tribunal de Justiça (STJ) já admitiu cobrar também o vendedor ainda dono no registro.
+
+**Pode cobrar condomínio antes do habite-se?**
+Do comprador que ainda não recebeu as chaves, em regra, também não. O IRDR 6 trata do período depois do habite-se, mas a 7ª Turma Cível, em 2020, deixou com a construtora todas as despesas até as chaves, porque o habite-se, sozinho, não conta como entrega (Acórdão 1227656). Quem recebeu as chaves sabendo das condições do imóvel, assumiu a posse e usa os serviços não fica livre só por faltar o habite-se (4ª Turma Cível, Acórdão 2185599, de 2026).
+
+**Quem paga o condomínio atrasado de antes da entrega?**
+Em regra, a vendedora; quando só falta quitar o preço ou o contrato manda pagar antes, as decisões divergem. Conteste por escrito os boletos de meses anteriores ao termo de entrega.
+
+**Vendi meu apartamento: quem paga o condomínio?**
+Em regra, o comprador, se já tem a posse e o condomínio sabe da venda (Tema 886). Mas, segundo decisão de 2025 do STJ, o condomínio também pode cobrar de quem ainda é dono no registro. Avise o condomínio por escrito, guarde o comprovante e confira o registro da venda.
+
+**Podem cobrar juros de obra depois do prazo de entrega?**
+Esses juros, da fase de construção, não podem ser cobrados de quem não causou o atraso, já contada a tolerância, decidiu o STJ para o Minha Casa, Minha Vida (Tema 996). Em outros contratos, há decisões do TJDFT no mesmo sentido, que valem caso a caso. Não pare de pagar o banco por conta própria: seu nome pode ir para cadastros de crédito.
+
+**Qual é a penalidade por atraso na entrega das chaves?**
+Pela lei, 1% ao mês sobre o valor efetivamente pago à incorporadora, devido na entrega, para quem mantém a compra e está em dia com as parcelas (Lei 4.591/1964, art. 43-A). O atraso conta depois da tolerância, de até 180 dias corridos, se ela estiver clara e destacada no contrato; sem ela, conta desde a data prevista. Multa própria e válida do contrato pode substituir esse 1% (STJ, 3ª Turma, AREsp 2.698.271, 2025, caso entre empresas). Quem não causou o atraso pode, em vez disso, desfazer o contrato e receber tudo de volta, corrigido, mais a multa contratual, em até 60 dias corridos do desfazimento.
+
+Fontes oficiais: [TJDFT, IRDR 6](https://www.tjdft.jus.br/consultas/gerenciamento-de-precedentes/irdr/irdr-6-merito-1.pdf); [STJ, Tema 886 e REsp 1.910.280/PR](https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=886&cod_tema_final=886); [TJDFT, Jurisprudência em temas](https://www.tjdft.jus.br/consultas/jurisprudencia/jurisprudencia-em-temas/jurisprudencia-em-detalhes/compra-e-venda-de-imovel-em-construcao/responsabilidade-pelo-pagamento-das-taxas-condominiais-e-impostos-relativos-a-imovel-novo-entrega-das-chaves)
+
+### Distrato de imóvel na planta: quanto volta quando você desiste ou quando a obra atrasa
+Endereço: https://advocaciaivo.adv.br/artigos/distrato-imovel-na-planta-quanto-volta/
+Área: Direito Imobiliário · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+No distrato de imóvel na planta, quem desiste recebe o que pagou à incorporadora (a vendedora), menos corretagem e multa de até 25% desse valor (até 50% com patrimônio de afetação). Afetação quer dizer que o dinheiro da obra fica separado do da empresa; a Justiça ainda discute os 50%. Quem não causou o atraso e sai porque a obra passou da tolerância recebe tudo de volta, mais a multa do contrato.
+
+- Na desistência, a conta parte do que foi pago diretamente à incorporadora, corrigido pelo índice do contrato. Se o imóvel ficou à disposição do comprador, entram no desconto também impostos, condomínio, encargos e uma taxa pelo uso.
+- Na desistência, o dinheiro volta em até 30 dias depois do habite-se (documento que atesta o fim da obra), com patrimônio de afetação; sem ele, depois de 180 dias do desfazimento.
+- No Superior Tribunal de Justiça (STJ), a 3ª e a 4ª Turma divergem sobre a multa de 50% com patrimônio de afetação; o Tema Repetitivo 1466 vai decidir e não tinha julgamento até 30/12/2026.
+- No atraso além do limite (a data prevista mais a tolerância de até 180 dias, se ela estiver clara e destacada no contrato), quem não causou o atraso recebe tudo o que pagou, corrigido, mais a multa do contrato, em até 60 dias corridos.
+- Contrato assinado em estande de vendas ou fora da sede da incorporadora permite arrependimento em 7 dias, com devolução de tudo.
+
+**O que diz a nova Lei do distrato?**
+A Lei 13.786/2018 fixou os descontos na desistência, o arrependimento em 7 dias para quem assina em estande de vendas ou fora da sede da incorporadora e a devolução integral, mais a multa do contrato, para quem não causou o atraso além do limite.
+
+**Como funciona o distrato com a construtora?**
+É um acordo para encerrar o contrato, e pode ter condições diferentes das da lei (Lei 4.591/1964, art. 67-A, § 13). Compare com o que ela garante antes de assinar.
+
+**Comprei apartamento na planta e não consigo pagar. O que acontece?**
+Se a obra está no prazo, é desistência: você recebe o que pagou à incorporadora, menos corretagem e multa de até 25%, ou de até 50% com patrimônio de afetação. A Justiça já reduziu e já aceitou a multa de 50%, conforme o caso.
+
+**Até quando posso entrar com a ação?**
+Em regra, em até dez anos, contados do descumprimento do contrato (Código Civil, arts. 189 e 205). A 7ª Turma Cível do TJDFT aplicou os dez anos à devolução do que foi pago quando a culpa é da construtora (Acórdão 1367039, de 2021). Outros pedidos podem ter outro prazo. Quanto antes, mais fácil reunir as provas.
+
+**A pandemia justifica o atraso na entrega?**
+Não, quando seus efeitos já eram conhecidos na assinatura e não há prova de impacto concreto na obra (TJDFT, 8ª Turma Cível, Acórdão 2198182, 2026).
+
+Fontes oficiais: [Lei 4.591/1964 (Lei de Incorporações), art. 67-A, I e II](https://www.planalto.gov.br/ccivil_03/leis/l4591compilado.htm); [Lei 4.591/1964, art. 43-A, § 1º](https://www.planalto.gov.br/ccivil_03/leis/l4591.htm); [STJ, Tema Repetitivo 1466 (sem julgamento)](https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&cod_tema_inicial=1466&cod_tema_final=1466); [TJDFT, 7ª Turma Cível, Acórdão 2032492 (2025)](https://jurisdf.tjdft.jus.br/api/v1/pesquisa/download/4546466c-cb13-4431-89e1-780338f3e9ab)
+
+### Lucros cessantes no atraso do imóvel na planta: o que o STJ decide e como se calcula
+Endereço: https://advocaciaivo.adv.br/artigos/lucros-cessantes-atraso-imovel/
+Área: Direito Imobiliário · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+Sim: quando a entrega do imóvel atrasa além da tolerância, o Superior Tribunal de Justiça (STJ) reconhece lucros cessantes (a indenização pelo tempo sem o imóvel), sem exigir prova de aluguel pago. O valor depende do caso. Pela lei, quem mantém o contrato em dia recebe 1% ao mês sobre o que pagou à incorporadora (a empresa que vendeu). Em outras decisões, a conta é o aluguel de um imóvel semelhante.
+
+- O prejuízo é presumido, ou seja, o comprador não precisa provar que ele existiu.
+- O atraso conta depois da tolerância, folga de até 180 dias corridos que só vale se estiver clara e destacada no contrato; sem ela, conta desde a data prevista.
+- O 1% ao mês da lei é pago na entrega, proporcional aos dias, a quem mantém o contrato e está em dia com as parcelas.
+- O Tema Repetitivo 996 do STJ, que usa o aluguel de imóvel semelhante, foi firmado para o Minha Casa, Minha Vida; fora dele, o critério depende do contrato e do caso.
+- Se o contrato tem cláusula própria sobre o atraso, ela precisa ser examinada antes: pode valer no lugar do 1% da lei.
+- Dano moral não é automático.
+
+**Estou pagando aluguel porque a obra atrasou. Isso entra na indenização?**
+Depende do critério. Você não precisa provar o aluguel para pedir a indenização: para o STJ, o prejuízo de ficar sem o imóvel é presumido (3ª Turma, REsp 2.212.015, 2026). A conta usa o 1% ao mês da lei ou o aluguel de um imóvel semelhante, e o TJDFT não admitiu somar os dois quando reparam a mesma falta do imóvel (8ª Turma Cível, 2026). Guarde o contrato de aluguel e os recibos.
+
+**Os 180 dias de tolerância contam só dias úteis?**
+Não. São dias corridos, contados da data prevista.
+
+**Onde encontro a data de entrega no contrato?**
+No quadro-resumo, no início do contrato (Lei 4.591/1964, art. 35-A). Ele traz o prazo para o habite-se e o efeito do atraso.
+
+**A construtora pode alegar a pandemia para justificar o atraso?**
+Não, quando seus efeitos já eram conhecidos na compra e não há prova de impacto concreto na obra (TJDFT, 8ª Turma Cível, Acórdão 2198182, 2026).
+
+**Até quando posso entrar com a ação?**
+Em regra, em até dez anos, contados do descumprimento do contrato (Código Civil, arts. 189 e 205). A 7ª Turma Cível do TJDFT aplicou os dez anos à devolução do que foi pago quando a culpa é da construtora (Acórdão 1367039, de 2021). Para condomínio, o prazo pode ser outro. Quanto antes, mais fácil reunir as provas.
+
+Fontes oficiais: [Lei de Incorporações (Lei 4.591/1964), art. 43-A, caput](https://www.planalto.gov.br/ccivil_03/leis/l4591.htm); [STJ, Tema Repetitivo 996](https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&cod_tema_inicial=996&cod_tema_final=996); [Código de Defesa do Consumidor (Lei 8.078/1990), art. 51, IV](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm)
+
+### Prazo de 180 dias para entrega do imóvel: quando vale e o que muda depois dele
+Endereço: https://advocaciaivo.adv.br/artigos/prazo-de-tolerancia-180-dias/
+Área: Direito Imobiliário · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+O prazo de tolerância de até 180 dias para entrega do imóvel na planta só vale se estiver no contrato de forma clara e destacada; são dias corridos, contados da data prevista. Nesse período, a construtora não paga multa. Depois, a lei abre dois caminhos: desfazer o contrato, para quem não causou o atraso, ou mantê-lo com indenização mensal, para quem está em dia.
+
+- Se o contrato previr menos de 180 dias, vale o prazo dele.
+- Sem cláusula clara e destacada, o atraso conta desde a data prevista.
+- Passada a tolerância, quem não causou o atraso pode desfazer o contrato e receber tudo o que pagou, mais a multa do contrato.
+- Pela lei, quem mantém a compra e está em dia com as parcelas recebe, na entrega, 1% do valor efetivamente pago à incorporadora (a empresa que vendeu o imóvel na planta) por mês de atraso, proporcional aos dias.
+- Para o Superior Tribunal de Justiça (STJ), o atraso sozinho não gera dano moral.
+
+**Os 180 dias são úteis ou corridos?**
+Corridos, contados da data prevista no contrato. Fins de semana e feriados entram na conta.
+
+**Quanto tempo uma construtora pode atrasar uma obra sem cláusula de tolerância?**
+Sem previsão clara e destacada no contrato, não há tolerância: o atraso conta desde a data prevista.
+
+**Como calcular a multa por atraso de obra?**
+Pela lei, 1% do valor pago à incorporadora para cada mês de atraso depois da tolerância, proporcional aos dias, com correção. É pago na entrega, a quem mantém a compra e está em dia.
+
+**Até quando posso entrar com a ação?**
+Em regra, em até dez anos, contados do descumprimento do contrato (Código Civil, arts. 189 e 205). A 7ª Turma Cível do TJDFT aplicou os dez anos à devolução do que foi pago quando a culpa é da construtora (Acórdão 1367039, de 2021). Para condomínio, o prazo pode ser outro. Quanto antes, mais fácil reunir as provas.
+
+**Qual lei trata do atraso de entrega de obra?**
+A Lei 4.591/1964, art. 43-A, incluído pela Lei 13.786/2018. Em relação de consumo, o CDC também se aplica.
+
+Fontes oficiais: [Lei 4.591/1964 (Lei de Incorporações), art. 43-A, incluído pela Lei 13.786/2018](https://www.planalto.gov.br/ccivil_03/leis/l4591.htm); [Código de Defesa do Consumidor, art. 6º, VI](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm); [STJ, 3ª Turma, REsp 2.186.492 (2026)](https://processo.stj.jus.br/SCON/GetInteiroTeorDoAcordao?num_registro=202404571511&dt_publicacao=11/06/2026)
+
+### Imóvel na planta atrasou: como calcular a multa da lei mês a mês
+Endereço: https://advocaciaivo.adv.br/artigos/como-calcular-multa-atraso-entrega-imovel/
+Área: Direito Imobiliário · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+A multa da lei por atraso na entrega do imóvel na planta é de 1% ao mês sobre o valor pago à incorporadora (a vendedora), para quem mantém o contrato em dia. A conta é proporcional aos dias e começa depois da tolerância de até 180 dias, se ela estiver clara e destacada no contrato. Multa própria no contrato pode mudar a conta; quem desfaz a compra segue outra regra.
+
+- A base da conta é o valor efetivamente pago à incorporadora, e não o preço total do imóvel.
+- Pela lei, o 1% é devido na entrega do imóvel, e não a cada mês, a quem mantém o contrato e está em dia com as parcelas.
+- A contagem começa depois da tolerância do contrato, que não passa de 180 dias corridos; sem cláusula clara e destacada, conta desde a data prevista.
+- O valor é corrigido pelo índice do contrato e, para o Tribunal de Justiça do Distrito Federal (TJDFT), corre em regra até as chaves.
+- Se o contrato tem multa própria por atraso, é preciso examinar a cláusula: pode valer a multa do contrato, e não o 1% da lei.
+- Se o atraso passar da tolerância, quem não o causou pode desfazer o contrato e receber tudo o que pagou, corrigido, mais a multa do contrato, em até 60 dias corridos; essa multa não se soma ao 1% da lei.
+
+**Qual o valor da multa por atraso na entrega do imóvel?**
+Pela lei, 1% ao mês sobre o que você já pagou à incorporadora, se mantém o contrato em dia. O resultado muda de pessoa para pessoa: depende do que foi pago e de quantos dias durou o atraso.
+
+**Pode cobrar multa de 10% por atraso?**
+Depende do contrato. A lei não fala em 10%: para quem mantém a compra em dia, vale o 1% ao mês. Outro percentual pode estar previsto no contrato, e aí é preciso examinar a cláusula.
+
+**Até quando posso entrar com a ação?**
+Em regra, em até dez anos, contados do descumprimento do contrato (Código Civil, arts. 189 e 205). A 7ª Turma Cível do TJDFT aplicou os dez anos à devolução do que foi pago quando a culpa é da construtora (Acórdão 1367039, de 2021). Para condomínio, o prazo pode ser outro. Quanto antes, mais fácil reunir as provas.
+
+**O atraso na entrega dá direito a dano moral?**
+Não automaticamente: é preciso provar algo além do atraso. O STJ já o admitiu num atraso de cerca de sete anos somado a outras circunstâncias do caso (AgInt no AREsp 3.268.613, 2026).
+
+**O que é a Lei do Distrato e ela muda a conta do atraso?**
+É o nome dado à Lei 13.786/2018, que incluiu na Lei de Incorporações as regras do atraso (art. 43-A) e as do desfazimento por desistência ou falta de pagamento do comprador (art. 67-A). No atraso além da tolerância, quem não o causou e desfaz o contrato recebe tudo de volta, sem os descontos do art. 67-A.
+
+Fontes oficiais: [Lei de Incorporações (Lei 4.591/1964), art. 43-A, caput](https://www.planalto.gov.br/ccivil_03/leis/l4591.htm); [Código de Defesa do Consumidor (Lei 8.078/1990), art. 51, IV](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm); [TJDFT, 8ª Turma Cível, Acórdão 2181937 (2026)](https://jurisdf.tjdft.jus.br/api/v1/pesquisa/download/1942351e-9216-4357-accf-9aed54f8e571)
+
+## Direito à Saúde
+
+### O plano de saúde negou cobertura: o que fazer, passo a passo
+Endereço: https://advocaciaivo.adv.br/artigos/plano-de-saude-negou-cobertura/
+Área: Direito à Saúde · Atualizado em 9 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+Diante da negativa de cobertura, a negativa por escrito e o relatório médico são os documentos centrais, tanto para a reclamação à operadora e à ANS quanto para um pedido de urgência à Justiça.
+
+**O plano pode cancelar meu contrato durante um tratamento?**
+Há regras específicas para cancelamento, e o STJ decidiu que, mesmo depois de rescindir o plano coletivo, a operadora deve manter o atendimento de quem está internado ou em tratamento necessário à sua sobrevivência ou à sua integridade física, até a alta, desde que a mensalidade continue sendo paga por inteiro (Tema 1.082). Cada situação precisa ser analisada.
+
+**Quanto tempo a operadora tem para autorizar um procedimento?**
+A operadora tem de responder ao pedido em até 5 dias úteis, ou em até 10 dias úteis quando é procedimento de alta complexidade ou internação marcada; em urgência e emergência, a resposta é imediata (Resolução Normativa ANS 623/2024, art. 12). Além disso, o atendimento tem prazo máximo para acontecer: de 3 dias úteis, para exames de laboratório, a 21 dias úteis, para internações marcadas e procedimentos de alta complexidade (Resolução Normativa ANS 566/2022). A ferramenta de prazo de atendimento deste site calcula a data limite.
+
+**Preciso de advogado para reclamar na ANS?**
+Não. A reclamação na ANS pode ser feita diretamente pelo beneficiário. O advogado é importante quando a negativa persiste ou quando há urgência.
+
+Fontes oficiais: [Resolução Normativa ANS 623/2024](https://bvsms.saude.gov.br/bvs/saudelegis/ans/2024/res0623_19_12_2024.html); [Lei 9.656/1998](https://www.planalto.gov.br/ccivil_03/leis/l9656compilado.htm); [ADI 7265](https://portal.stf.jus.br/processos/detalhe.asp?incidente=6514968)
+
+### Plano de saúde cancelado durante o tratamento: quando o atendimento segue até a alta
+Endereço: https://advocaciaivo.adv.br/artigos/plano-cancelado-durante-tratamento/
+Área: Direito à Saúde · Atualizado em 26 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+Ter o plano de saúde cancelado durante o tratamento nem sempre encerra o atendimento. No plano coletivo (de empresa ou entidade, como sindicato), a operadora deve manter até a alta os cuidados de quem está internado ou em tratamento que garanta a sobrevivência ou a integridade física. Para isso, o titular precisa pagar a mensalidade inteira. A regra é do Superior Tribunal de Justiça (STJ, Tema 1082) e tem três exceções. No individual ou familiar, a operadora só pode cancelar por fraude ou falta de pagamento, nas condições da lei, e nunca com o titular internado.
+
+- No coletivo, o contrato pode acabar, mas o tratamento essencial segue até a alta, com a mensalidade inteira paga (o total, não só o desconto em folha) e salvo 3 exceções.
+- No individual ou familiar, cancelar por atraso exige mais de 60 dias sem pagamento nos últimos 12 meses, seguidos ou não, e aviso comprovado. Com o titular internado, nunca.
+- Continue pagando, guarde o aviso e peça ao médico um relatório que diga o que acontece se o tratamento parar.
+- Com as mensalidades em dia, a pessoa tem 60 dias, contados de quando soube do fim do coletivo, para pedir a troca de plano sem perder as carências (prazos de espera) já cumpridas.
+
+**Quantos meses o plano de saúde pode ser cancelado?**
+Com pelo menos 2 mensalidades em aberto e mais de 60 dias de atraso, seguidos ou não, nos últimos 12 meses, no individual ou familiar, com aviso comprovado e nunca com o titular internado. Sem motivo, só o coletivo: no empresarial com 30 ou mais beneficiários, depois de 12 meses, se o contrato prever e com aviso de pelo menos 60 dias.
+
+**Fui demitido durante o tratamento. Perco o plano da empresa?**
+Nem sempre. Quem sai sem justa causa e contribuiu com a mensalidade pode ficar por um terço do tempo em que contribuiu, entre 6 e 24 meses, pagando o valor inteiro. É preciso optar em até 30 dias do comunicado da empresa (Lei 9.656/1998, art. 30; RN ANS 488/2022). O direito acaba antes com novo emprego que dê acesso a plano ou se a empresa cancelar o plano de todos. Num caso de doença grave, a Terceira Turma do STJ manteve a cobertura até a alta mesmo depois do prazo, com pagamento integral (REsp 2.157.012/SP, 2026).
+
+**O cancelamento durante o tratamento gera dano moral?**
+Não automaticamente. Em 2026, a 1ª Turma Cível do TJDFT negou a indenização porque a decisão urgente foi cumprida a tempo e não se provou que o tratamento parou (Acórdão 2213404); a Quarta Turma do STJ a manteve num cancelamento indevido durante o tratamento contínuo de uma criança (REsp 2.254.557/SP).
+
+**Podem cobrar parcela depois do cancelamento do plano?**
+Se quem pediu o fim do plano coletivo foi o consumidor, não podem cobrar mais 60 dias de mensalidade como aviso prévio, segundo a Quarta Turma do STJ (REsp 2.275.498/SP, 2026). Mensalidades vencidas e coparticipações (parte paga por uso) anteriores ao pedido continuam devidas (RN ANS 561/2022, art. 15).
+
+**O plano de saúde pode negar contratação por causa de doença?**
+Não: a ANS proíbe recusar ou excluir alguém por doença (Súmula Normativa 27/2015). A doença pode ficar sem cobertura nos primeiros 24 meses, se a operadora provar que já existia e que a pessoa sabia ao contratar (Lei 9.656/1998, art. 11).
+
+Fontes oficiais: [STJ, Tema 1082](https://processo.stj.jus.br/processo/julgamento/eletronico/documento/?documento_tipo=integra&documento_sequencial=273174906&registro_numero=201902014325&peticao_numero=202200681931&publicacao_data=20240930&O=JT); [STJ, Tema 1047](https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1047&cod_tema_final=1047); [Lei 9.656/1998, art. 13](https://www.planalto.gov.br/ccivil_03/leis/l9656compilado.htm); [RN ANS 593/2023](https://componentes-portal.ans.gov.br/link/legislacao/15435)
+
+### Home care pelo plano de saúde: quando o convênio deve pagar e o que fazer se negar
+Endereço: https://advocaciaivo.adv.br/artigos/home-care-plano-de-saude/
+Área: Direito à Saúde · Atualizado em 26 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+Em geral, o plano deve pagar o home care que substitui a internação no hospital, com indicação médica. Sem essa troca, vale o contrato ou a negociação. Turmas do Superior Tribunal de Justiça (STJ) têm decidido assim, mas a tese que valerá para todos os tribunais, o Tema 1340, ainda não foi julgada.
+
+- A troca do hospital pela casa não é automática: contam a indicação médica, o quadro clínico, a estrutura da casa e o custo por dia.
+- O plano tem até 10 dias úteis, contados do pedido, para responder, salvo junta médica, a avaliação por três profissionais. Na urgência ou emergência definida em lei, responde na hora.
+- A negativa deve vir por escrito e com o motivo.
+- Com risco à saúde, dá para pedir ao juiz uma decisão urgente.
+
+**O plano é obrigado a pagar cuidador?**
+Em regra, não, salvo previsão expressa no contrato (TJDFT, 8ª Turma Cível, Acórdão 2200528, 2026). Já a 5ª Turma Cível, em decisão provisória, considerou abusivo exigir cuidador particular em tempo integral para liberar o home care de um paciente com quadro complexo (Acórdão 2086634, 2026).
+
+**O plano pode reduzir ou encerrar o home care?**
+Depende da prova médica. A 8ª Turma Cível do TJDFT considerou ilícito passar de 24 para 12 horas por conta própria, sem melhora do quadro e contra a receita dos médicos (Acórdão 2131989, 2026, com recurso no STJ), mas já aceitou a redução apoiada em perícia, mesmo sem grande mudança (Acórdão 1808793, 2024). Para a 3ª Turma do STJ, parar o serviço devido exige aprovação médica ou oferta de reinternação (AREsp 2.220.367).
+
+**Paguei o home care. O plano tem de devolver?**
+Sim, segundo a 3ª Turma do STJ, se a recusa foi indevida e havia indicação médica: a devolução é integral, com prova dos gastos (REsp 2.206.003, 2025). Sem recusa, só em casos excepcionais, como falta ou insuficiência de credenciado no local (veja abaixo) e urgência ou emergência sem poder usar a rede, e pode ficar limitada às tabelas do contrato (AREsp 2.454.372, 2024; Lei 9.656/1998, art. 12, VI). No plano com livre escolha, vale o contrato.
+
+**E se faltar prestador na rede?**
+Se a cobertura é obrigatória (para a ANS, home care em geral não é) e o município está na área do plano, ele deve garantir outro prestador, de fora da rede no mesmo município ou de município vizinho, pagando direto a quem não for da rede. Peça isso antes de contratar: só se ele não garantir e você tiver de pagar, a ANS manda devolver tudo, com transporte, em até 30 dias do pedido de reembolso, menos a coparticipação, se houver (RN 566/2022, arts. 4º e 10). No plano com livre escolha, valem os limites do contrato, se ele trouxer o procedimento e a tabela de reembolso.
+
+**Quem tem direito ao home care pelo SUS?**
+Em geral, quem está restrito ao leito ou à casa, com indicação médica e concordância do paciente e da família (Lei 8.080/1990, art. 19-I; Portaria de Consolidação 5/2017). Quem depende de ajuda nas atividades básicas precisa ter cuidador, e fica fora, entre outros, quem precisa de profissional de saúde o tempo todo. No Distrito Federal, quem pede é a equipe da UBS, do hospital ou da UPA, e há um serviço próprio, que depende de vaga, para quem mora no DF, está em UTI e cumpre os critérios.
+
+Fontes oficiais: [Resolução Normativa ANS 465/2021, art. 13](https://componentes-portal.ans.gov.br/link/legislacao/24989); [STJ, Tema 1340](https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1340&cod_tema_final=1340); [Resolução Normativa ANS 623/2024, art. 12](https://componentes-portal.ans.gov.br/link/legislacao/15623)
+
+### Plano de saúde negou medicamento: quando a recusa vale e o que fazer agora
+Endereço: https://advocaciaivo.adv.br/artigos/plano-de-saude-negou-medicamento/
+Área: Direito à Saúde · Atualizado em 25 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+Se o plano de saúde negou um medicamento, o primeiro passo é pedir a recusa por escrito, com o motivo, e um relatório do médico. Com risco à saúde, dá para pedir ao juiz uma decisão urgente (liminar). Remédio fora do rol, a lista de cobertura da ANS (Agência Nacional de Saúde Suplementar), ainda pode ser coberto, se cumprir todos os 5 requisitos do Supremo Tribunal Federal (STF); já o remédio para tratamento em casa está entre as exclusões da lei, salvo o tratamento oral do câncer.
+
+- Em regra, o pedido de remédio deve ter resposta em até 5 dias úteis; em urgência ou emergência, na hora.
+- O remédio oral contra o câncer, com registro na Anvisa (Agência Nacional de Vigilância Sanitária) e uso aprovado para a doença, deve ser coberto, conforme o tipo de plano.
+- Sem registro na Anvisa, o plano não é obrigado a fornecer o remédio.
+- Fora da bula, depende do caso.
+
+**O plano pode negar o remédio ou a internação por carência?**
+Em urgência ou emergência, só nas primeiras 24 horas da contratação; carência maior é abusiva para o STJ (Súmula 597). Nos demais casos, até 180 dias, ou 300 para o parto no tempo certo da gestação (Lei 9.656, art. 12, V). Por doença anterior ao plano, só nos primeiros 24 meses, e cabe à operadora provar (art. 11). Internação exige plano com cobertura hospitalar.
+
+**Preciso de advogado para reclamar na ANS?**
+Não. O próprio beneficiário pode reclamar, por si ou por outra pessoa.
+
+**O remédio usado no home care entra na cobertura?**
+Se a internação em casa substitui a do hospital, a 2ª Turma Cível do TJDFT decidiu que entram os remédios indispensáveis ao tratamento, não os de uso comum sem ligação necessária com ele (Apelação Cível 0709570-05.2025.8.07.0007, 2026). Se não substitui, vale o contrato ou o negociado (RN 465, art. 13). O STJ ainda vai definir se o contrato pode proibir o home care (Tema 1340).
+
+**Já comprei o remédio. Dá para pedir o valor de volta?**
+Dá para pedir, mas depende do caso: leve recusa, receita, notas e recibos a um advogado ou à Defensoria. Num caso de remédio oral contra o câncer comprado depois da recusa, a operadora teve de devolver tudo (TJDFT, 8ª Turma Cível, 0753418-60.2025.8.07.0001, 2026). Sem pedido ao plano nem recusa, e com remédios fora da receita, o TJDFT negou a devolução (3ª Turma Cível, 0736558-52.2023.8.07.0001, 2025). Em urgência ou emergência, sem como usar a rede, o reembolso segue os limites do contrato e a tabela do plano, em até 30 dias da entrega dos documentos (Lei 9.656, art. 12, VI). Se a operadora não garantiu o atendimento por falta de prestador e o paciente teve de pagar, o reembolso é integral, em até 30 dias do pedido de reembolso, menos eventual coparticipação (parte do paciente); no plano com livre escolha, em regra, valem os limites do contrato (RN 566, art. 10).
+
+**Entrei na Justiça ou estou em tratamento: o plano pode cancelar?**
+No plano individual ou familiar, entrar na Justiça não está entre os motivos: a operadora só pode cancelar por fraude ou por mais de 60 dias sem pagamento, seguidos ou não, nos últimos 12 meses, e nunca com o titular internado (Lei 9.656, art. 13). No atraso, em regra, só 10 dias depois de avisar, se a dívida não for paga (RN ANS 593/2023, arts. 4º a 6º). No coletivo (de empresa, sindicato ou associação), mesmo encerrado pela operadora, quem está internado ou em tratamento necessário à sobrevivência ou à integridade física segue atendido até a alta, se a mensalidade for paga por inteiro. A proteção pode cair se a operadora provar que ofereceu plano individual, que comunicou a portabilidade de carências (levar a outro plano a espera já cumprida, pedindo em até 60 dias da notícia do fim do contrato) ou que a empresa ou entidade contratou outro plano coletivo (STJ, Tema 1.082; RN 438/2018, art. 8º).
+
+Fontes oficiais: [Resolução Normativa ANS 623/2024, art. 14](https://bvsms.saude.gov.br/bvs/saudelegis/ans/2024/res0623_19_12_2024.html); [Lei 9.656/1998, art. 10, § 13, e STF, ADI 7265](https://portal.stf.jus.br/processos/detalhe.asp?incidente=6514968); [Lei 9.656/1998, art. 12, I, "c", e II, "g"](https://www.planalto.gov.br/ccivil_03/leis/l9656compilado.htm)
+
+### Falso coletivo no plano de saúde: o reajuste anual pode seguir o teto da ANS?
+Endereço: https://advocaciaivo.adv.br/artigos/falso-coletivo-plano-de-saude/
+Área: Direito à Saúde · Atualizado em 24 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+Falso coletivo é o plano de saúde coletivo só no papel, sem um grupo real por trás. O reajuste anual dele pode seguir o índice da Agência Nacional de Saúde Suplementar (ANS) para planos individuais, no lugar do percentual da operadora. Mas isso é exceção, não é automático: depende das provas de cada caso, e as decisões se dividem.
+
+- No Superior Tribunal de Justiça (STJ), a 3ª Turma admite, por exceção, os índices da ANS no plano empresarial de poucos usuários da mesma família. Para isso, o aumento por sinistralidade (ligado aos gastos com atendimentos) tem de ser abusivo e sem demonstração dos custos. A 4ª Turma nega que o plano vire individual automaticamente.
+- No Tribunal de Justiça do Distrito Federal e dos Territórios (TJDFT), uma turma reconheceu o falso coletivo num plano por adesão com um único beneficiário e sem prova de vínculo. Para outra, família pequena não basta se o titular é sócio real da empresa.
+- Pela ANS, entrar no coletivo sem o vínculo exigido equivale a ter plano individual ou familiar.
+- Ao contestar, continue pagando o boleto inteiro.
+
+**Quem tem de provar que o reajuste do plano coletivo está certo?**
+Depende do juiz, que pode passar essa tarefa à operadora se a alegação parecer verdadeira ou o consumidor estiver em desvantagem para provar (CDC, art. 6º, VIII, que não vale para a autogestão).
+
+**O plano do empresário individual pode ser equiparado ao individual?**
+Pode, quando a operadora faz ou mantém o contrato sem a prova que tem de exigir na contratação e todo ano: inscrição nos órgãos competentes e regularidade na Receita Federal por pelo menos seis meses, além do vínculo exigido dos beneficiários. Se o empresário não está regular no aniversário do contrato, a operadora pode encerrar o plano com aviso prévio de 60 dias, caso a regularidade não seja comprovada nesse prazo (RN ANS 557/2022, arts. 9º e 10).
+
+**Preciso de advogado para reclamar na ANS?**
+Não. Dá para reclamar em nome próprio ou de outra pessoa.
+
+**A operadora pode cancelar o plano empresarial com poucas pessoas?**
+Pode, depois do prazo de vigência inicial (o primeiro período), conforme o contrato e com aviso prévio (nota da ANS de 20/05/2024). Com menos de 30 beneficiários, precisa também de motivo idôneo (adequado e justificado), pelo Tema 1047 do STJ, que vale para todos os tribunais. No plano do empresário individual, o cancelamento só cabe no aniversário do contrato, com aviso de 60 dias e as razões, salvo por falta de pagamento ou de regularidade (RN ANS 557/2022, art. 14). Quem está internado ou em tratamento necessário à sobrevivência ou à integridade física deve continuar atendido até a alta, com a mensalidade paga por inteiro. Mas essa proteção pode cair se a operadora provar que ofereceu plano individual, que comunicou o direito à portabilidade de carências (levar para outro plano os prazos de espera já cumpridos) ou que a empresa contratou outro plano coletivo (Tema 1.082).
+
+**Posso parar de pagar enquanto discuto o reajuste?**
+É arriscado: pode levar à exclusão ou ao cancelamento. No coletivo que a pessoa não paga direto à operadora, vale o contrato, e a rescisão exige sempre aviso prévio. Nos contratos firmados após 1º de janeiro de 1999 ou adaptados à Lei 9.656/1998, para quem contrata como pessoa física, inclusive o empresário individual, ou paga o coletivo direto à operadora, a ANS exige, em regra, pelo menos 2 mensalidades em aberto e aviso até o 50º dia de atraso, com 10 dias para pagar. Aviso que chega depois só vale se também der esses 10 dias. Se a operadora provar que tentou avisar por todos os meios do cadastro e não conseguiu, pode cancelar 10 dias depois da última tentativa (RN ANS 593/2023). No plano individual ou familiar, a Lei 9.656/1998 exige também mais de 60 dias de atraso, seguidos ou não, nos últimos 12 meses (art. 13, parágrafo único, II).
+
+Fontes oficiais: [RN ANS 557/2022, arts. 5º e 39](https://componentes-portal.ans.gov.br/link/legislacao/14829); [RN ANS 565/2022, arts. 35 e 37 a 39](https://componentes-portal.ans.gov.br/link/legislacao/14678)
+
+### Terapia ABA pelo plano de saúde: o que a operadora deve cobrir no autismo
+Endereço: https://advocaciaivo.adv.br/artigos/terapia-aba-plano-de-saude/
+Área: Direito à Saúde · Atualizado em 23 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+O plano de saúde com atendimento ambulatorial (feito sem internação) deve cobrir a terapia ABA indicada pelo médico que acompanha a pessoa com autismo, cumprida a carência (prazo de espera). Desde 1º de julho de 2022, a Agência Nacional de Saúde Suplementar (ANS) obriga a cobertura do método que o médico indicar no autismo, e a operadora (a empresa do plano) deve oferecer profissional apto a aplicá-lo. Pela regra da ANS, as sessões de ABA com psicólogo, fonoaudiólogo, terapeuta ocupacional ou fisioterapeuta não têm limite de quantidade, e o Superior Tribunal de Justiça (STJ) considera abusivo limitar o número das que foram prescritas no autismo.
+
+- Procure no contrato a cobertura ambulatorial: é nela que entra a sessão de terapia.
+- A ABA indicada pelo médico no autismo tem cobertura pela regra da própria ANS. Outra terapia, fora da lista da ANS, depende de todos os requisitos fixados pelo Supremo Tribunal Federal (STF).
+- Se, num município que o contrato atende, ninguém da rede puder atender em até 10 dias úteis do pedido da sessão, a operadora deve garantir atendimento fora da rede ou em município vizinho.
+- Desde 1º de julho de 2025, a negativa deve vir por escrito, com o motivo.
+
+**Existe carência para começar as terapias pelo plano?**
+Pode existir, conforme o contrato. O máximo é de 180 dias nos casos comuns e de 24 horas na urgência e emergência; o parto tem prazo próprio (Lei 9.656/1998, art. 12, V). Doença que já existia antes da contratação pode ter regra própria nos primeiros 24 meses de contrato (mesma lei, art. 11). Antes de contratar, pergunte por escrito se a operadora vai aplicar essa regra ao diagnóstico e o que ficaria restrito.
+
+**A família pode escolher a clínica de ABA?**
+Pode preferir uma clínica, mas o prazo da ANS não garante vaga nela: basta haver na rede, no município, um profissional habilitado e apto ao método indicado. Nos planos com livre escolha, dá para usar quem é de fora da rede, com reembolso até o limite do contrato.
+
+**O plano paga acompanhante na escola?**
+Em 2026, a 2ª Turma Cível do TJDFT entendeu que não, mesmo com recomendação médica: o apoio é principalmente pedagógico e social e cabe à escola ou ao sistema de ensino (Apelação Cível 0701308-85.2024.8.07.0012). A decisão não obriga outros julgadores.
+
+**O plano chamou para uma junta médica. O que é isso?**
+Quando o médico da operadora discorda do médico do paciente, um terceiro profissional desempata, e o parecer dele vale para a cobertura. A família nunca paga o desempatador e, na urgência ou emergência, não cabe junta (Resolução Normativa da ANS nº 424/2017). Na Justiça, o juiz não fica preso a esse parecer (STJ, Tema Repetitivo 1.069, sobre cirurgia plástica depois da bariátrica).
+
+**Preciso de advogado para reclamar na ANS?**
+Não. O próprio consumidor pode reclamar, por si ou por outra pessoa, como o pai ou a mãe pela criança.
+
+Fontes oficiais: [Resolução Normativa da ANS nº 465/2021, art. 6º, § 4º (incluído pela nº 539/2022)](https://componentes-portal.ans.gov.br/link/legislacao/24989); [Anúncio oficial da ANS de 23/06/2022](https://www.gov.br/ans/pt-br/assuntos/noticias/beneficiario/ans-altera-regras-de-cobertura-para-tratamento-de-transtornos-globais-do-desenvolvimento); [STJ, Tema Repetitivo 1.295](https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=1295&cod_tema_final=1295); [Lei 9.656/1998, art. 10, § 13, e STF, ADI 7265](https://portal.stf.jus.br/processos/detalhe.asp?incidente=6514968); [Resolução Normativa da ANS nº 566/2022](https://componentes-portal.ans.gov.br/link/legislacao/22646); [Resolução Normativa da ANS nº 623/2024, art. 14](https://bvsms.saude.gov.br/bvs/saudelegis/ans/2024/res0623_19_12_2024.html)
+
+### Reajuste do plano de saúde aos 59 anos: a última faixa etária, as travas e como contestar
+Endereço: https://advocaciaivo.adv.br/artigos/reajuste-plano-de-saude-59-anos/
+Área: Direito à Saúde · Atualizado em 23 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+O plano de saúde pode aumentar aos 59 anos, mas só se o aumento estiver previsto no contrato, seguir as normas da Agência Nacional de Saúde Suplementar (ANS) e não tiver percentual exagerado ou escolhido sem critério, como decidiu o Superior Tribunal de Justiça (STJ). Nos contratos feitos a partir de 1º de janeiro de 2004, essa é a última faixa de idade, e o aumento só pode entrar no mês seguinte ao do aniversário. Esses contratos têm duas travas da ANS: o preço da última faixa não pode passar de seis vezes o da primeira (0 a 18 anos), e o aumento acumulado das três últimas mudanças de faixa (aos 49, 54 e 59 anos) não pode ser maior que o das seis anteriores (dos 19 aos 44 anos).
+
+- Enquanto contesta, o mais seguro é pagar o boleto inteiro, já com o aumento: a parte não paga pode ser tratada como atraso, e o atraso pode levar à perda do plano.
+- O teto anual da ANS não limita o aumento por idade. Ele é só do reajuste anual, no plano individual ou familiar regulamentado pela Lei 9.656/1998 (posterior a ela ou adaptado).
+- As condições do STJ valem também no plano coletivo.
+- Para contestar: explicação por escrito da operadora (a empresa do plano), reclamação na ANS e, se não resolver, a Justiça.
+
+**O plano pode aumentar por idade depois dos 59 anos?**
+Não, nos contratos desde 2004: a faixa de 59 anos ou mais é a última. O reajuste anual continua, no mês de aniversário do contrato.
+
+**Qual é o teto do reajuste anual da ANS em 2026?**
+É de 5,11% para os contratos com aniversário de maio de 2026 a abril de 2027, só no plano individual ou familiar regulamentado.
+
+**No plano coletivo, o aumento por idade precisa esperar 12 meses?**
+Não. A mudança de faixa etária é exceção ao prazo mínimo de 12 meses entre aumentos do coletivo (Resolução Normativa ANS 565/2022, art. 24).
+
+**A operadora precisa explicar o reajuste?**
+Sim. O beneficiário tem direito à informação sobre o reajuste aplicado (Código de Defesa do Consumidor, art. 6º, III, que o STJ não aplica aos planos de autogestão).
+
+**Posso reclamar na ANS por outra pessoa, como um familiar?**
+Sim. Segundo a ANS, o consumidor pode reclamar em nome próprio ou por outra pessoa.
+
+Fontes oficiais: [Resolução Normativa ANS 563/2022, art. 2º](https://componentes-portal.ans.gov.br/link/legislacao/14846); [Superior Tribunal de Justiça, Tema 952](https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=952&cod_tema_final=952); [Estatuto da Pessoa Idosa (Lei 10.741/2003), art. 15, § 3º](https://www.planalto.gov.br/ccivil_03/leis/2003/l10.741compilado.htm)
+
+### Quanto tempo o plano tem para autorizar cirurgia e o que fazer quando ele demora
+Endereço: https://advocaciaivo.adv.br/artigos/prazo-para-o-plano-autorizar/
+Área: Direito à Saúde · Atualizado em 22 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+Pelas regras da Agência Nacional de Saúde Suplementar (ANS), o plano tem até 10 dias úteis, a partir do pedido, para autorizar ou negar uma cirurgia com internação marcada ou de alta complexidade (classificação da ANS). Nos demais procedimentos, o limite é de 5 dias úteis, e na urgência e na emergência a resposta deve ser imediata. Há ainda um segundo prazo, para a cirurgia acontecer: até 21 dias úteis contados do pedido na internação marcada e na alta complexidade, e imediato na urgência e na emergência.
+
+- Resposta (autorizar ou negar): imediata na urgência e na emergência, até 10 dias úteis na internação marcada e na alta complexidade, até 5 dias úteis nos demais casos.
+- A cirurgia com internação marcada ou de alta complexidade deve acontecer em até 21 dias úteis contados do pedido, e não da autorização.
+- O andamento do pedido pode ser consultado a qualquer momento, inclusive pela internet, e a negativa vem por escrito, mesmo sem pedido.
+- Demora ou negativa: reclamação na ANS, sem advogado, e, havendo risco à saúde, pedido de decisão urgente ao juiz.
+
+**O que fazer quando o plano de saúde demora a autorizar?**
+Para exame, terapia ou cirurgia, o caminho é o mesmo: contar os dias úteis desde o pedido e, vencido o prazo de resposta, reclamar na ANS. Em exames e terapias sem internação e fora da alta complexidade, a resposta deve vir em até 5 dias úteis. O exame de laboratório já deve ser feito em até 3 dias úteis contados do pedido.
+
+**Quais resoluções da ANS valem hoje para liberar cirurgia?**
+Para responder ao pedido, vale a RN 623/2024, em vigor desde 1º de julho de 2025; para a cirurgia acontecer, a RN 566/2022. Os prazos estão na tabela acima.
+
+**Quanto tempo leva para o plano de saúde liberar uma cirurgia bariátrica?**
+Valem os mesmos prazos: com internação marcada, resposta em até 10 dias úteis e cirurgia em até 21 dias úteis contados do pedido. A plástica reparadora ou funcional indicada pelo médico do paciente depois da bariátrica tem cobertura obrigatória pelo Tema Repetitivo 1069 do STJ, tese que todos os tribunais devem seguir. Com dúvida justificada sobre ser só estética, cabe junta médica, paga pela operadora; se o parecer for contra, o paciente ainda pode ir à Justiça, e o juiz não fica preso a ele.
+
+**O plano pode chamar junta médica antes de liberar a cirurgia?**
+Quando o médico da operadora discorda do pedido do médico do paciente, a operadora deve garantir uma junta médica de 3 profissionais: o médico do paciente, o da operadora e um desempatador, cujo parecer vale para decidir a cobertura no plano. O paciente nunca paga o desempatador, e não cabe junta na urgência ou na emergência (RN ANS 424/2017, arts. 3º, 6º e 9º). Se o parecer for contra, o paciente ainda pode ir à Justiça, e o juiz não fica preso a ele (STJ, Tema Repetitivo 1069, sobre cirurgia plástica depois da bariátrica).
+
+**Quanto tempo de carência para cirurgia?**
+A lei limita a carência: até 180 dias nos casos comuns, até 300 dias para o parto no tempo certo da gestação e até 24 horas na urgência e na emergência (Lei 9.656/1998, art. 12, V). Acima dessas 24 horas, contadas da contratação, a carência é abusiva para o STJ (Súmula 597). Doença que já existia antes da contratação pode ter regra própria (mesma lei, art. 11), e a internação depende de cobertura hospitalar no plano.
+
+Fontes oficiais: [Resolução Normativa ANS 623/2024, art. 12](https://bvsms.saude.gov.br/bvs/saudelegis/ans/2024/res0623_19_12_2024.html); [Resolução Normativa ANS 566/2022, art. 3º](https://componentes-portal.ans.gov.br/link/legislacao/22646); [Código de Processo Civil, art. 300](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm)
+
+### Plano de saúde negou a cirurgia: o que pedir por escrito, onde reclamar e os prazos
+Endereço: https://advocaciaivo.adv.br/artigos/plano-de-saude-negou-cirurgia/
+Área: Direito à Saúde · Atualizado em 20 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+Se o plano de saúde negou a cirurgia, peça a negativa por escrito, com o motivo e a cláusula do contrato ou a norma que a justifica: desde 1º de julho de 2025, a operadora deve entregá-la mesmo sem pedido. Com ela e o relatório do médico, é possível pedir reanálise à Ouvidoria do plano e reclamar na ANS (Agência Nacional de Saúde Suplementar), sem advogado. Havendo risco à saúde, dá para pedir ao juiz uma decisão urgente.
+
+- Na urgência e na emergência, a resposta deve ser imediata e a carência (prazo de espera) não passa de 24 horas da contratação; internação exige plano com cobertura hospitalar.
+- Fora da urgência e da emergência, a operadora tem até 5 dias úteis para responder, ou até 10 dias úteis em internação marcada e em procedimento que a lista da ANS classifica como de alta complexidade.
+- Estar fora da lista da ANS não impede, por si só, a cobertura, se presentes todos os requisitos fixados pelo Supremo Tribunal Federal (STF).
+- Com risco à saúde, dá para pedir ao juiz uma decisão urgente, com advogado ou, para quem não pode pagar, pela Defensoria Pública.
+
+**Qual é o período de carência do plano de saúde?**
+A lei fixa máximos de 24 horas para urgência e emergência, 300 dias para parto no tempo certo da gestação e 180 dias para os demais casos. Não é verdade, portanto, que o plano não cobre nada nos primeiros 180 dias.
+
+**Quem pagou a cirurgia por falta de médico da rede no prazo tem reembolso?**
+Se a operadora não garantiu o atendimento por falta de prestador, deve reembolsar integralmente, inclusive o transporte, em até 30 dias contados do pedido de reembolso (Resolução Normativa ANS 566/2022, art. 10). Nos planos com livre escolha de prestadores, valem os limites do contrato, salvo se o procedimento não estiver na cláusula de reembolso ou o contrato não tiver tabela de reembolso; a coparticipação, parte paga pelo beneficiário em cada uso, pode ser descontada.
+
+**O plano pode trocar o hospital onde a cirurgia seria feita?**
+Pode, por outro equivalente e com aviso aos consumidores e à ANS com 30 dias de antecedência, prazo dispensado só na rescisão por fraude ou infração sanitária ou fiscal (Lei 9.656/1998, art. 17). Se a troca ocorrer durante uma internação, o hospital mantém o paciente até a alta, por conta da operadora.
+
+**Como acompanhar o pedido de cirurgia no plano?**
+A operadora deve permitir consultar o andamento a qualquer momento e é obrigada a oferecer essa consulta pela internet, no canal que indicar (Resolução Normativa ANS 623/2024, art. 13).
+
+**É possível reclamar na ANS em nome de um familiar?**
+Sim. A ANS aceita reclamação de consumidor em nome próprio ou para outras pessoas, sem exigir advogado.
+
+Fontes oficiais: [Resolução Normativa ANS 623/2024, art. 14](https://bvsms.saude.gov.br/bvs/saudelegis/ans/2024/res0623_19_12_2024.html); [Lei 9.656/1998, arts. 35-C e 12, V](https://www.planalto.gov.br/ccivil_03/leis/l9656compilado.htm); [Supremo Tribunal Federal, ADI 7265](https://portal.stf.jus.br/processos/detalhe.asp?incidente=6514968)
+
+### Carência do plano de saúde na urgência: o prazo máximo é de 24 horas
+Endereço: https://advocaciaivo.adv.br/artigos/carencia-urgencia-emergencia-plano-de-saude-24-horas/
+Área: Direito à Saúde · Atualizado em 15 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+Em urgência ou emergência, a carência máxima do plano de saúde é de 24 horas, contadas da data da contratação (Lei 9.656/1998, art. 12, V, c, e Súmula 597 do STJ). Depois disso, o Superior Tribunal de Justiça considera abusiva a cláusula que ainda impede o atendimento. A internação, porém, depende de o plano ter cobertura hospitalar.
+
+- Urgência e emergência: carência de no máximo 24 horas, contadas da contratação.
+- Cláusula que passa desse limite é considerada abusiva pelo STJ (Súmula 597).
+- Os 180 dias valem para os casos comuns, e não para a urgência.
+- Para internar, o plano precisa incluir cobertura hospitalar.
+- A negativa deve vir por escrito, com a cláusula ou a norma usada, mesmo sem pedido.
+- Com risco à saúde, dá para pedir ao juiz uma decisão urgente.
+
+**A carência de 24 horas conta de quando?**
+Da data da contratação do plano. É o que diz a Súmula 597 do STJ. Essa data costuma estar no contrato, na carteirinha ou no aplicativo da operadora.
+
+**O plano pode negar internação por carência?**
+Em urgência ou emergência, depois de 24 horas da contratação, a carência não justifica a recusa. A internação, porém, depende de o plano ter cobertura hospitalar. Em plano só ambulatorial, a situação precisa ser examinada com o contrato.
+
+**Preciso de advogado para reclamar na ANS?**
+Não. A própria pessoa pode registrar a reclamação, em nome próprio ou para outra pessoa. A ANS então faz a intermediação com a operadora.
+
+**Parto prematuro entra na carência de 300 dias?**
+Os 300 dias valem para o parto a termo, no tempo certo da gestação. Parto antes do tempo por complicação da gravidez entra na regra de urgência, com o limite de 24 horas.
+
+**A operadora pode recusar só por telefone?**
+Desde 1º de julho de 2025, a negativa deve ser entregue por escrito, com o motivo e a cláusula ou norma que a justifica. Isso vale mesmo que o beneficiário não peça.
+
+**A operadora que cancela o plano coletivo pode interromper uma internação?**
+O STJ decidiu que, mesmo depois de a operadora cancelar o plano coletivo, ela deve manter o atendimento de quem está internado ou em tratamento necessário à sobrevivência ou à integridade física, até a alta, desde que a mensalidade continue sendo paga por inteiro (Tema 1.082).
+
+Fontes oficiais: [Lei dos Planos de Saúde (Lei 9.656/1998), art. 12, V, c](https://www.planalto.gov.br/ccivil_03/leis/l9656compilado.htm); [Resolução Normativa ANS 623/2024, art. 14](https://bvsms.saude.gov.br/bvs/saudelegis/ans/2024/res0623_19_12_2024.html); [Código de Processo Civil, art. 300](https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2015/lei/l13105.htm)
+
+### Reajuste do plano de saúde em 2026: como saber se o aumento do boleto está certo
+Endereço: https://advocaciaivo.adv.br/artigos/reajuste-do-plano-de-saude-como-conferir/
+Área: Direito à Saúde · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+O reajuste anual do plano de saúde individual ou familiar regulamentado tem teto de 5,11% para contratos com aniversário (mês da contratação) de maio de 2026 a abril de 2027. Regulamentado é o contrato feito depois de 1º de janeiro de 1999 ou adaptado à Lei 9.656/1998. No plano da empresa ou por adesão, a Agência Nacional de Saúde Suplementar (ANS) não fixa teto: vale o contrato.
+
+- O aumento por mudança de idade é outro reajuste e pode vir no mesmo boleto: separe os dois antes de comparar.
+- No plano da empresa ou por adesão (coletivo), o primeiro boleto reajustado tem de trazer o percentual; com até 29 beneficiários no contrato, compare com o do site da operadora.
+- A conta: mensalidade nova dividida pela antiga, menos 1, vezes 100.
+- Para contestar: primeiro a operadora, por escrito; depois a ANS; por último, a Justiça. Enquanto isso, o mais seguro é pagar o boleto inteiro.
+
+**Posso receber de volta o que paguei a mais?**
+Sim, se a Justiça anular o reajuste. Com o plano em vigor, o pedido alcança os valores pagos a mais nos três anos antes da ação e durante ela (STJ, Tema 610). Guarde os boletos.
+
+**Como funciona o reajuste do plano coletivo por adesão?**
+Sem teto da ANS: até 29 beneficiários, vale em regra o percentual dos contratos pequenos da operadora; acima disso, o que a entidade negociar. Pergunte a ela o percentual e quantas pessoas o contrato tinha no aniversário anterior.
+
+**O que diz o tema 952 STJ?**
+É a tese do STJ que considera válido o aumento por idade no plano individual ou familiar, com três condições: previsão no contrato, respeito às normas dos órgãos reguladores e percentual com base técnica, sem exagero nem discriminação da pessoa idosa. O Tema 1016 levou isso aos coletivos (em 30/12/2026, havia recurso pendente).
+
+**Qual será o reajuste do plano de saúde em 2027?**
+Nos aniversários de contrato até abril de 2027, continua o teto de 5,11% do individual ou familiar regulamentado. Depois vale o próximo índice, que a ANS costuma divulgar entre maio e junho.
+
+**Plano no CNPJ de MEI segue o teto da ANS?**
+Não, em regra: é coletivo empresarial. Mas a operadora deve exigir, na contratação e todo ano, prova do registro e do vínculo dos beneficiários. Sem isso, o contrato feito ou mantido se equipara ao individual ou familiar (RN ANS 557/2022, art. 10).
+
+Fontes oficiais: [ANS, índice aprovado em 29/05/2026](https://www.gov.br/ans/pt-br/assuntos/noticias/beneficiario/ans-define-teto-de-5-11-para-reajuste-de-planos-de-saude-individuais-familiares); [RN ANS 565/2022, arts. 9º, 10, 12, 32 e 35 a 43](https://componentes-portal.ans.gov.br/link/legislacao/14678); [RN ANS 563/2022, arts. 3º e 4º](https://componentes-portal.ans.gov.br/link/legislacao/14846); [STJ, Tema 952](https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=952&cod_tema_final=952); [ANS, perguntas e respostas do reajuste de 2026](https://www.gov.br/ans/pt-br/assuntos/noticias/beneficiario/ans-define-teto-de-5-11-para-reajuste-de-planos-de-saude-individuais-familiares/FAQ_REAJUSTEPLANOSINDIVIDUAIS_2026.pdf); [Súmula Normativa 21 da ANS](https://componentes-portal.ans.gov.br/link/legislacao/14423); [RN ANS 509/2022, arts. 14 a 17, e cartilha de reajuste da ANS, 2025](https://www.gov.br/ans/pt-br/arquivos/assuntos/consumidor/caminho-do-consumidor/cartilha_reajuste_de_mensalidade_2025.pdf); [STJ, Tema 610](https://processo.stj.jus.br/repetitivos/temas_repetitivos/pesquisa.jsp?novaConsulta=true&tipo_pesquisa=T&cod_tema_inicial=610&cod_tema_final=610)
+
+## Direito do Trabalho
+
+### Advogado para gestante demitida em Brasília
+Endereço: https://advocaciaivo.adv.br/atuacao/direito-do-trabalho/gestante-demitida/
+Área: Direito do Trabalho · Atualizado em 30 de dezembro de 2026
+
+Você foi demitida grávida, ou só descobriu a gravidez depois. A Constituição protege o emprego da gestante contra a dispensa sem justa causa até cinco meses depois do parto. Atuamos no pedido de volta ao emprego ou de pagamento desse período.
+
+**Como o caso anda no Distrito Federal**
+1. Aviso à empresa: Comunicamos a gravidez à empresa por escrito, com o exame e o pedido de volta. Se houver acordo, o juiz do trabalho pode confirmá-lo, com um advogado para cada parte (CLT, art. 855-B).
+2. Vara do lugar de trabalho: Vale o lugar onde você trabalhava, mesmo que more em outro (CLT, art. 651). Taguatinga atende também Ceilândia, Sol Nascente, Vicente Pires e Brazlândia. O Gama atende Santa Maria, Recanto das Emas e Água Quente. As demais, como Águas Claras e Samambaia, ficam com a Asa Norte.
+3. Pedido urgente de retorno: Para voltar a tempo, dá para pedir o retorno já na entrada da ação, antes da sentença. O juiz avalia se os documentos mostram o direito e o risco da espera.
+4. Audiência: Você e a empresa comparecem, com as testemunhas (CLT, arts. 843 e 845), e o juiz abre propondo um acordo. O processo eletrônico aceita áudio e vídeo, como a mensagem de voz da dispensa.
+5. Recurso em oito dias úteis: Esse é o prazo para levar a sentença ao TRT da 10ª Região (CLT, arts. 775 e 895). Se a nova decisão contrariar uma súmula do TST, como a 244, cabe recurso a ele (art. 896).
+
+**Quanto tempo tenho para entrar com a ação?**
+Com carteira assinada, até dois anos, contados do fim do contrato (Constituição, art. 7º, XXIX). Passada a estabilidade, o período ainda pode ser cobrado (TST, Tema 279). Contra o governo, no vínculo de servidora, a regra geral é de cinco anos (Decreto 20.910/1932).
+
+**Fui demitida grávida. Quem paga o salário-maternidade?**
+O INSS, em até 30 dias do pedido, enquanto você for segurada: em regra, até 12 meses após sair do emprego (Lei 8.213/1991, arts. 15 e 73-A; Decreto 3.048/1999, art. 97). Se voltar, em regra, a empresa. O benefício não substitui a indenização.
+
+**Assinei a rescisão. Ainda posso pedir a estabilidade?**
+Em regra, pode. A assinatura quita só as parcelas escritas no termo (CLT, art. 477, § 2º).
+
+**Já consegui outro emprego. Perco o direito?**
+Não, segundo a 4ª Turma do TST (processo 1000641-19.2023.5.02.0281, de 2026).
+
+**Perdi a gestação depois da dispensa. Ainda há direito?**
+Sim. No aborto espontâneo, até duas semanas depois (CLT, art. 395). No parto sem vida, há divergência: em 2026, a 2ª Turma do TST contou cinco meses (0000601-48.2024.5.13.0011) e a 1ª Turma do TRT daqui, duas semanas (0001699-39.2025.5.10.0004).
+
+**Preciso ir até o escritório?**
+Não. A conversa pode ser na sede ou por videoconferência. Pelo WhatsApp, conte quando foi a dispensa, qual era o contrato e o que os exames mostram.
+
+Fontes oficiais: [Constituição, ADCT, art. 10, II, “b”](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm); [CLT, arts. 391-A, 395, 477, 651 e 895](https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm); [TST, Súmula 244](https://jurisprudencia.tst.jus.br/?tipoJuris=SUM&orgao=TST&pesquisar=1); [TST, Temas 55, 119, 134, 163 e 279](https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025); [STF, Tema 542](https://portal.stf.jus.br/jurisprudenciaRepercussao/tema.asp?num=542)
+
+### Fui demitida grávida: direitos da gestante dispensada sem justa causa e o que fazer
+Endereço: https://advocaciaivo.adv.br/artigos/gestante-demitida-sem-justa-causa-direitos/
+Área: Direito do Trabalho · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+Quem foi demitida grávida sem justa causa tem dois grupos de direitos: as verbas da saída e a estabilidade, que proíbe essa dispensa até 5 meses após o parto. A estabilidade vale mesmo que a empresa não soubesse, se a gravidez começou antes da dispensa. A volta ao emprego só cabe se acontecer nesse período; depois, fica a indenização, que são os salários e demais direitos do período. Por isso, aja cedo.
+
+- Verbas da saída: 13º e férias proporcionais, aviso prévio no contrato sem prazo, multa de 40% do FGTS, saque do saldo (menos no saque-aniversário) e, cumpridas as exigências, seguro-desemprego.
+- A proteção é contra a dispensa sem justa causa. Se a empresa provar uma falta grave, a justa causa pode ser mantida.
+- Gravidez começada nos dias do aviso prévio pago sem trabalhar também entra na regra da CLT, mas há decisões nos dois sentidos. Gravidez começada depois do fim do aviso não tem estabilidade.
+- Contrato de experiência e emprego doméstico também têm estabilidade. No trabalho temporário, ela passou a ser reconhecida em 2026, nos casos a partir de 10/10/2023, com recurso pendente no Supremo.
+- Pedido de demissão de gestante só é válido com a assistência do sindicato ou, se não houver sindicato, da autoridade local.
+- A ação na Justiça do Trabalho deve ser proposta em até 2 anos depois do fim do contrato e pode cobrar o que deixou de ser pago nos últimos 5 anos.
+
+**Qual a nova lei para gestantes em 2026?**
+Duas leis novas tratam do salário-maternidade. A Lei 15.415/2026, já em vigor, dá ao INSS até 30 dias para conceder o que ele paga direto; passado o prazo, a concessão é automática e provisória. A Lei 15.371/2026 vale a partir de 1º de janeiro de 2027: mantém a licença de 120 dias e a estabilidade da gestante e prevê reembolso a micro e pequenas empresas, conforme regulamento. Também em 2026, o TST reconheceu a estabilidade da trabalhadora temporária, nos casos a partir de 10/10/2023, com recurso pendente no Supremo; e a Lei 15.222/2025 permite estender a licença em caso de internação (veja acima).
+
+**Fui demitida grávida e perdi o bebê. Ainda tenho algum direito?**
+Sim, por um tempo menor. Na perda da gravidez (o que a lei chama de aborto não criminoso), a CLT garante 2 semanas de repouso pago, com atestado médico oficial (art. 395), e decisões de Turma de 2026 limitaram a estabilidade a até 2 semanas depois da perda. Quando o bebê nasce sem vida, uma delas aplicou o mesmo limite, mas houve voto vencido e o ponto é discutido. Os processos estão no bloco das decisões, acima.
+
+**A estabilidade da gestante é de 12 meses?**
+Não: a Constituição não fixa um total de 12 meses. O período coberto depende da data em que a gravidez começou e vai até 5 meses após o parto; a indenização conta da dispensa até esse fim.
+
+**Consegui outro emprego. Perco a estabilidade do anterior?**
+Só por isso, não. Na mesma decisão sobre o aviso prévio citada acima, a 4ª Turma do TST disse que conseguir novo emprego não afasta a estabilidade nem a indenização que a substitui. É decisão de uma Turma, tomada no caso que ela julgou.
+
+**A empresa pode exigir teste de gravidez na demissão?**
+Não. A CLT proíbe exigir exame ou atestado de gravidez na contratação ou durante o emprego (art. 373-A, IV), e a Lei 9.029/1995 trata a exigência como crime. Em junho de 2025, a seção de dissídios coletivos do TST, que julga os conflitos entre categorias, manteve a anulação de uma cláusula de acordo coletivo que obrigava a trabalhadora a declarar a gravidez ou fazer o teste na saída (processo 1001826-96.2022.5.02.0000). Os outros exames da demissão não estavam em discussão ali.
+
+**Estou desempregada e grávida. Posso receber salário-maternidade?**
+Sim, se ainda estiver no tempo em que a pessoa continua segurada da Previdência depois de sair do emprego. Nesse caso, o salário-maternidade é pago diretamente pela Previdência Social, como prevê o Decreto 3.048/1999, art. 97, parágrafo único, na redação do Decreto 10.410/2020, que não faz diferença pelo motivo da saída. Esse benefício não substitui a indenização da estabilidade, que é cobrada da empresa. Também não pode ser recebido junto com o seguro-desemprego pelos mesmos períodos, segundo relatório de 2021 da auditoria do INSS (Lei 8.213/1991, art. 124, parágrafo único).
+
+**E se a demissão aconteceu por causa da gravidez?**
+A dispensa discriminatória tem regra própria, e a discriminação precisa ser provada ou presumida pelo juiz. Reconhecida, a Lei 9.029/1995 prevê reparação por dano moral e deixa a pessoa escolher entre voltar, com os salários do afastamento, ou receber em dobro a remuneração desse período (art. 4º). Mensagens e testemunhas sobre o motivo da saída ajudam na prova.
+
+Fontes oficiais: [Constituição Federal, ADCT, art. 10, II, "b"](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm); [Supremo Tribunal Federal, Tema 497](https://portal.stf.jus.br/processos/detalhe.asp?incidente=3940408); [Tribunal Superior do Trabalho, Súmula 244, II](https://jurisprudencia.tst.jus.br/?tipoJuris=SUM&orgao=TST&pesquisar=1); [CLT, art. 391-A](https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm); [Tribunal Superior do Trabalho, Tema 55](https://www.tst.jus.br/documents/d/guest/irr055-3-pdf)
+
+### Demitida grávida: o que entra no cálculo e por quanto tempo vale a estabilidade
+Endereço: https://advocaciaivo.adv.br/artigos/demitida-gravida-o-que-entra-no-calculo/
+Área: Direito do Trabalho · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+Quem já estava grávida quando foi dispensada sem justa causa recebe as verbas comuns da rescisão e tem o emprego protegido até 5 meses depois do parto. Se não volta ao trabalho, a conta inclui também os salários e demais direitos da dispensa até o fim dessa proteção. O valor depende do salário, do tempo de casa e das datas da dispensa e do parto.
+
+- Na indenização da estabilidade entram salários, 13º, férias com 1/3 e FGTS (Fundo de Garantia) do período, com a multa de 40%, descontado o que já foi pago dessas mesmas verbas pelo mesmo período. Assim decidiu em 2026 a 1ª Turma (grupo de juízes) do TRT-10, tribunal do trabalho do DF e do Tocantins, sem obrigar outros casos.
+- Vale mesmo que ninguém soubesse da gravidez. Se ela começou no aviso prévio, a CLT também protege, mas, no indenizado (pago sem trabalhar), há decisões nos dois sentidos.
+- Justa causa provada pela empresa afasta a estabilidade. Na perda da gestação, decisões de Turma de 2026 limitaram o período a 2 semanas depois da perda.
+- A ação cabe em até 2 anos do fim do contrato, mesmo se a estabilidade já acabou.
+
+**Existe multa por demitir gestante?**
+A multa prevista é por atraso: um salário, se a empresa passa de 10 dias do fim do contrato para pagar ou entregar os documentos, salvo atraso causado pela trabalhadora (CLT, art. 477, § 8º). Ela se soma à indenização da estabilidade e aos 40% do FGTS.
+
+**O aviso prévio já pago é descontado da indenização?**
+Ainda se discute. Para o TST, o aviso dado durante a estabilidade não vale (Tema 262, tese obrigatória). Em 2026, a 2ª Turma do TRT-10 não descontou o aviso já pago (RO 0000821-17.2026.5.10.0801), mas a 2ª Turma do TST mandou descontar verbas pagas que se repetem na indenização (decisão do salário-maternidade, acima).
+
+**Demitida grávida recebe seguro-desemprego?**
+Sim, se foi dispensada sem justa causa e cumpre os requisitos. No 1º pedido, exige salário em pelo menos 12 dos 18 meses antes da dispensa; no 2º, em 9 dos últimos 12; depois, em cada um dos 6 anteriores. Também exige não ter renda própria suficiente, benefício contínuo da Previdência (com exceções) nem auxílio-desemprego (Lei 7.998/1990, art. 3º).
+
+**Posso receber seguro-desemprego e salário-maternidade juntos?**
+Não pelos mesmos períodos, segundo relatório da auditoria do INSS de 2021, que aplicou a Lei 8.213/1991 (art. 124, parágrafo único). Parcela indevida do seguro tem de ser devolvida (Lei 7.998/1990, art. 25-A).
+
+**A empresa pode exigir teste de gravidez na demissão?**
+Não. A CLT proíbe exigir atestado ou exame de gravidez na admissão ou durante o emprego (art. 373-A, IV), e a Lei 9.029/1995 trata a exigência como crime. Para a saída, o TST manteve em 2025 a anulação de uma regra negociada com o sindicato que obrigava a declarar a gravidez ou fazer teste (ROT-1001826-96.2022.5.02.0000).
+
+Fontes oficiais: [Constituição Federal, Ato das Disposições Constitucionais Transitórias, art. 10, II, b](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm); [Súmula 244, II, do TST](https://jurisprudencia.tst.jus.br/?tipoJuris=SUM&orgao=TST&pesquisar=1); [Tema 279 de Recursos Repetitivos do TST](https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025)
+
+### Gestante demitida: reintegração ou indenização e o que muda se ela não quiser voltar
+Endereço: https://advocaciaivo.adv.br/artigos/gestante-reintegracao-ou-indenizacao/
+Área: Direito do Trabalho · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+A gestante demitida sem justa causa pode voltar ao emprego (reintegração) se a volta acontecer até 5 meses após o parto; depois, só cabe a indenização: os salários e direitos do período. Quem recusa a volta oferecida continua com direito à indenização, pela tese do Tribunal Superior do Trabalho (TST), que o Supremo Tribunal Federal (STF) ainda pode rever. Basta a gravidez ter começado antes da dispensa, mesmo que ninguém soubesse.
+
+- A escolha entre a volta e a indenização é da trabalhadora, não da empresa, disse o TST em 2025 (decisão que não obriga os outros juízes).
+- Quem quer voltar não deve esperar: só pedir não basta, a volta precisa acontecer durante a estabilidade (da confirmação da gravidez até 5 meses após o parto).
+- A ação que cobra a indenização cabe até 2 anos depois do fim do contrato.
+- Gravidez começada depois do fim do aviso prévio não tem estabilidade.
+
+**Fui demitida grávida no contrato de experiência ou de aprendiz: tenho estabilidade?**
+No de experiência, sim (TST, Súmula 244, III, e Tema 163, tese obrigatória). No de aprendiz, a 7ª Turma do TST a reconheceu em 2026, com base na mesma súmula (RR-1000679-36.2020.5.02.0281). É decisão de Turma.
+
+**A trabalhadora temporária tem estabilidade?**
+Sim, no contrato da Lei 6.019/1974, nos casos a partir de 10/10/2023, pela tese obrigatória do TST, com recurso pendente no STF (IAC Tema 2). Nos anteriores, não. Que data conta? Em 2026, Turmas do TST olharam o dia em que o contrato terminou.
+
+**A empregada doméstica tem a mesma estabilidade?**
+Sim, inclusive quando a gravidez é confirmada durante o aviso prévio (Lei Complementar 150/2015, art. 25).
+
+**Arrumei outro emprego depois da dispensa: perco a indenização?**
+Não, disse a 4ª Turma do TST na decisão de 2026 sobre o aviso prévio, citada acima. Não é tese obrigatória.
+
+**A empresa pode exigir exame de gravidez na saída?**
+Não. A lei trata como crime exigir teste, exame ou declaração sobre gravidez (Lei 9.029/1995, art. 2º, I).
+
+**Desempregada, recebo salário-maternidade?**
+Sim, enquanto continuar segurada da Previdência Social: até 12 meses após o fim das contribuições, prazo que pode aumentar (Lei 8.213/1991, art. 15). A Previdência paga direto, sem distinguir o motivo da saída (Decreto 3.048/1999, art. 97, parágrafo único). O benefício não substitui a indenização da empresa e, segundo relatório de 2021 da auditoria do INSS, não pode ser recebido junto com o seguro-desemprego pelos mesmos períodos (Lei 8.213/1991, art. 124, parágrafo único).
+
+**O salário-maternidade é descontado da indenização?**
+Depende: há decisões nos dois sentidos, nenhuma obrigatória. Sem desconto, em 2026: 2ª Turma do TST (EDCiv-RR-1002050-46.2024.5.02.0717) e 3ª Turma do TRT-10 (RO 0001260-02.2025.5.10.0821). Com desconto, em 2025: a mesma 3ª Turma (RO 0000888-13.2024.5.10.0102).
+
+Fontes oficiais: [Constituição Federal, ADCT, art. 10, II, b](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm); [Súmula 244, II, do TST](https://jurisprudencia.tst.jus.br/?tipoJuris=SUM&orgao=TST&pesquisar=1); [Tema 134 do TST](https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025)
+
+### Pedi demissão grávida: quando o pedido vale e o que se recebe na saída
+Endereço: https://advocaciaivo.adv.br/artigos/pedi-demissao-gravida/
+Área: Direito do Trabalho · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+Se você pediu demissão grávida sem a assistência do sindicato ou, onde não há sindicato, da autoridade local, o pedido não vale. Assistência é o sindicato acompanhar o pedido, exigência da CLT para quem tem estabilidade, como a gestante até 5 meses após o parto. A volta ao emprego só cabe se acontecer dentro desse prazo; depois, cobram-se os salários e direitos do período.
+
+- Olhe a carta e o termo de rescisão: o que decide é se o sindicato ou a autoridade local do trabalho acompanhou o pedido.
+- A ação na Justiça do Trabalho cabe até 2 anos do fim do contrato, mas quem quer voltar não deve esperar: a volta tem de acontecer até 5 meses após o parto.
+- Com a assistência, em regra você perde a estabilidade; se não sabia da gravidez, o caso precisa ser avaliado.
+- No pedido válido, não há multa de 40% do FGTS, saque por esse motivo nem seguro-desemprego.
+- O salário-maternidade continua possível enquanto você for segurada do INSS.
+
+**Pedi demissão grávida e me arrependi: posso voltar atrás?**
+Sim, se não houve a assistência do sindicato ou, se não há sindicato, da autoridade local: o pedido não vale, e você pode pedir a volta, que tem de acontecer até 5 meses após o parto. Com a assistência, em regra ele vale. No aviso prévio, você pode avisar que mudou de ideia, mas a empresa escolhe se aceita (CLT, art. 489).
+
+**Se eu pedir demissão grávida tenho direito à licença-maternidade?**
+À licença de 120 dias, não: com o pedido válido, o contrato acabou. Ao pagamento, chamado salário-maternidade, sim: a Previdência Social (INSS) paga direto à desempregada que continua segurada, qualquer que tenha sido o motivo da saída (Decreto 3.048/1999, art. 97, parágrafo único, na redação do Decreto 10.410/2020).
+
+**Se eu pedir demissão grávida tenho direito à indenização?**
+Com a assistência, em regra não. Sem ela, pode ser cobrado o pagamento do período da estabilidade.
+
+**Grávida pode pedir demissão indireta?**
+Sim: é a rescisão indireta, nas faltas da empresa listadas no art. 483 da CLT, que precisam ser provadas na Justiça.
+
+**Preciso cumprir aviso prévio se eu pedir demissão grávida?**
+Em regra, sim. Quem pede demissão e não cumpre o aviso pode ter o salário desse período descontado (CLT, art. 487, § 2º).
+
+Fontes oficiais: [Constituição Federal, ADCT, art. 10, II, b](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm); [CLT, art. 500](https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm); [TST, Tema 55 de Recursos Repetitivos](https://www.tst.jus.br/documents/d/guest/irr055-3-pdf); [Súmula 244, II, do TST](https://jurisprudencia.tst.jus.br/?tipoJuris=SUM&orgao=TST&pesquisar=1)
+
+### Demitida grávida e a empresa não sabia: a estabilidade da gestante continua valendo?
+Endereço: https://advocaciaivo.adv.br/artigos/demitida-gravida-e-a-empresa-nao-sabia/
+Área: Direito do Trabalho · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+Se você foi demitida sem justa causa e já estava grávida, a estabilidade da gestante vale mesmo que a empresa não soubesse. Vale também se nem você sabia da gravidez. A volta ao emprego só cabe se acontecer até 5 meses após o parto; depois, cabe a indenização, que são os salários e direitos do período de estabilidade.
+
+- A proteção vale também no contrato de experiência.
+- Recusar a volta oferecida pela empresa não tira a indenização: é tese obrigatória do Tribunal Superior do Trabalho (Tema 134), que os juízes do trabalho têm de seguir e o Supremo Tribunal Federal ainda pode rever.
+- Justa causa provada pela empresa afasta a proteção; na perda da gestação, ela é mais curta.
+- A ação na Justiça do Trabalho tem de ser proposta em até 2 anos depois do fim do contrato.
+
+**Fui demitida grávida e não quero voltar a trabalhar. Perco o direito?**
+Não perde por recusar a volta: mesmo que a empresa ofereça o emprego, quem recusa continua com direito à indenização do período (Tema 134 do TST, em vigor, com recurso pendente no STF). Essa tese trata de quem recusou uma oferta. Se a empresa não ofereceu a volta, fale com um advogado antes de pedir só a indenização.
+
+**Já consegui outro emprego. Perco a estabilidade?**
+Não, decidiu em 2026 a 4ª Turma do TST: outro emprego depois da dispensa não tira a estabilidade nem a indenização (na decisão sobre o aviso prévio, citada acima).
+
+**Pedi demissão e não sabia que estava grávida. O que fazer?**
+Confira se houve a assistência do sindicato ou da autoridade local: sem ela, o pedido de demissão da gestante não vale (Tema 55 do TST, tese obrigatória). Num acordo de saída, a 3ª Turma do TRT-10 manteve a anulação porque a empregada ainda não sabia da gravidez (RO 0001758-40.2024.5.10.0011, 2026).
+
+**Fui demitida por justa causa e descobri que estou grávida. Tenho estabilidade?**
+Não, se a empresa provar a falta grave na Justiça, como decidiu em 2026 a 2ª Turma do TRT-10 (RO 0000805-94.2024.5.10.0005).
+
+**Fui demitida grávida e perdi o bebê. Ainda tenho algum direito?**
+Sim, por um tempo menor. Na perda da gravidez (o que a lei chama de aborto não criminoso), a CLT garante 2 semanas de repouso pago, com atestado médico oficial (art. 395). A 8ª Turma do TST decidiu que a estabilidade vai da concepção até 2 semanas depois da perda (RR-1001225-25.2023.5.02.0075, 2026). Com o bebê nascido sem vida, a 1ª Turma do TRT-10 limitou a reparação a 2 semanas (RO 0001699-39.2025.5.10.0004, 2026), mas ainda não há entendimento firme. Essas decisões não tratam do bebê que nasce com vida e morre depois.
+
+**Posso receber seguro-desemprego se fui demitida grávida?**
+Sim, se a dispensa foi sem justa causa e você cumpre os requisitos, como ter recebido salários em pelo menos 12 dos 18 meses antes da dispensa, no 1º pedido (Lei 7.998/1990, art. 3º). Segundo relatório de 2021 da auditoria do INSS, o seguro não pode ser recebido junto com o salário-maternidade pelos mesmos períodos (Lei 8.213/1991, art. 124, parágrafo único).
+
+Fontes oficiais: [Constituição Federal, ADCT, art. 10, II, "b"](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm); [Súmula 244, I, do TST](https://jurisprudencia.tst.jus.br/?tipoJuris=SUM&orgao=TST&pesquisar=1); [Tema 497 de Repercussão Geral do STF](https://portal.stf.jus.br/processos/detalhe.asp?incidente=3940408); [CLT, art. 391-A](https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm)
+
+### Gestante em contrato temporário tem estabilidade? O que mudou no TST em 2026
+Endereço: https://advocaciaivo.adv.br/artigos/gestante-contrato-temporario/
+Área: Direito do Trabalho · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+Sim: a gestante em contrato temporário da Lei 6.019/1974 tem estabilidade nos casos a partir de 10/10/2023, mesmo que o contrato termine na data combinada. Nos anteriores, vale o entendimento antigo, sem estabilidade. Pela tese do Tribunal Superior do Trabalho (TST), ela não pode ser dispensada sem justa causa até 5 meses após o parto. O Supremo Tribunal Federal (STF) ainda pode rever essa tese.
+
+- Esse contrato temporário é o de quem foi contratada por uma empresa de trabalho temporário para trabalhar em outra empresa (Lei 6.019/1974, art. 2º).
+- Para saber se o caso é de antes ou de depois de 10/10/2023, Turmas do TST olharam, em 2026, o dia em que o contrato terminou.
+- Não importa se a empresa sabia da gravidez; basta que ela tenha começado antes da dispensa.
+- A mesma proteção vale no contrato com prazo assinado direto com a empresa, como o de experiência, e, pelo STF, na contratação por prazo determinado pela Administração Pública.
+- Na temporária da Lei 6.019/1974, a ação na Justiça do Trabalho cabe até 2 anos depois do fim do contrato.
+
+**Estabilidade gestante pós-parto: até quando vai?**
+Até 5 meses após o parto. Em 2026, a 1ª Turma do TRT-10 contou o prazo do dia real do parto (RO 0000245-75.2026.5.10.0008).
+
+**Quem paga: a agência ou a empresa onde eu trabalhava?**
+Primeiro, a agência (empresa de trabalho temporário), que contratou você. Se ela não pagar, a empresa onde você trabalhava responde pelas obrigações trabalhistas do período do trabalho temporário (Lei 6.019/1974, art. 10, § 7º). Em 2026, a 1ª Turma do TRT-10 estendeu isso à indenização da estabilidade (RO 0001189-26, citado acima).
+
+**Posso pedir demissão estando grávida no contrato temporário?**
+Sim, mas o pedido só vale com a assistência do sindicato ou, se não houver, da autoridade local (CLT, art. 500, e TST, Tema 55).
+
+**Se a empresa oferecer a volta ao trabalho, sou obrigada a aceitar?**
+Não. Quem recusa a oferta continua com direito à indenização do período, pela tese obrigatória do TST (Tema 134). Há recurso pendente no STF. Essa tese trata de quem recusou uma oferta. Se a empresa não ofereceu a volta, fale com um advogado antes de pedir só a indenização.
+
+**Arrumei outro emprego depois da dispensa. Perco a estabilidade?**
+Só por isso, não, decidiu em 2026 a 4ª Turma do TST: novo emprego depois não afasta a estabilidade nem a indenização (na decisão sobre o aviso prévio, citada acima). É decisão de turma, não tese obrigatória.
+
+**A empresa pode exigir teste de gravidez na saída?**
+Não. A lei trata como crime exigir teste, exame ou declaração sobre gravidez (Lei 9.029/1995, art. 2º, I).
+
+Fontes oficiais: [Constituição Federal, Ato das Disposições Constitucionais Transitórias, art. 10, II, "b"](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm); [TST, Pleno, Incidente de Assunção de Competência, Tema 2 (2026)](https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025); [Súmula 244, III, e Tema 163 do TST](https://jurisprudencia.tst.jus.br/?tipoJuris=SUM&orgao=TST&pesquisar=1)
+
+### Demitida grávida no contrato de experiência: quando há estabilidade e o que pedir
+Endereço: https://advocaciaivo.adv.br/artigos/gestante-contrato-de-experiencia/
+Área: Direito do Trabalho · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+A gestante tem estabilidade também no contrato de experiência: não pode ser dispensada sem justa causa desde a confirmação da gravidez até 5 meses após o parto. A proteção vale mesmo que a empresa não soubesse ou só tenha deixado o prazo acabar, desde que a gravidez tenha começado antes da saída. A volta ao emprego só cabe se acontecer nesse período; depois, fica a indenização (salários e direitos do período). Por isso, aja cedo.
+
+- A regra vale na experiência por tese obrigatória do Tribunal Superior do Trabalho (TST), que os juízes do trabalho têm de seguir. Em 2026, Turmas do TST e do tribunal do trabalho do DF (TRT-10) a aplicaram também quando o contrato acabou na data marcada.
+- Pedido de demissão de gestante só vale com a assistência do sindicato ou da autoridade local competente.
+- A justa causa comprovada afasta a proteção, e a perda da gestação encurta o período.
+- A ação na Justiça do Trabalho deve ser proposta em até 2 anos depois do fim do contrato.
+
+**Já entrei grávida na experiência: a estabilidade vale?**
+Sim. A tese do STF pede só que a gravidez seja anterior à dispensa sem justa causa e não menciona a data da admissão.
+
+**A empresa pode pedir teste de gravidez na experiência?**
+Não. A CLT proíbe exigir atestado ou exame para comprovar gravidez, tanto na admissão quanto durante o emprego (art. 373-A, IV). Em 2025, a seção do TST que julga conflitos coletivos manteve a anulação de cláusula de acordo coletivo que exigia declarar a gravidez ou fazer o teste na saída (ROT-1001826-96.2022.5.02.0000).
+
+**O bebê já nasceu e os 5 meses passaram: ainda posso entrar com a ação?**
+Sim, dentro do limite de 2 anos depois do fim do contrato. O TST firmou tese obrigatória de que entrar com a ação após a estabilidade não é abuso (Tema 279). O pedido, então, é só de indenização.
+
+**Ser demitida grávida na experiência gera dano moral?**
+Não de forma automática. Quando a dispensa é reconhecida como discriminatória, a Lei 9.029/1995 prevê a reparação.
+
+**Fiquei desempregada: posso receber salário-maternidade?**
+Sim, se na época ainda mantiver a condição de segurada, que continua por um tempo depois da saída do emprego. Quem paga é a Previdência Social (Decreto 3.048/1999, art. 97, parágrafo único, na redação de 2020). O benefício não substitui a indenização da estabilidade devida pela empresa. Não soma com o seguro-desemprego nos mesmos períodos, segundo relatório de 2021 da auditoria do INSS (Lei 8.213/1991, art. 124, parágrafo único).
+
+Fontes oficiais: [Constituição Federal, Ato das Disposições Constitucionais Transitórias, art. 10, II, "b"](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm); [Súmula 244, item III, e Tema 163 do TST](https://jurisprudencia.tst.jus.br/?tipoJuris=SUM&orgao=TST&pesquisar=1); [Tema 497 do STF](https://portal.stf.jus.br/processos/detalhe.asp?incidente=3940408); [Tema 55 do TST e art. 500 da CLT](https://www.tst.jus.br/documents/d/guest/irr055-3-pdf); [Tema 134 do TST](https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025)
+
+### Fui demitida e descobri que estou grávida: ainda tenho direito ao emprego?
+Endereço: https://advocaciaivo.adv.br/artigos/descobri-a-gravidez-depois-da-demissao/
+Área: Direito do Trabalho · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+Quem descobre a gravidez depois de uma dispensa sem justa causa tem estabilidade se a gravidez começou antes da dispensa, mesmo que nem ela nem a empresa soubessem. A proteção vai até 5 meses depois do parto: a volta ao emprego só cabe se acontecer nesse período; depois, fica a indenização, que são os salários e direitos do período.
+
+- Se a gravidez começou durante o aviso prévio, a CLT também prevê a estabilidade, mas há decisões nos dois sentidos quando o aviso foi indenizado (pago sem trabalhar).
+- O exame que estima a idade da gestação é a prova central. Dúvida razoável sobre a data não tira a estabilidade, segundo o Tribunal Superior do Trabalho (TST).
+- Quem quer voltar deve agir cedo: só pedir não basta, a volta precisa acontecer antes do fim da estabilidade.
+- A ação na Justiça do Trabalho tem de ser proposta em até 2 anos depois do fim do contrato.
+- Justa causa comprovada afasta a proteção.
+
+**Estou grávida: a partir de que momento não posso mais ser demitida?**
+Sem justa causa, desde o começo da gravidez. A Constituição fala em "confirmação da gravidez", e o STF esclareceu que basta ela ser anterior à dispensa. Entregar o exame à empresa não é condição para a proteção.
+
+**Já entrei grávida na empresa, posso ser demitida?**
+Sem justa causa, não. A tese do STF exige somente que a gravidez seja anterior à dispensa, sem pedir que ela tenha começado depois da contratação. A empresa também não pode exigir exame ou atestado de gravidez na admissão nem durante o emprego (CLT, art. 373-A, IV).
+
+**Grávida no período de experiência pode ser demitida?**
+Sem justa causa, não: a estabilidade também cabe no contrato de experiência, por tese obrigatória do TST (Tema 163). Quem descobre a gravidez depois do fim da experiência deve conferir se ela começou enquanto o contrato ainda existia.
+
+**Eu era temporária, por empresa de trabalho temporário. Também tenho estabilidade?**
+Sim, nos casos a partir de 10/10/2023; nos anteriores, não. Em abril de 2026, o TST mudou de posição e passou a reconhecer a estabilidade da temporária da Lei 6.019/1974. Que data conta? Em 2026, Turmas do TST olharam o dia em que o contrato terminou. Há recurso pendente no STF.
+
+**Fui demitida grávida e perdi o bebê: ainda há algum direito?**
+Sim, por um tempo menor. Em abril de 2026, a 8ª Turma do TST decidiu que, no aborto não criminoso, a proteção vai da concepção até 2 semanas depois da perda, mesmo que a empresa não soubesse da gravidez (processo 1001225-25.2023.5.02.0075). Com bebê nascido sem vida, não há entendimento firme.
+
+**Estou desempregada e grávida: posso receber salário-maternidade?**
+Sim, se você ainda estiver dentro do tempo em que a lei mantém a pessoa como segurada da Previdência depois de sair do emprego. Nesse caso, o benefício é pago diretamente pela Previdência Social (Decreto 3.048/1999, art. 97). Ele não substitui a indenização da estabilidade devida pela empresa. Segundo relatório de 2021 da auditoria do INSS, também não pode ser recebido junto com o seguro-desemprego pelos mesmos períodos (Lei 8.213/1991, art. 124, parágrafo único).
+
+Fontes oficiais: [Constituição Federal, Ato das Disposições Constitucionais Transitórias (ADCT), art. 10, II, "b"](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm); [Supremo Tribunal Federal, Tema 497](https://portal.stf.jus.br/processos/detalhe.asp?incidente=3940408); [Consolidação das Leis do Trabalho (CLT), art. 391-A](https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm); [Tribunal Superior do Trabalho, Tema 119](https://www.tst.jus.br/documents/d/guest/livro-precedentes-trabalhistas-v182025); [Tribunal Superior do Trabalho, Súmula 244, item II](https://jurisprudencia.tst.jus.br/?tipoJuris=SUM&orgao=TST&pesquisar=1)
+
+### Estabilidade da gestante: quanto tempo dura depois do parto e quando ela acaba
+Endereço: https://advocaciaivo.adv.br/artigos/estabilidade-gestante-quanto-tempo-apos-o-parto/
+Área: Direito do Trabalho · Atualizado em 30 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+A empregada gestante tem estabilidade da confirmação da gravidez até 5 meses depois do parto: não pode ser dispensada sem justa causa. Basta a gravidez ser anterior à dispensa, mesmo que ninguém soubesse. Justa causa provada pela empresa afasta a proteção.
+
+- Exemplo: com o bebê nascido em 5 de abril, a estabilidade vai até 5 de setembro.
+- Os 5 meses contam do parto, não do fim da licença-maternidade (o afastamento).
+- A volta ao emprego só cabe se acontecer durante a estabilidade; depois, fica a indenização (salários e direitos do período). Por isso, aja cedo.
+- A ação trabalhista pode ser proposta em até 2 anos depois do fim do contrato.
+
+**A estabilidade vale no contrato de experiência e no trabalho temporário?**
+Sim: no contrato de experiência, por tese obrigatória do TST (Tema 163); no trabalho temporário, nos casos a partir de 10/10/2023, com recurso pendente no STF.
+
+**Quem paga o salário durante a licença-maternidade?**
+A própria empresa, no caso da empregada, com valor igual ao da remuneração integral (Lei 8.213/1991, art. 72). Para a empregada do MEI, a doméstica e a avulsa, o pagamento é feito direto pela Previdência (arts. 72, § 3º, e 73).
+
+**Se eu arrumar outro emprego, perco a estabilidade?**
+Só por isso, não. Na mesma decisão de 2026 sobre o aviso indenizado, a 4ª Turma do TST disse que conseguir novo emprego depois não tira a estabilidade nem a indenização. É decisão de Turma, não tese obrigatória.
+
+**Quem está adotando também tem estabilidade?**
+Sim, quando já recebeu a guarda provisória para fins de adoção (CLT, art. 391-A, parágrafo único). A partir de 1º de janeiro de 2027, pela Lei 15.371/2026, também é preciso ter direito à licença-maternidade. Vale para homem ou mulher, mas a lei não diz quanto tempo dura nesse caso.
+
+**E se a mãe falecer?**
+A Lei Complementar 146/2014 diz que a estabilidade que a mãe teria passa a ser assegurada a quem ficar com a guarda do filho dela.
+
+Fontes oficiais: [Constituição Federal, Ato das Disposições Constitucionais Transitórias (ADCT), art. 10, II, b](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm); [TST, Súmula 244, I](https://jurisprudencia.tst.jus.br/?tipoJuris=SUM&orgao=TST&pesquisar=1); [Consolidação das Leis do Trabalho (CLT), art. 391-A](https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm)
+
+## Direito do Consumidor
+
+### Aviso de corte de energia por conta atrasada: 15 dias de antecedência e como conferir
+Endereço: https://advocaciaivo.adv.br/artigos/aviso-de-corte-de-energia-15-dias/
+Área: Direito do Consumidor · Atualizado em 10 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+Por conta atrasada, o aviso de corte tem de vir com pelo menos 15 dias de antecedência. Ele pode estar impresso em destaque na fatura ou vir em comunicado escrito, específico e com entrega comprovada.
+
+- O aviso por inadimplemento exige pelo menos 15 dias de antecedência (Resolução Normativa ANEEL 1.000/2021, art. 360, § 1º, II).
+- A distribuidora escolhe a forma: comunicado escrito com entrega comprovada ou texto impresso em destaque na fatura.
+- O corte não pode começar na sexta-feira, no sábado, no domingo, em feriado ou na véspera de feriado.
+- Em regra, passados 90 dias do vencimento, aquela conta não justifica mais o corte.
+- A dívida continua e pode ser cobrada de outras formas.
+
+**O aviso na fatura vale como notificação?**
+Sim, se vier impresso em destaque na fatura e com pelo menos 15 dias de antecedência. A escolha entre fatura e comunicado escrito é da distribuidora.
+
+**Passados 90 dias, a dívida deixa de existir?**
+Não. Em regra, a conta deixa de justificar o corte, mas a dívida continua e pode ser cobrada de outras formas.
+
+**O corte pode começar na véspera de feriado?**
+Não. Por conta atrasada, o corte não pode começar em feriado nem no dia anterior a feriado.
+
+Fontes oficiais: [Resolução Normativa ANEEL 1.000/2021, art. 360, § 1º, II, e § 2º](https://www2.aneel.gov.br/cedoc/ren20211000.html); [Lei 8.987/1995, art. 6º, § 3º, II, e § 4º; Resolução Normativa ANEEL 1.000/2021, art. 359](https://www.planalto.gov.br/ccivil_03/leis/l8987compilada.htm)
+
+### Conta de luz atrasada: em quanto tempo a distribuidora pode cortar a energia?
+Endereço: https://advocaciaivo.adv.br/artigos/prazo-para-corte-de-luz-por-falta-de-pagamento/
+Área: Direito do Consumidor · Atualizado em 9 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+Por conta atrasada, a distribuidora precisa avisar o consumidor com pelo menos 15 dias de antecedência antes de cortar a luz. Além disso, o corte não pode começar em certos dias e, em regra, não vale mais para fatura vencida há mais de 90 dias.
+
+- O aviso do corte deve ter pelo menos 15 dias de antecedência.
+- O corte por atraso não pode começar de sexta a domingo, em feriado ou na véspera de feriado.
+- Em regra, passados 90 dias do vencimento, aquela conta não justifica mais o corte.
+- A dívida continua e pode ser cobrada de outras formas.
+- Cobrança por irregularidade no medidor segue regras próprias e pode ser contestada.
+
+**O aviso pode vir só na fatura?**
+Pode, desde que impresso em destaque na fatura. A outra opção é uma notificação escrita, específica e com entrega comprovada (ANEEL, art. 360, § 2º).
+
+**A distribuidora pode cortar a luz por uma conta vencida há mais de 90 dias?**
+Em regra, não. A exceção é a distribuidora provar que não pôde cortar antes, por decisão da Justiça ou outro motivo justificável (ANEEL, art. 357).
+
+Fontes oficiais: [Resolução Normativa ANEEL 1.000/2021, art. 360, § 1º, II, e § 2º](https://www2.aneel.gov.br/cedoc/ren20211000.html); [Lei 8.987/1995, art. 6º, § 3º, II, e § 4º](https://www.planalto.gov.br/ccivil_03/leis/l8987compilada.htm)
+
+### Paguei a dívida e meu nome continua negativado: qual é o prazo
+Endereço: https://advocaciaivo.adv.br/artigos/nome-negativado-depois-de-pagar/
+Área: Direito do Consumidor · Atualizado em 9 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+Depois do pagamento integral da dívida, o credor tem cinco dias úteis para pedir a retirada do nome dos cadastros de inadimplentes. Veja como contar o prazo e o que guardar.
+
+**O prazo de cinco dias úteis vale para qualquer dívida?**
+A Súmula 548 trata do credor que inscreveu o nome do devedor e recebeu o pagamento integral. Situações específicas, como dívidas cedidas a terceiros, podem exigir análise do caso.
+
+**Preciso pedir a baixa ou o credor deve fazer sozinho?**
+A obrigação é do credor. Ainda assim, pedir a baixa por escrito ajuda a documentar o caso.
+
+**Protesto em cartório segue a mesma regra?**
+Não exatamente. Protesto em cartório tem regras próprias de cancelamento, e o STJ tem entendimento específico sobre a responsabilidade de cada parte. Vale analisar o caso.
+
+Fontes oficiais: [Código de Defesa do Consumidor](https://www.planalto.gov.br/ccivil_03/leis/l8078compilado.htm)
