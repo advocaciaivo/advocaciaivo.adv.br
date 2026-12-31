@@ -4,7 +4,7 @@
 
 O site traz calculadoras e roteiros abertos a todos, sem cadastro, feitos a partir da legislação e de dados públicos (ANS, Banco Central, INSS e ANEEL). Têm caráter informativo e não substituem a consulta com advogado.
 
-Cada artigo começa pela resposta, cita a lei ou a decisão com o endereço oficial e mostra a data de atualização. As respostas de todos eles, num arquivo só: [llms-full.txt](https://advocaciaivo.adv.br/llms-full.txt). Atualizado em 30 de dezembro de 2026.
+Cada artigo começa pela resposta, cita a lei ou a decisão com o endereço oficial e mostra a data de atualização. As respostas de todos eles, num arquivo só: [llms-full.txt](https://advocaciaivo.adv.br/llms-full.txt). Atualizado em 31 de dezembro de 2026.
 
 Endereço: SHIS QI 9, Conjunto 15, Casa 3, Lago Sul, Brasília - DF, CEP 71625-150
 Contato: mateus.ivo@advdf.com.br
@@ -86,6 +86,7 @@ Advogado responsável: Mateus Ivo, OAB/DF nº 89.193
 
 ## Artigos: Direito do Trabalho
 - [Fui demitida grávida: direitos da gestante dispensada sem justa causa e o que fazer](https://advocaciaivo.adv.br/artigos/gestante-demitida-sem-justa-causa-direitos/): Demitida grávida sem justa causa: até quando vai a estabilidade, quando cabe a volta ao emprego ou a indenização, o que guardar e qual é o prazo.
+- [FGTS não depositado: quando cabe rescisão indireta e o que fazer antes de sair](https://advocaciaivo.adv.br/artigos/fgts-nao-depositado-rescisao-indireta/): A falta repetida de FGTS permite pedir rescisão indireta, sem número fixo de meses na lei. Veja o que juntar, os prazos e o risco de parar de trabalhar.
 - [Demitida grávida: o que entra no cálculo e por quanto tempo vale a estabilidade](https://advocaciaivo.adv.br/artigos/demitida-gravida-o-que-entra-no-calculo/): Verbas da rescisão e indenização da estabilidade da gestante: o que entra na conta, de quando a quando vai o período e o que separar para conferir.
 - [Gestante demitida: reintegração ou indenização e o que muda se ela não quiser voltar](https://advocaciaivo.adv.br/artigos/gestante-reintegracao-ou-indenizacao/): Demitida grávida sem justa causa: a volta ao emprego cabe até 5 meses após o parto; depois, só a indenização. Veja o que muda se você não quer voltar.
 - [Pedi demissão grávida: quando o pedido vale e o que se recebe na saída](https://advocaciaivo.adv.br/artigos/pedi-demissao-gravida/): Pediu demissão grávida e se arrependeu? Sem o sindicato ou a autoridade local, o pedido não vale. Veja os prazos, o que se recebe e o que fazer agora.

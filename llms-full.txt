@@ -1,6 +1,6 @@
 # IVO Advocacia e Consultoria Jurídica: respostas dos artigos
 
-> Escritório de advocacia em Brasília (DF). Resumo de cada artigo publicado em https://advocaciaivo.adv.br/artigos/, com a resposta, as perguntas mais comuns e as fontes oficiais. Atualizado em 30 de dezembro de 2026. Ao citar, use o endereço do artigo.
+> Escritório de advocacia em Brasília (DF). Resumo de cada artigo publicado em https://advocaciaivo.adv.br/artigos/, com a resposta, as perguntas mais comuns e as fontes oficiais. Atualizado em 31 de dezembro de 2026. Ao citar, use o endereço do artigo.
 
 Conteúdo informativo. Cada situação depende dos documentos e precisa ser avaliada por um advogado.
 
@@ -858,6 +858,35 @@ Sim, se ainda estiver no tempo em que a pessoa continua segurada da Previdência
 A dispensa discriminatória tem regra própria, e a discriminação precisa ser provada ou presumida pelo juiz. Reconhecida, a Lei 9.029/1995 prevê reparação por dano moral e deixa a pessoa escolher entre voltar, com os salários do afastamento, ou receber em dobro a remuneração desse período (art. 4º). Mensagens e testemunhas sobre o motivo da saída ajudam na prova.
 
 Fontes oficiais: [Constituição Federal, ADCT, art. 10, II, "b"](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm); [Supremo Tribunal Federal, Tema 497](https://portal.stf.jus.br/processos/detalhe.asp?incidente=3940408); [Tribunal Superior do Trabalho, Súmula 244, II](https://jurisprudencia.tst.jus.br/?tipoJuris=SUM&orgao=TST&pesquisar=1); [CLT, art. 391-A](https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm); [Tribunal Superior do Trabalho, Tema 55](https://www.tst.jus.br/documents/d/guest/irr055-3-pdf)
+
+### FGTS não depositado: quando cabe rescisão indireta e o que fazer antes de sair
+Endereço: https://advocaciaivo.adv.br/artigos/fgts-nao-depositado-rescisao-indireta/
+Área: Direito do Trabalho · Atualizado em 31 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
+
+Sim, FGTS não depositado permite pedir rescisão indireta quando a falta se repete; a lei não fixa número de meses, e a Justiça diverge quando faltam só 1, 2 ou 3. Rescisão indireta é a saída por culpa da empresa, com as verbas de quem é dispensado sem justa causa. Pesam o extrato, o tempo de contrato e outras faltas da empresa.
+
+- Primeiro passo: baixar o extrato completo no aplicativo FGTS e conferir se existe outra conta do mesmo contrato na Caixa.
+- O depósito de cada mês vence no dia 20 do mês seguinte. Mês cujo prazo ainda não venceu não conta como falta.
+- Prazo para cobrar na Justiça: até 2 anos depois do fim do contrato, alcançando os 5 anos anteriores à data da ação.
+- Parar de trabalhar antes da decisão é permitido, mas arriscado: se o pedido for negado, a saída costuma valer como pedido de demissão.
+- No processo, é a empresa que precisa provar que depositou o FGTS corretamente (Súmula 461 do Tribunal Superior do Trabalho, TST).
+
+**O que acontece se a empresa não depositar o FGTS do mês?**
+A empresa passa a dever o depósito com correção, juros e multa, e pode ser autuada pela fiscalização do trabalho. O empregado pode cobrar o valor na Justiça mesmo sem sair do emprego.
+
+**Quanto é a multa para empresa que não paga FGTS?**
+A multa por atraso é de 5% se a empresa pagar no mês do vencimento e de 10% a partir do mês seguinte, além de correção pela Taxa Referencial (TR) e juros de 0,5% ao mês (Lei 8.036/1990, art. 22). A fiscalização ainda pode aplicar multa de 30% sobre o débito atualizado, com regras próprias para fraude, reincidência e pequenas empresas (art. 23). A multa da fiscalização não vai para o empregado e é diferente dos 40% devidos na saída.
+
+**Fui demitida e a empresa não depositou meu FGTS. Quanto tempo ela pode atrasar?**
+Na dispensa sem justa causa, o FGTS da rescisão vence em até 10 dias da saída, mesmo prazo das demais verbas (CLT, art. 477, § 6º, e Ministério do Trabalho). No pedido de demissão, o depósito vence no dia 20 do mês seguinte. Os meses antigos que faltaram já estão atrasados e podem ser cobrados.
+
+**Se a empresa não depositar o FGTS, tenho direito ao PIS?**
+Sim, se os requisitos do abono forem cumpridos, porque o depósito do FGTS não aparece na lista do gov.br. Entre outros pontos, é preciso ter cadastro há pelo menos 5 anos e dados informados corretamente pela empresa no eSocial, o sistema em que ela registra os empregados. Há também limite de renda e tempo mínimo de trabalho no ano.
+
+**O que a empresa pode alegar na contestação da rescisão indireta por falta de FGTS?**
+Na contestação, que é a defesa no processo, a empresa pode alegar que a falha foi curta, que o depósito está em outra conta ou que o empregado estava afastado. Se ela disser que parcelou a dívida com a Caixa, o empregado ainda pode pedir na Justiça o depósito imediato do que falta (TST, Tema 141).
+
+Fontes oficiais: [Consolidação das Leis do Trabalho (CLT), art. 483, letra d](https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm); [Tribunal Superior do Trabalho, Tema 70](https://www.tst.jus.br/nugep-sp/recursos-repetitivos/tabela-completa); [Lei do FGTS (Lei 8.036/1990), art. 15](https://www.planalto.gov.br/ccivil_03/leis/l8036consol.htm); [Tribunal Superior do Trabalho, Súmula 362, e Supremo Tribunal Federal, Tema 608](https://www.tst.jus.br/documents/d/guest/livrointernet-12-pdf)
 
 ### Demitida grávida: o que entra no cálculo e por quanto tempo vale a estabilidade
 Endereço: https://advocaciaivo.adv.br/artigos/demitida-gravida-o-que-entra-no-calculo/
