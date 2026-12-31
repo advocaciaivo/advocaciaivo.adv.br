@@ -859,6 +859,34 @@ A dispensa discriminatória tem regra própria, e a discriminação precisa ser 
 
 Fontes oficiais: [Constituição Federal, ADCT, art. 10, II, "b"](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm); [Supremo Tribunal Federal, Tema 497](https://portal.stf.jus.br/processos/detalhe.asp?incidente=3940408); [Tribunal Superior do Trabalho, Súmula 244, II](https://jurisprudencia.tst.jus.br/?tipoJuris=SUM&orgao=TST&pesquisar=1); [CLT, art. 391-A](https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm); [Tribunal Superior do Trabalho, Tema 55](https://www.tst.jus.br/documents/d/guest/irr055-3-pdf)
 
+### Salário atrasado: o que fazer, quem recebe a multa e o risco de parar de trabalhar
+Endereço: https://advocaciaivo.adv.br/artigos/salario-atrasado-o-que-fazer/
+Área: Direito do Trabalho · Atualizado em 31 de dezembro de 2026 · Por Hellen Falcão de Carvalho, OAB/DF nº 25.386
+
+Salário mensal não pago até o 5º dia útil do mês seguinte está atrasado: guarde provas, cobre a empresa por escrito e, se continuar, denuncie ou procure a Justiça do Trabalho. O que muda a resposta é a repetição: um atraso curto e isolado pesa menos do que atrasos repetidos. Antes de parar de trabalhar ou pedir demissão, fale com um advogado, porque essa escolha pode tirar direitos.
+
+- A prova mais útil é a comparação entre a data do contracheque e o dia em que o dinheiro entrou no banco.
+- A multa a favor do empregado depende da convenção coletiva. A multa da fiscalização não vai para o bolso dele.
+- A lei não fixa número de meses de atraso para o empregado sair por culpa da empresa.
+- A ação pode ser proposta até 2 anos depois do fim do contrato e alcança os 5 anos anteriores à data em que foi proposta.
+
+**Salário atrasado há poucos dias já permite sair por culpa da empresa?**
+Depende da repetição e das outras faltas da empresa: um único atraso curto dificilmente basta. Atrasos repetidos, ou somados à falta de FGTS, dão mais base ao pedido de rescisão indireta.
+
+**Como calcular a multa por atraso de salário?**
+Procure na convenção da categoria o percentual, o valor sobre o qual ele incide e se a cobrança é única ou por dia. Depois, conte os dias a partir do fim do prazo de pagamento.
+
+**Salário atrasado tem juros?**
+Sim, quando é cobrado na Justiça: o valor tem correção e juros. Sem ação, o salário pago depois do 5º dia útil deve vir com correção.
+
+**Salário atrasado dá direito a dano moral?**
+Depende da repetição e das provas: o TST ainda não fechou uma regra para todos os casos, e a questão está pendente no Tema 103. Atraso de poucos dias, em poucos meses, já levou à negativa.
+
+**Preciso sair do emprego para cobrar o salário atrasado?**
+Não, a cobrança dos salários não depende do fim do contrato. Os atrasados e a rescisão indireta são pedidos diferentes, que podem vir juntos.
+
+Fontes oficiais: [Consolidação das Leis do Trabalho (CLT), art. 459, § 1º](https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm); [Lei 7.855/1989, art. 4º](https://www.planalto.gov.br/ccivil_03/leis/l7855.htm); [Súmula 381 do Tribunal Superior do Trabalho](https://www.tst.jus.br/documents/d/guest/livrointernet-12-pdf); [Constituição Federal, art. 7º, XXIX](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm)
+
 ### FGTS não depositado: quando cabe rescisão indireta e o que fazer antes de sair
 Endereço: https://advocaciaivo.adv.br/artigos/fgts-nao-depositado-rescisao-indireta/
 Área: Direito do Trabalho · Atualizado em 31 de dezembro de 2026 · Por Mateus Ivo, OAB/DF nº 89.193
