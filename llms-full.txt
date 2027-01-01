@@ -859,6 +859,35 @@ A dispensa discriminatória tem regra própria, e a discriminação precisa ser 
 
 Fontes oficiais: [Constituição Federal, ADCT, art. 10, II, "b"](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm); [Supremo Tribunal Federal, Tema 497](https://portal.stf.jus.br/processos/detalhe.asp?incidente=3940408); [Tribunal Superior do Trabalho, Súmula 244, II](https://jurisprudencia.tst.jus.br/?tipoJuris=SUM&orgao=TST&pesquisar=1); [CLT, art. 391-A](https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm); [Tribunal Superior do Trabalho, Tema 55](https://www.tst.jus.br/documents/d/guest/irr055-3-pdf)
 
+### Sofri acidente de trabalho e fui demitido: quando há 12 meses de garantia e o que fazer
+Endereço: https://advocaciaivo.adv.br/artigos/acidente-de-trabalho-fui-demitido/
+Área: Direito do Trabalho · Atualizado em 1 de janeiro de 2027 · Por João Roberto de Amorim Malheiro
+
+Quem sofreu acidente de trabalho tem, em regra, direito a manter o emprego por 12 meses após o fim do auxílio-doença acidentário, se ficou afastado por mais de 15 dias. Esse auxílio é pago pelo Instituto Nacional do Seguro Social (INSS). A demissão sem justa causa nesse período pode ser anulada ou gerar indenização. A resposta muda no afastamento curto e na doença descoberta depois da dispensa.
+
+- O prazo para cobrar na Justiça a indenização da estabilidade é de 2 anos depois do fim do contrato, mesmo que os 12 meses de garantia já tenham passado.
+- Quem quer voltar ao emprego precisa agir antes de os 12 meses acabarem: depois disso, resta a indenização.
+- O contrato de experiência também pode ter a garantia, com os mesmos requisitos do contrato comum.
+- Se a empresa não abriu a Comunicação de Acidente de Trabalho (CAT), o próprio trabalhador pode abrir, sem autorização dela.
+- A prova que costuma decidir é a médica: por quantos dias a pessoa ficou sem condições de trabalhar e por qual causa.
+
+**Me machuquei no trabalho e estou na experiência: posso ser demitido?**
+Não, sem justa causa, se estiverem presentes os requisitos da estabilidade, porque ela também vale no contrato de experiência e em outros com data para acabar (TST, Súmula 378). Sem os requisitos, a garantia de 12 meses em regra não se aplica.
+
+**Como fica o salário de quem sofre acidente de trabalho?**
+Durante o afastamento pago pelo INSS, o auxílio é de 91% do salário de benefício, uma média das contribuições, com o limite da média dos últimos 12 salários de contribuição. Por isso o valor pode ser menor do que o último salário. Não se exige número mínimo de contribuições (Lei 8.213/1991, arts. 26, 29 e 61).
+
+**A empresa mantém o FGTS e o plano de saúde durante o afastamento por acidente de trabalho?**
+Sim, no afastamento por acidente de trabalho a empresa continua a depositar o Fundo de Garantia do Tempo de Serviço (FGTS) todo mês (Lei 8.036/1990, art. 15). Quem recebe o auxílio acidentário e já tinha plano de saúde da empresa o mantém nas mesmas condições (TST, Tema 220).
+
+**Trabalhador acidentado fora do trabalho pode ser demitido?**
+Sim, a garantia de 12 meses não protege quem se acidentou fora do trabalho, sem ligação com o serviço. Há um cuidado: se o INSS conceder o auxílio durante o aviso-prévio, a demissão só produz efeito quando o benefício terminar.
+
+**Descobri a doença do trabalho depois da demissão: ainda posso abrir a CAT?**
+Sim, a CAT pode ser aberta depois da demissão pelo próprio trabalhador, por um dependente, pelo sindicato, pelo médico ou por autoridade pública (Instrução Normativa 128/2022 do INSS, art. 351). O prazo que a empresa tem para comunicar não vale nesse caso.
+
+Fontes oficiais: [Lei 8.213/1991 (Lei dos Benefícios da Previdência Social), artigo 118](https://www.planalto.gov.br/ccivil_03/leis/l8213compilado.htm); [Súmula 378 do Tribunal Superior do Trabalho](https://www.tst.jus.br/livro-de-sumulas-ojs-e-pns); [Tema 125 do Tribunal Superior do Trabalho](https://www.tst.jus.br/nugep-sp/recursos-repetitivos/precedentes-vinculantes); [Código Civil, artigos 949 e 950](https://www.planalto.gov.br/ccivil_03/leis/2002/l10406compilada.htm)
+
 ### Salário atrasado: o que fazer, quem recebe a multa e o risco de parar de trabalhar
 Endereço: https://advocaciaivo.adv.br/artigos/salario-atrasado-o-que-fazer/
 Área: Direito do Trabalho · Atualizado em 31 de dezembro de 2026 · Por Hellen Falcão de Carvalho, OAB/DF nº 25.386
