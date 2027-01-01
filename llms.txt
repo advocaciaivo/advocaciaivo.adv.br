@@ -4,7 +4,7 @@
 
 O site traz calculadoras e roteiros abertos a todos, sem cadastro, feitos a partir da legislação e de dados públicos (ANS, Banco Central, INSS e ANEEL). Têm caráter informativo e não substituem a consulta com advogado.
 
-Cada artigo começa pela resposta, cita a lei ou a decisão com o endereço oficial e mostra a data de atualização. As respostas de todos eles, num arquivo só: [llms-full.txt](https://advocaciaivo.adv.br/llms-full.txt). Atualizado em 31 de dezembro de 2026.
+Cada artigo começa pela resposta, cita a lei ou a decisão com o endereço oficial e mostra a data de atualização. As respostas de todos eles, num arquivo só: [llms-full.txt](https://advocaciaivo.adv.br/llms-full.txt). Atualizado em 1 de janeiro de 2027.
 
 Endereço: SHIS QI 9, Conjunto 15, Casa 3, Lago Sul, Brasília - DF, CEP 71625-150
 Contato: mateus.ivo@advdf.com.br
