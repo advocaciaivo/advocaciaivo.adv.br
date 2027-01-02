@@ -1,6 +1,6 @@
 # IVO Advocacia e Consultoria Jurídica: respostas dos artigos
 
-> Escritório de advocacia em Brasília (DF). Resumo de cada artigo publicado em https://advocaciaivo.adv.br/artigos/, com a resposta, as perguntas mais comuns e as fontes oficiais. Atualizado em 1 de janeiro de 2027. Ao citar, use o endereço do artigo.
+> Escritório de advocacia em Brasília (DF). Resumo de cada artigo publicado em https://advocaciaivo.adv.br/artigos/, com a resposta, as perguntas mais comuns e as fontes oficiais. Atualizado em 2 de janeiro de 2027. Ao citar, use o endereço do artigo.
 
 Conteúdo informativo. Cada situação depende dos documentos e precisa ser avaliada por um advogado.
 
@@ -858,6 +858,34 @@ Sim, se ainda estiver no tempo em que a pessoa continua segurada da Previdência
 A dispensa discriminatória tem regra própria, e a discriminação precisa ser provada ou presumida pelo juiz. Reconhecida, a Lei 9.029/1995 prevê reparação por dano moral e deixa a pessoa escolher entre voltar, com os salários do afastamento, ou receber em dobro a remuneração desse período (art. 4º). Mensagens e testemunhas sobre o motivo da saída ajudam na prova.
 
 Fontes oficiais: [Constituição Federal, ADCT, art. 10, II, "b"](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm); [Supremo Tribunal Federal, Tema 497](https://portal.stf.jus.br/processos/detalhe.asp?incidente=3940408); [Tribunal Superior do Trabalho, Súmula 244, II](https://jurisprudencia.tst.jus.br/?tipoJuris=SUM&orgao=TST&pesquisar=1); [CLT, art. 391-A](https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm); [Tribunal Superior do Trabalho, Tema 55](https://www.tst.jus.br/documents/d/guest/irr055-3-pdf)
+
+### Empresa terceirizada não pagou a rescisão: quem paga e o que fazer agora
+Endereço: https://advocaciaivo.adv.br/artigos/empresa-terceirizada-nao-pagou-rescisao/
+Área: Direito do Trabalho · Atualizado em 2 de janeiro de 2027 · Por Mateus Ivo, OAB/DF nº 89.193
+
+Quando a empresa terceirizada não paga a rescisão, a empresa que usou o serviço responde em segundo lugar, desde que participe do processo e conste da condenação. Se quem contratou foi um órgão público, também é preciso provar que ele falhou, por exemplo na fiscalização. A terceirizada continua devendo tudo e tem até 10 dias, contados do fim do contrato, para pagar.
+
+- O prazo para entrar com a ação é de 2 anos, contados do fim do aviso prévio, mesmo quando ele é pago em dinheiro.
+- Quem trabalhou em órgão público deve avisar o órgão por escrito, com protocolo, que a empresa não está pagando, e guardar a cópia.
+- A prova que costuma faltar é a do local de trabalho: escalas, folhas de ponto, crachá, mensagens e nomes de colegas.
+- Pedido de demissão assinado quando a empresa perde o contrato tira a multa de 40% do fundo de garantia e o seguro-desemprego.
+
+**O que diz a súmula 331 do TST?**
+Diz que a empresa que usou o serviço responde em segundo lugar quando a terceirizada não paga, se participou do processo e consta da decisão. Para o órgão público, exige culpa, principalmente falta de fiscalização. O item I, sobre vínculo direto com a tomadora, foi cancelado em 2025.
+
+**O que diz o tema 725 do STF?**
+Diz que a terceirização é permitida em qualquer ramo, inclusive na atividade principal da empresa. A contratante continua responsável em segundo lugar.
+
+**Terceirização: a responsabilidade é subsidiária ou solidária?**
+Na terceirização comum, a regra é a subsidiária: primeiro se cobra da terceirizada e depois da tomadora. Na solidária, a cobrança pode ir para qualquer uma delas desde o início.
+
+**Trabalhei para vários clientes da terceirizada. Quem responde?**
+Pode responder cada empresa que se beneficiou do trabalho, pelo período em que o serviço foi prestado a ela. Atender vários clientes não livra nenhum deles (TST, Tema 81).
+
+**A falta de pagamento da rescisão dá direito a dano moral?**
+Não, se for só a falta da rescisão: é preciso provar uma lesão concreta à pessoa (TST, Tema 143). Quando os salários também atrasavam repetidas vezes, o TRT da 10ª Região tem decisões de 2026 que reconhecem e outras que negam a indenização. O TST ainda vai decidir sobre o atraso repetido (Tema 103).
+
+Fontes oficiais: [Lei 6.019/1974 (lei da terceirização), art. 5º-A, § 5º](https://www.planalto.gov.br/ccivil_03/leis/l6019compilado.htm); [Tema 1118 do Supremo Tribunal Federal](https://portal.stf.jus.br/jurisprudenciaRepercussao/verAndamentoProcesso.asp?incidente=6048634&numeroProcesso=1298647&classeProcesso=RE&numeroTema=1118); [Consolidação das Leis do Trabalho (CLT), art. 477, §§ 6º e 8º](https://www.planalto.gov.br/ccivil_03/decreto-lei/del5452compilado.htm); [Constituição Federal, art. 7º, XXIX](https://www.planalto.gov.br/ccivil_03/constituicao/constituicaocompilado.htm)
 
 ### Sofri acidente de trabalho e fui demitido: quando há 12 meses de garantia e o que fazer
 Endereço: https://advocaciaivo.adv.br/artigos/acidente-de-trabalho-fui-demitido/
